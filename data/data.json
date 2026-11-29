@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T00:07:40Z",
-  "asOfDate": "2026-11-28",
-  "snapshotId": "a6c2c2e990161a801bb8",
+  "generatedAt": "2026-11-29T00:05:19Z",
+  "asOfDate": "2026-11-29",
+  "snapshotId": "3a622658c7f763f8ab90",
   "events": [
     {
       "id": "evt-000",
@@ -1488,7 +1488,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://recgame.jp/news/detail/3014",
-      "status": "upcoming",
+      "status": "past",
       "month": 11
     },
     {
@@ -1504,7 +1504,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://note.com/ririka_y_/n/n00fe303bbe0c",
-      "status": "upcoming",
+      "status": "past",
       "month": 11
     },
     {
@@ -1814,9 +1814,9 @@
   ],
   "summary": {
     "totalEvents": 113,
-    "upcomingEvents": 21,
-    "pastEvents": 92,
-    "upcoming30Days": 20,
+    "upcomingEvents": 19,
+    "pastEvents": 94,
+    "upcoming30Days": 19,
     "byCountry": {
       "JP": 81,
       "KR": 19,
