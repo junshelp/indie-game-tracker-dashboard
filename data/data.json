@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T00:05:19Z",
-  "asOfDate": "2026-11-29",
-  "snapshotId": "3a622658c7f763f8ab90",
+  "generatedAt": "2026-11-30T00:01:48Z",
+  "asOfDate": "2026-11-30",
+  "snapshotId": "7126e217ca9c62762be3",
   "events": [
     {
       "id": "evt-000",
@@ -1520,7 +1520,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://note.com/ririka_y_/n/n00fe303bbe0c",
-      "status": "upcoming",
+      "status": "past",
       "month": 11
     },
     {
@@ -1536,7 +1536,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://newgrads.recgame.jp/news/detail/3147",
-      "status": "upcoming",
+      "status": "past",
       "month": 11
     },
     {
@@ -1814,9 +1814,9 @@
   ],
   "summary": {
     "totalEvents": 113,
-    "upcomingEvents": 19,
-    "pastEvents": 94,
-    "upcoming30Days": 19,
+    "upcomingEvents": 17,
+    "pastEvents": 96,
+    "upcoming30Days": 17,
     "byCountry": {
       "JP": 81,
       "KR": 19,

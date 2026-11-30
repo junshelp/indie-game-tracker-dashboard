@@ -1,6 +1,300 @@
 {
-  "updatedAt": "2026-11-29T00:06:02Z",
+  "updatedAt": "2026-11-30T00:02:26Z",
   "changes": [
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5002880,
+      "name": "Rot & Bloom",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 4586080,
+      "name": "Script Strike Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #20)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5040900,
+      "name": "Dungeon Overtime",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #19)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5057540,
+      "name": "Overrafted!",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 4894250,
+      "name": "Equilibrium",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #21)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5185610,
+      "name": "PERIHELIA",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5060170,
+      "name": "Grape by Grape",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5186410,
+      "name": "Hist Maker: ReMake",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5060430,
+      "name": "Beyond Memoria Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5171790,
+      "name": "Nine Below Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5118360,
+      "name": "Runners Catchers",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 5022010,
+      "name": "Mai Pillow Smash",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #17)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 3494460,
+      "name": "Card: Heroes and Dispute",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #14)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "new_entry",
+      "appid": 3929950,
+      "name": "魔女旅店 Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #15)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5385570,
+      "name": "Idle Pirates",
+      "detail": "Top 65에서 이탈 (이전 랭크 #25)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 4922890,
+      "name": "Flag Conquest",
+      "detail": "Top 65에서 이탈 (이전 랭크 #21)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5415210,
+      "name": "Please Stop Feeding The Frog",
+      "detail": "Top 65에서 이탈 (이전 랭크 #27)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 4947530,
+      "name": "Be A Chameleon",
+      "detail": "Top 65에서 이탈 (이전 랭크 #20)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 4929100,
+      "name": "Flight Fights",
+      "detail": "Top 65에서 이탈 (이전 랭크 #22)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5555790,
+      "name": "D.U.B.B.I.O",
+      "detail": "Top 65에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 4966990,
+      "name": "Arcane Abyss",
+      "detail": "Top 65에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 4735920,
+      "name": "Taiikooz War",
+      "detail": "Top 65에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5421520,
+      "name": "EAT Your Way Out",
+      "detail": "Top 65에서 이탈 (이전 랭크 #28)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5386730,
+      "name": "Opolution",
+      "detail": "Top 65에서 이탈 (이전 랭크 #26)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5599600,
+      "name": "Fullower",
+      "detail": "Top 65에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5513330,
+      "name": "Jester`s Anger",
+      "detail": "Top 65에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5366140,
+      "name": "WHATEVERIA: GIRL STEEL",
+      "detail": "Top 65에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "dropped",
+      "appid": 5382270,
+      "name": "KEYS",
+      "detail": "Top 65에서 이탈 (이전 랭크 #24)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5340690,
+      "name": "hamstyping!",
+      "detail": "랭크 변동: #15 → #9 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5062420,
+      "name": "Iris's Idle Log",
+      "detail": "랭크 변동: #8 → #2 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5169310,
+      "name": "Shadows of Hollow Creek",
+      "detail": "랭크 변동: #19 → #13 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5193770,
+      "name": "Koishi’s Fishing Journal",
+      "detail": "랭크 변동: #11 → #5 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5137580,
+      "name": "Esper Overload",
+      "detail": "랭크 변동: #14 → #8 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5092670,
+      "name": "NULL VECTOR",
+      "detail": "랭크 변동: #10 → #4 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5119550,
+      "name": "Soul of Slime",
+      "detail": "랭크 변동: #17 → #11 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 4505410,
+      "name": "Crystal Core",
+      "detail": "랭크 변동: #13 → #7 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 4985280,
+      "name": "GO or STOP",
+      "detail": "랭크 변동: #23 → #18 (↑5)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5482190,
+      "name": "Gliding Together",
+      "detail": "랭크 변동: #16 → #10 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5235560,
+      "name": "Zombie Day Protocol",
+      "detail": "랭크 변동: #12 → #6 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5386090,
+      "name": "HexWorldDefence",
+      "detail": "랭크 변동: #18 → #12 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5116920,
+      "name": "Pixel Sky Waystation",
+      "detail": "랭크 변동: #7 → #1 (↑6)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "rank_change",
+      "appid": 5634170,
+      "name": "Koishi’s Fishing Journal - Premium Decorations Supporter Pack",
+      "detail": "랭크 변동: #9 → #3 (↑6)"
+    },
     {
       "date": "2026-11-29",
       "type": "new_entry",
@@ -12273,5 +12567,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "12946b0da04b57f1434f"
+  "snapshotId": "9be4f745322c4350c337"
 }
