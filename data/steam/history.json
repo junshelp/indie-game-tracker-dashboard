@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-01T00:03:59Z",
+  "updatedAt": "2026-12-01T00:06:40Z",
   "changes": [
+    {
+      "date": "2026-12-01",
+      "type": "new_entry",
+      "appid": 5349710,
+      "name": "IAFT Fear Diagnosis",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "dropped",
+      "appid": 5697430,
+      "name": "Bouture - Christmas 2026",
+      "detail": "Top 65에서 이탈 (이전 랭크 #30)"
+    },
     {
       "date": "2026-12-01",
       "type": "new_entry",
@@ -12994,5 +13008,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "38925d7f66b6a3f22f33"
+  "snapshotId": "914b2d869a56085509c8"
 }
