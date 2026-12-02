@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T00:06:02Z",
-  "asOfDate": "2026-12-01",
-  "snapshotId": "da942f65279fe7eb0437",
+  "generatedAt": "2026-12-02T00:04:30Z",
+  "asOfDate": "2026-12-02",
+  "snapshotId": "73f4a54e439fc9382de7",
   "events": [
     {
       "id": "evt-000",
@@ -1568,7 +1568,7 @@
       "submissionPeriod": "마감 (9/29 마감됨)",
       "submissionStatus": "closed",
       "url": "https://indie.live-expo.games/ko/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1610,12 +1610,12 @@
       "countryCode": "TW",
       "startDate": "2026-12-04",
       "endDate": "2026-12-06",
-      "venue": "타이페이",
+      "venue": "타이베이 화보공원 쟁염관",
       "type": "other",
       "typeLabel": "기타",
       "submissionPeriod": "",
       "submissionStatus": "unknown",
-      "url": "https://x.com/geight_tw",
+      "url": "https://geight.io/geight-official/2026-g-eight-tickets-on-sale-2/",
       "status": "upcoming",
       "month": 12
     },
@@ -1814,9 +1814,9 @@
   ],
   "summary": {
     "totalEvents": 113,
-    "upcomingEvents": 17,
-    "pastEvents": 96,
-    "upcoming30Days": 16,
+    "upcomingEvents": 16,
+    "pastEvents": 97,
+    "upcoming30Days": 15,
     "byCountry": {
       "JP": 81,
       "KR": 19,
