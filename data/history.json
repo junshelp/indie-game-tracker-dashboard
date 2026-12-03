@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T00:04:30Z",
+  "updatedAt": "2026-12-03T00:06:41Z",
   "events": [
+    {
+      "date": "2026-12-03",
+      "type": "discovered",
+      "eventId": "evt-1592046f3bf631db4034",
+      "name": "新物集BGM游戏展·上海站 (2026)",
+      "detail": "신규 발견 (🇨🇳 중국)",
+      "country": "🇨🇳 중국"
+    },
     {
       "date": "2026-11-18",
       "type": "discovered",
@@ -978,6 +986,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 113,
-  "snapshotId": "73f4a54e439fc9382de7"
+  "totalTracked": 114,
+  "snapshotId": "c2fad1f85b08d05d69b2"
 }

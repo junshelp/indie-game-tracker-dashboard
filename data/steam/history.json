@@ -1,6 +1,440 @@
 {
-  "updatedAt": "2026-12-02T00:06:42Z",
+  "updatedAt": "2026-12-03T00:07:28Z",
   "changes": [
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5644180,
+      "name": "Christmas Wonderland 17: Collector's Edition",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #20)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5793940,
+      "name": "One Button Sports Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #14)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4943000,
+      "name": "ECHIDNA",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5445370,
+      "name": "Found it!: Lost & Found Co. Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4145180,
+      "name": "Water is Heavy",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #17)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4146080,
+      "name": "Bring It",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #18)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5360420,
+      "name": "TOGISHI - Katana Polishing Simulator",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5609510,
+      "name": "GLIMWARD",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4835630,
+      "name": "Pure Pool Pro: Snooker Expansion Pack",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #21)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4950970,
+      "name": "MORS",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #5)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4614970,
+      "name": "Plink Lab",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #19)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4862140,
+      "name": "Exit Club: Last Night Again",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #6)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5497020,
+      "name": "PACKFISH",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #12)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5411020,
+      "name": "Neonovista",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #3)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5504850,
+      "name": "Rasterfall Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #2)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4855890,
+      "name": "Idle Agency",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5608020,
+      "name": "Flag Boom! Chronicles",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5450460,
+      "name": "Gate Rogue",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 3042270,
+      "name": "Alex's Sketchbook World",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #4)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 3140190,
+      "name": "God, Save the Queens!",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #13)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5183970,
+      "name": "Plamo Kits",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #1)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 2299490,
+      "name": "Zombie Warz",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #7)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5497060,
+      "name": "Last Card",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #10)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5185890,
+      "name": "Zombies Aren't Real",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5799020,
+      "name": "King of Windows Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5458160,
+      "name": "RIP ME!",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #11)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 3316080,
+      "name": "Mine of despair",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 4920050,
+      "name": "Cloud Arch Simulator Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #9)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5358450,
+      "name": "Archemyst: Alchemy Shop Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 3505400,
+      "name": "LETS GO HUNTING",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #15)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "new_entry",
+      "appid": 5487610,
+      "name": "Animal Fights Together",
+      "detail": "Steam 인디 다가오는 게임 Top 65 신규 진입 (랭크 #8)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4595980,
+      "name": "Ship or Burn! Coop express",
+      "detail": "Top 65에서 이탈 (이전 랭크 #12)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4610060,
+      "name": "SYSTEM 21",
+      "detail": "Top 65에서 이탈 (이전 랭크 #16)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5312400,
+      "name": "Auto-Astra Demo",
+      "detail": "Top 65에서 이탈 (이전 랭크 #20)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5382420,
+      "name": "Buy the Dip, Milady",
+      "detail": "Top 65에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5097110,
+      "name": "SLICKWAVE",
+      "detail": "Top 65에서 이탈 (이전 랭크 #9)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5104790,
+      "name": "Augment Mahjong",
+      "detail": "Top 65에서 이탈 (이전 랭크 #11)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5282710,
+      "name": "Quiet Bloom",
+      "detail": "Top 65에서 이탈 (이전 랭크 #22)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5613590,
+      "name": "Dreams to Studio",
+      "detail": "Top 65에서 이탈 (이전 랭크 #24)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 3729310,
+      "name": "MCCP",
+      "detail": "Top 65에서 이탈 (이전 랭크 #18)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4679710,
+      "name": "Tetrush",
+      "detail": "Top 65에서 이탈 (이전 랭크 #10)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 1375140,
+      "name": "The BridgeMancer",
+      "detail": "Top 65에서 이탈 (이전 랭크 #13)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5207980,
+      "name": "OUTLIER",
+      "detail": "Top 65에서 이탈 (이전 랭크 #7)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4731440,
+      "name": "AIRSKIPPER",
+      "detail": "Top 65에서 이탈 (이전 랭크 #15)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5395890,
+      "name": "Uncle Tony's Spooky Toyland",
+      "detail": "Top 65에서 이탈 (이전 랭크 #25)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5331770,
+      "name": "Bot Jump",
+      "detail": "Top 65에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5266240,
+      "name": "Potato Please",
+      "detail": "Top 65에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 3764290,
+      "name": "Re:Burn The Bonfire of Taiwan",
+      "detail": "Top 65에서 이탈 (이전 랭크 #23)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4714820,
+      "name": "SuperReap",
+      "detail": "Top 65에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5106760,
+      "name": "Tip-Top Tortoise Truck",
+      "detail": "Top 65에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5019980,
+      "name": "Cozy Noël Set - WorldNeverland - Daily Life in the Elnea Kingdom - Another Life Adventure",
+      "detail": "Top 65에서 이탈 (이전 랭크 #14)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4262480,
+      "name": "Sneaker Store Simulator",
+      "detail": "Top 65에서 이탈 (이전 랭크 #21)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5397850,
+      "name": "Destroy Objects, Zone out Eventually",
+      "detail": "Top 65에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 3691230,
+      "name": "Precious Feather",
+      "detail": "Top 65에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4372450,
+      "name": "Almarti: Trade in the Woods",
+      "detail": "Top 65에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4919010,
+      "name": "Exoset",
+      "detail": "Top 65에서 이탈 (이전 랭크 #19)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4865380,
+      "name": "Monster Cruncher",
+      "detail": "Top 65에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5578730,
+      "name": "No, I'm Not Addicted to Opening Packs",
+      "detail": "Top 65에서 이탈 (이전 랭크 #30)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 4809070,
+      "name": "Idle Pixel Battle",
+      "detail": "Top 65에서 이탈 (이전 랭크 #26)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 1647220,
+      "name": "Once,in Times of Chaos",
+      "detail": "Top 65에서 이탈 (이전 랭크 #8)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5372790,
+      "name": "Mini Grid",
+      "detail": "Top 65에서 이탈 (이전 랭크 #28)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dropped",
+      "appid": 5145340,
+      "name": "Sam, We Talked About This",
+      "detail": "Top 65에서 이탈 (이전 랭크 #27)"
+    },
     {
       "date": "2026-12-02",
       "type": "new_entry",
@@ -13442,5 +13876,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "7948aa050023df7e5b9d"
+  "snapshotId": "401bf80e36b2ff888b87"
 }

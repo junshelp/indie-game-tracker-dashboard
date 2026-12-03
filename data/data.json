@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T00:04:30Z",
-  "asOfDate": "2026-12-02",
-  "snapshotId": "73f4a54e439fc9382de7",
+  "generatedAt": "2026-12-03T00:06:41Z",
+  "asOfDate": "2026-12-03",
+  "snapshotId": "c2fad1f85b08d05d69b2",
   "events": [
     {
       "id": "evt-000",
@@ -1552,7 +1552,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://xrkaigi.com/",
-      "status": "upcoming",
+      "status": "past",
       "month": 11
     },
     {
@@ -1584,7 +1584,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://gtmf.jp/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1616,6 +1616,22 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://geight.io/geight-official/2026-g-eight-tickets-on-sale-2/",
+      "status": "upcoming",
+      "month": 12
+    },
+    {
+      "id": "evt-1592046f3bf631db4034",
+      "name": "新物集BGM游戏展·上海站 (2026)",
+      "country": "🇨🇳 중국",
+      "countryCode": "CN",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "venue": "상하이 민항구 虹桥品汇 B栋 3층",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "입장권 판매 중",
+      "submissionStatus": "unknown",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1006880",
       "status": "upcoming",
       "month": 12
     },
@@ -1813,15 +1829,15 @@
     }
   ],
   "summary": {
-    "totalEvents": 113,
-    "upcomingEvents": 16,
-    "pastEvents": 97,
+    "totalEvents": 114,
+    "upcomingEvents": 15,
+    "pastEvents": 99,
     "upcoming30Days": 15,
     "byCountry": {
       "JP": 81,
       "KR": 19,
       "ONLINE": 4,
-      "CN": 6,
+      "CN": 7,
       "TH": 1,
       "TW": 1,
       "OTHER": 1
@@ -1832,7 +1848,7 @@
       "공모전": 2,
       "마켓": 4,
       "컨퍼런스": 7,
-      "기타": 27,
+      "기타": 28,
       "동인": 5,
       "게임잼": 1
     },
@@ -1848,7 +1864,7 @@
       "9": 11,
       "10": 17,
       "11": 18,
-      "12": 16
+      "12": 17
     },
     "byYearMonth": {
       "2026-01": 4,
@@ -1862,7 +1878,7 @@
       "2026-09": 11,
       "2026-10": 17,
       "2026-11": 18,
-      "2026-12": 16
+      "2026-12": 17
     },
     "submissionOpen": 0,
     "dateRange": {
