@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T00:06:41Z",
-  "asOfDate": "2026-12-03",
-  "snapshotId": "c2fad1f85b08d05d69b2",
+  "generatedAt": "2026-12-04T00:05:39Z",
+  "asOfDate": "2026-12-04",
+  "snapshotId": "4049b6a35c5042da8435",
   "events": [
     {
       "id": "evt-000",
@@ -1588,6 +1588,22 @@
       "month": 12
     },
     {
+      "id": "evt-d49e04d1d322590946e0",
+      "name": "GodotCon Tokyo 2026",
+      "country": "🇯🇵 일본",
+      "countryCode": "JP",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "venue": "도쿄 미나토구 다마치센터빌딩 피아타 3층",
+      "type": "festival",
+      "typeLabel": "페스티벌",
+      "submissionPeriod": "당일",
+      "submissionStatus": "unknown",
+      "url": "https://conference.godotengine.org/JP/2026/",
+      "status": "upcoming",
+      "month": 12
+    },
+    {
       "id": "evt-100",
       "name": "AGF 2026 (Anime×Game Festival)",
       "country": "🇰🇷 한국",
@@ -1829,12 +1845,12 @@
     }
   ],
   "summary": {
-    "totalEvents": 114,
-    "upcomingEvents": 15,
+    "totalEvents": 115,
+    "upcomingEvents": 16,
     "pastEvents": 99,
-    "upcoming30Days": 15,
+    "upcoming30Days": 16,
     "byCountry": {
-      "JP": 81,
+      "JP": 82,
       "KR": 19,
       "ONLINE": 4,
       "CN": 7,
@@ -1844,7 +1860,7 @@
     },
     "byType": {
       "전시회": 35,
-      "페스티벌": 32,
+      "페스티벌": 33,
       "공모전": 2,
       "마켓": 4,
       "컨퍼런스": 7,
@@ -1864,7 +1880,7 @@
       "9": 11,
       "10": 17,
       "11": 18,
-      "12": 17
+      "12": 18
     },
     "byYearMonth": {
       "2026-01": 4,
@@ -1878,7 +1894,7 @@
       "2026-09": 11,
       "2026-10": 17,
       "2026-11": 18,
-      "2026-12": 17
+      "2026-12": 18
     },
     "submissionOpen": 0,
     "dateRange": {
