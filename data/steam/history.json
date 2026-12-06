@@ -1,6 +1,272 @@
 {
-  "updatedAt": "2026-12-05T00:05:54Z",
+  "updatedAt": "2026-12-06T00:03:25Z",
   "changes": [
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 4846880,
+      "name": "Dogfight Era: Origins",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 5684390,
+      "name": "Little Kingdom Xiangqi - Outfit Pack",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #18)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 5289670,
+      "name": "Soul Gathering",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 5572360,
+      "name": "OverWorked: Santa's Workshop",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 5451750,
+      "name": "Rope Untangle",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 4696280,
+      "name": "Death by Taxes",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 4879420,
+      "name": "BELTFED",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "new_entry",
+      "appid": 5649470,
+      "name": "Voxel Zoo Tycoon Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 5581480,
+      "name": "Heroes of the Forgotten Land",
+      "detail": "Top 63에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 4164330,
+      "name": "Oomi’s Nook",
+      "detail": "Top 63에서 이탈 (이전 랭크 #10)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 5320140,
+      "name": "The Legend of Pepino",
+      "detail": "Top 63에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 5002300,
+      "name": "My Otaku Girlfriend",
+      "detail": "Top 63에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 2828020,
+      "name": "Citystate Metropolis",
+      "detail": "Top 63에서 이탈 (이전 랭크 #28)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 5673720,
+      "name": "A WEEK TO REMEMBER",
+      "detail": "Top 63에서 이탈 (이전 랭크 #15)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 4459420,
+      "name": "Moonlight Cornelia",
+      "detail": "Top 63에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "dropped",
+      "appid": 5409470,
+      "name": "睡眠姦!! 幻想鄉的少女 ~令視界搖晃的妖怪兔~",
+      "detail": "Top 63에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5678720,
+      "name": "魔境王",
+      "detail": "랭크 변동: #26 → #20 (↑6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5608340,
+      "name": "Little Kingdom Xiangqi",
+      "detail": "랭크 변동: #23 → #16 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5355930,
+      "name": "Retro Game Collector Simulator",
+      "detail": "랭크 변동: #28 → #21 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5563130,
+      "name": "Too Fun",
+      "detail": "랭크 변동: #18 → #11 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5016990,
+      "name": "Desktop Forge",
+      "detail": "랭크 변동: #25 → #19 (↑6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5098280,
+      "name": "RIGGED2EXPLODE",
+      "detail": "랭크 변동: #11 → #5 (↑6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5642410,
+      "name": "The Willing",
+      "detail": "랭크 변동: #12 → #6 (↑6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5353020,
+      "name": "3D Printing Store Simulator",
+      "detail": "랭크 변동: #8 → #3 (↑5)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 3573190,
+      "name": "Revive! Onsen Town!",
+      "detail": "랭크 변동: #14 → #8 (↑6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5465540,
+      "name": "First Bag",
+      "detail": "랭크 변동: #21 → #15 (↑6)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5540170,
+      "name": "Idle Puzzler",
+      "detail": "랭크 변동: #16 → #9 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5630660,
+      "name": "ChopZPT",
+      "detail": "랭크 변동: #29 → #24 (↑5)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5549900,
+      "name": "Ancient Moves: Royal Game of Ur",
+      "detail": "랭크 변동: #22 → #14 (↑8)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5387980,
+      "name": "Ragdoll Ranch",
+      "detail": "랭크 변동: #27 → #22 (↑5)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5532670,
+      "name": "ONE MILLION CUBES",
+      "detail": "랭크 변동: #7 → #2 (↑5)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5207770,
+      "name": "Seperated!",
+      "detail": "랭크 변동: #24 → #17 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 4502760,
+      "name": "Beeline",
+      "detail": "랭크 변동: #9 → #4 (↑5)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5595120,
+      "name": "Dig Up",
+      "detail": "랭크 변동: #20 → #13 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5677180,
+      "name": "Vylune",
+      "detail": "랭크 변동: #17 → #10 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 5499640,
+      "name": "Tidy KunKun Store",
+      "detail": "랭크 변동: #19 → #12 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 4993020,
+      "name": "The Edutainment Vortex Diner",
+      "detail": "랭크 변동: #30 → #23 (↑7)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "rank_change",
+      "appid": 4168190,
+      "name": "Crimson Banner: War of Liberation",
+      "detail": "랭크 변동: #13 → #7 (↑6)"
+    },
     {
       "date": "2026-12-05",
       "type": "new_entry",
@@ -14730,5 +14996,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "8ae5bc1d4a4327578053"
+  "snapshotId": "4878edc33f52a0a63936"
 }
