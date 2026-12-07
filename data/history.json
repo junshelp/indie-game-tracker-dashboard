@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-06T00:02:42Z",
+  "updatedAt": "2026-12-07T00:06:33Z",
   "events": [
+    {
+      "date": "2026-12-07",
+      "type": "discovered",
+      "eventId": "evt-905d7d826b7e9df60a32",
+      "name": "GAME PIT TOKYO 2027",
+      "detail": "신규 발견 (🇯🇵 일본)",
+      "country": "🇯🇵 일본"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "confirmed",
+      "eventId": "evt-fb89b61d22264e437431",
+      "name": "Korea Indiegame Showcase 2026",
+      "detail": "접수 기간 확정: 마감 (Biz Day 11/13-12/3, 서포터즈·평가단 ~11/15)",
+      "country": "🇰🇷 한국"
+    },
     {
       "date": "2026-12-04",
       "type": "discovered",
@@ -994,6 +1010,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 115,
-  "snapshotId": "cf80419cc0b3e9812a3f"
+  "totalTracked": 116,
+  "snapshotId": "e8e21518e36f5a5c0080"
 }

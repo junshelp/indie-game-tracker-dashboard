@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T00:02:42Z",
-  "kstDate": "2026-12-06",
+  "generatedAt": "2026-12-07T00:06:33Z",
+  "kstDate": "2026-12-07",
   "monthly": {
     "1월": {
-      "total": 4,
+      "total": 5,
       "byCountry": {
-        "JP": 4
+        "JP": 5
       },
       "events": [
         {
@@ -33,6 +33,13 @@
           "name": "GAME PIT TOKYO 2026",
           "startDate": "2026-01-24",
           "endDate": "2026-01-24",
+          "type": "전시회",
+          "country": "JP"
+        },
+        {
+          "name": "GAME PIT TOKYO 2027",
+          "startDate": "2027-01-23",
+          "endDate": "2027-01-23",
           "type": "전시회",
           "country": "JP"
         }
@@ -923,11 +930,11 @@
     }
   },
   "weekly": {
-    "newDiscoveries": 2,
+    "newDiscoveries": 3,
     "dateChanges": 0,
-    "submissionUpdates": 0,
-    "totalChanges": 2,
+    "submissionUpdates": 1,
+    "totalChanges": 4,
     "note": ""
   },
-  "snapshotId": "cf80419cc0b3e9812a3f"
+  "snapshotId": "e8e21518e36f5a5c0080"
 }

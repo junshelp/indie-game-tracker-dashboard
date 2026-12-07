@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T00:02:42Z",
-  "asOfDate": "2026-12-06",
-  "snapshotId": "cf80419cc0b3e9812a3f",
+  "generatedAt": "2026-12-07T00:06:33Z",
+  "asOfDate": "2026-12-07",
+  "snapshotId": "e8e21518e36f5a5c0080",
   "events": [
     {
       "id": "evt-000",
@@ -1616,7 +1616,7 @@
       "submissionPeriod": "마감",
       "submissionStatus": "closed",
       "url": "https://agfkorea.com/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1632,7 +1632,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://geight.io/geight-official/2026-g-eight-tickets-on-sale-2/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1648,7 +1648,7 @@
       "submissionPeriod": "입장권 판매 중",
       "submissionStatus": "unknown",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006880",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1677,7 +1677,7 @@
       "venue": "경기 성남 판교 그래비티조선서울 B1 스페이스볼룸",
       "type": "other",
       "typeLabel": "기타",
-      "submissionPeriod": "마감 (서포터즈·평가단 ~11/15)",
+      "submissionPeriod": "마감 (Biz Day 11/13-12/3, 서포터즈·평가단 ~11/15)",
       "submissionStatus": "closed",
       "url": "https://koreaindiegameshowcase.kr/",
       "status": "upcoming",
@@ -1842,15 +1842,31 @@
       "url": "https://www.comiket.co.jp/",
       "status": "upcoming",
       "month": 12
+    },
+    {
+      "id": "evt-905d7d826b7e9df60a32",
+      "name": "GAME PIT TOKYO 2027",
+      "country": "🇯🇵 일본",
+      "countryCode": "JP",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "venue": "도쿄 신주쿠 宝塚大学 東京新宿キャンパス (교실 또는 학생홀 예정)",
+      "type": "expo",
+      "typeLabel": "전시회",
+      "submissionPeriod": "사전 등록 12/14 마감 · 작품 정보 12/18 마감",
+      "submissionStatus": "closed",
+      "url": "https://gamepit.tokyo/",
+      "status": "upcoming",
+      "month": 1
     }
   ],
   "summary": {
-    "totalEvents": 115,
-    "upcomingEvents": 15,
-    "pastEvents": 100,
+    "totalEvents": 116,
+    "upcomingEvents": 13,
+    "pastEvents": 103,
     "upcoming30Days": 11,
     "byCountry": {
-      "JP": 82,
+      "JP": 83,
       "KR": 19,
       "ONLINE": 4,
       "CN": 7,
@@ -1859,7 +1875,7 @@
       "OTHER": 1
     },
     "byType": {
-      "전시회": 35,
+      "전시회": 36,
       "페스티벌": 33,
       "공모전": 2,
       "마켓": 4,
@@ -1869,7 +1885,7 @@
       "게임잼": 1
     },
     "byMonth": {
-      "1": 4,
+      "1": 5,
       "2": 5,
       "3": 5,
       "4": 2,
@@ -1894,12 +1910,13 @@
       "2026-09": 11,
       "2026-10": 17,
       "2026-11": 18,
-      "2026-12": 18
+      "2026-12": 18,
+      "2027-01": 1
     },
     "submissionOpen": 0,
     "dateRange": {
       "earliest": "2026-01-10",
-      "latest": "2026-12-31"
+      "latest": "2027-01-23"
     }
   }
 }

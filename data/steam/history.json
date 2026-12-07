@@ -1,6 +1,237 @@
 {
-  "updatedAt": "2026-12-06T00:03:25Z",
+  "updatedAt": "2026-12-07T00:07:12Z",
   "changes": [
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5238110,
+      "name": "Roll N' Rage",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5580450,
+      "name": "牛马的涌现",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5185890,
+      "name": "Zombies Aren't Real",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5641790,
+      "name": "Corebreaker: The Sphere Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #2)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 3284200,
+      "name": "Muri: Wildwoods",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 4347770,
+      "name": "Fiets-Together",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5590220,
+      "name": "Planet Defender Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5623600,
+      "name": "Tidy Up the Cars Together",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 4139890,
+      "name": "TROLLHEIM: GNOMES",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 4838650,
+      "name": "The Cardian - Light the Shrines",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "new_entry",
+      "appid": 5228190,
+      "name": "Last Store on Earth Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5678720,
+      "name": "魔境王",
+      "detail": "Top 64에서 이탈 (이전 랭크 #20)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5684390,
+      "name": "Little Kingdom Xiangqi - Outfit Pack",
+      "detail": "Top 64에서 이탈 (이전 랭크 #18)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5451750,
+      "name": "Rope Untangle",
+      "detail": "Top 64에서 이탈 (이전 랭크 #25)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5098280,
+      "name": "RIGGED2EXPLODE",
+      "detail": "Top 64에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 4502760,
+      "name": "Beeline",
+      "detail": "Top 64에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5459660,
+      "name": "Stock Den",
+      "detail": "Top 64에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5608340,
+      "name": "Little Kingdom Xiangqi",
+      "detail": "Top 64에서 이탈 (이전 랭크 #16)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5207770,
+      "name": "Seperated!",
+      "detail": "Top 64에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5353020,
+      "name": "3D Printing Store Simulator",
+      "detail": "Top 64에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "dropped",
+      "appid": 5532670,
+      "name": "ONE MILLION CUBES",
+      "detail": "Top 64에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5572360,
+      "name": "OverWorked: Santa's Workshop",
+      "detail": "랭크 변동: #30 → #21 (↑9)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5355930,
+      "name": "Retro Game Collector Simulator",
+      "detail": "랭크 변동: #21 → #15 (↑6)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5016990,
+      "name": "Desktop Forge",
+      "detail": "랭크 변동: #19 → #12 (↑7)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 4846880,
+      "name": "Dogfight Era: Origins",
+      "detail": "랭크 변동: #29 → #20 (↑9)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5642410,
+      "name": "The Willing",
+      "detail": "랭크 변동: #6 → #1 (↑5)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5649470,
+      "name": "Voxel Zoo Tycoon Demo",
+      "detail": "랭크 변동: #26 → #17 (↑9)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5465540,
+      "name": "First Bag",
+      "detail": "랭크 변동: #15 → #10 (↑5)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5630660,
+      "name": "ChopZPT",
+      "detail": "랭크 변동: #24 → #13 (↑11)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5387980,
+      "name": "Ragdoll Ranch",
+      "detail": "랭크 변동: #22 → #16 (↑6)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 5289670,
+      "name": "Soul Gathering",
+      "detail": "랭크 변동: #27 → #18 (↑9)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 4696280,
+      "name": "Death by Taxes",
+      "detail": "랭크 변동: #28 → #19 (↑9)"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "rank_change",
+      "appid": 4993020,
+      "name": "The Edutainment Vortex Diner",
+      "detail": "랭크 변동: #23 → #14 (↑9)"
+    },
     {
       "date": "2026-12-06",
       "type": "new_entry",
@@ -14996,5 +15227,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "4878edc33f52a0a63936"
+  "snapshotId": "2dc705185e558e0048a2"
 }
