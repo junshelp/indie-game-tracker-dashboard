@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T00:06:33Z",
-  "asOfDate": "2026-12-07",
-  "snapshotId": "e8e21518e36f5a5c0080",
+  "generatedAt": "2026-12-08T00:11:46Z",
+  "asOfDate": "2026-12-08",
+  "snapshotId": "1c6c124650aa50d01eb9",
   "events": [
     {
       "id": "evt-000",
@@ -1677,7 +1677,7 @@
       "venue": "경기 성남 판교 그래비티조선서울 B1 스페이스볼룸",
       "type": "other",
       "typeLabel": "기타",
-      "submissionPeriod": "마감 (Biz Day 11/13-12/3, 서포터즈·평가단 ~11/15)",
+      "submissionPeriod": "마감 (서포터즈·평가단 ~11/15)",
       "submissionStatus": "closed",
       "url": "https://koreaindiegameshowcase.kr/",
       "status": "upcoming",
@@ -1850,10 +1850,10 @@
       "countryCode": "JP",
       "startDate": "2027-01-23",
       "endDate": "2027-01-23",
-      "venue": "도쿄 신주쿠 宝塚大学 東京新宿キャンパス (교실 또는 학생홀 예정)",
+      "venue": "도쿄 신주쿠 宝塚大学 東京新宿キャンパス",
       "type": "expo",
       "typeLabel": "전시회",
-      "submissionPeriod": "사전 등록 12/14 마감 · 작품 정보 12/18 마감",
+      "submissionPeriod": "참가 모집 종료",
       "submissionStatus": "closed",
       "url": "https://gamepit.tokyo/",
       "status": "upcoming",
