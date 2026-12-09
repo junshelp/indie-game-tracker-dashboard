@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:12:24Z",
+  "generatedAt": "2026-12-09T00:03:39Z",
   "games": [
     {
       "steam_rank": 1,
@@ -89,41 +89,11 @@
     },
     {
       "steam_rank": 4,
-      "appid": 4150720,
-      "name": "Drunken Goddess Reflux",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "wishlist_rank": 4,
-      "source": "top_wishlisted",
-      "developers": [
-        "Alliance Arts",
-        "WHO YOU"
-      ],
-      "publishers": [
-        " Alliance Arts"
-      ],
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Face off in a Russian roulette drinking survival with a demon who'd kill for you—or kill you—where it's puke or be puked on for your soul. The more you drink, the more the rules break down, until it a",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1795839072",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-07T00:07:03Z",
-      "metadataStatus": "cached",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4150720/"
-    },
-    {
-      "steam_rank": 5,
       "appid": 5072600,
       "name": "Family Time",
       "release_date": "Q1 2027",
       "review_summary": "",
-      "wishlist_rank": 5,
+      "wishlist_rank": 4,
       "source": "top_wishlisted",
       "developers": [
         "sgthale"
@@ -148,12 +118,12 @@
       "store_url": "https://store.steampowered.com/app/5072600/"
     },
     {
-      "steam_rank": 6,
+      "steam_rank": 5,
       "appid": 2295170,
       "name": "Emberville",
       "release_date": "7 Jan, 2027",
       "review_summary": "",
-      "wishlist_rank": 6,
+      "wishlist_rank": 5,
       "source": "top_wishlisted",
       "developers": [
         "Cygnus Cross"
@@ -179,12 +149,12 @@
       "store_url": "https://store.steampowered.com/app/2295170/"
     },
     {
-      "steam_rank": 7,
+      "steam_rank": 6,
       "appid": 3255110,
       "name": "Grave Seasons",
       "release_date": "9 Mar, 2027",
       "review_summary": "",
-      "wishlist_rank": 7,
+      "wishlist_rank": 6,
       "source": "top_wishlisted",
       "developers": [
         "Perfect Garbage"
@@ -209,12 +179,12 @@
       "store_url": "https://store.steampowered.com/app/3255110/"
     },
     {
-      "steam_rank": 8,
+      "steam_rank": 7,
       "appid": 3864580,
       "name": "P.O.N.",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 8,
+      "wishlist_rank": 7,
       "source": "top_wishlisted",
       "developers": [
         "Team VAC"
@@ -238,12 +208,12 @@
       "store_url": "https://store.steampowered.com/app/3864580/"
     },
     {
-      "steam_rank": 9,
+      "steam_rank": 8,
       "appid": 2610770,
       "name": "Dust Front RTS",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 9,
+      "wishlist_rank": 8,
       "source": "top_wishlisted",
       "developers": [
         "rtsDimon"
@@ -266,12 +236,12 @@
       "store_url": "https://store.steampowered.com/app/2610770/"
     },
     {
-      "steam_rank": 10,
+      "steam_rank": 9,
       "appid": 2318330,
       "name": "Neverway",
       "release_date": "2027",
       "review_summary": "",
-      "wishlist_rank": 10,
+      "wishlist_rank": 9,
       "source": "top_wishlisted",
       "developers": [
         "Coldblood Inc."
@@ -296,12 +266,12 @@
       "store_url": "https://store.steampowered.com/app/2318330/"
     },
     {
-      "steam_rank": 11,
+      "steam_rank": 10,
       "appid": 1228610,
       "name": "KARLSON",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 11,
+      "wishlist_rank": 10,
       "source": "top_wishlisted",
       "developers": [
         "Dani"
@@ -326,12 +296,12 @@
       "store_url": "https://store.steampowered.com/app/1228610/"
     },
     {
-      "steam_rank": 12,
+      "steam_rank": 11,
       "appid": 4915700,
       "name": "Ebbtide",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 12,
+      "wishlist_rank": 11,
       "source": "top_wishlisted",
       "developers": [
         "ProjectAlive"
@@ -355,12 +325,12 @@
       "store_url": "https://store.steampowered.com/app/4915700/"
     },
     {
-      "steam_rank": 13,
+      "steam_rank": 12,
       "appid": 1586260,
       "name": "BLACKFROST: The Long Dark 2",
       "release_date": "2027",
       "review_summary": "",
-      "wishlist_rank": 13,
+      "wishlist_rank": 12,
       "source": "top_wishlisted",
       "developers": [
         "Hinterland Studio Inc."
@@ -386,12 +356,12 @@
       "store_url": "https://store.steampowered.com/app/1586260/"
     },
     {
-      "steam_rank": 14,
+      "steam_rank": 13,
       "appid": 1536500,
       "name": "Euro Truck Simulator 2 - Heart of Russia",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 14,
+      "wishlist_rank": 13,
       "source": "top_wishlisted",
       "developers": [
         "SCS Software"
@@ -414,12 +384,12 @@
       "store_url": "https://store.steampowered.com/app/1536500/"
     },
     {
-      "steam_rank": 15,
+      "steam_rank": 14,
       "appid": 2454980,
       "name": "Drakantos",
       "release_date": "April 2027",
       "review_summary": "",
-      "wishlist_rank": 15,
+      "wishlist_rank": 14,
       "source": "top_wishlisted",
       "developers": [
         "Wingeon Game Studios LLC"
@@ -446,12 +416,12 @@
       "store_url": "https://store.steampowered.com/app/2454980/"
     },
     {
-      "steam_rank": 16,
+      "steam_rank": 15,
       "appid": 4031890,
       "name": "Palworld: Palfarm",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 16,
+      "wishlist_rank": 15,
       "source": "top_wishlisted",
       "developers": [
         "Pocketpair"
@@ -475,12 +445,12 @@
       "store_url": "https://store.steampowered.com/app/4031890/"
     },
     {
-      "steam_rank": 17,
+      "steam_rank": 16,
       "appid": 4258290,
       "name": "We Are So Cooked",
       "release_date": "Q1 2027",
       "review_summary": "",
-      "wishlist_rank": 17,
+      "wishlist_rank": 16,
       "source": "top_wishlisted",
       "developers": [
         "Dwarven Brothers"
@@ -503,12 +473,12 @@
       "store_url": "https://store.steampowered.com/app/4258290/"
     },
     {
-      "steam_rank": 18,
+      "steam_rank": 17,
       "appid": 4614080,
       "name": "Cartel Pilots Wanted",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 18,
+      "wishlist_rank": 17,
       "source": "top_wishlisted",
       "developers": [
         "OldYacht"
@@ -533,12 +503,12 @@
       "store_url": "https://store.steampowered.com/app/4614080/"
     },
     {
-      "steam_rank": 19,
+      "steam_rank": 18,
       "appid": 4293910,
       "name": "XenoFeels",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 19,
+      "wishlist_rank": 18,
       "source": "top_wishlisted",
       "developers": [
         " KotaMota Games"
@@ -563,12 +533,12 @@
       "store_url": "https://store.steampowered.com/app/4293910/"
     },
     {
-      "steam_rank": 20,
+      "steam_rank": 19,
       "appid": 2376260,
       "name": "Mariachi Legends",
       "release_date": "27 Apr, 2027",
       "review_summary": "",
-      "wishlist_rank": 20,
+      "wishlist_rank": 19,
       "source": "top_wishlisted",
       "developers": [
         "Halberd Studios"
@@ -592,12 +562,12 @@
       "store_url": "https://store.steampowered.com/app/2376260/"
     },
     {
-      "steam_rank": 21,
+      "steam_rank": 20,
       "appid": 3426150,
       "name": "I Have No Change",
       "release_date": "2027",
       "review_summary": "",
-      "wishlist_rank": 21,
+      "wishlist_rank": 20,
       "source": "top_wishlisted",
       "developers": [
         "Studio Rassvet"
@@ -620,12 +590,12 @@
       "store_url": "https://store.steampowered.com/app/3426150/"
     },
     {
-      "steam_rank": 22,
+      "steam_rank": 21,
       "appid": 2254950,
       "name": "The Eternal Life of Goldman",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 22,
+      "wishlist_rank": 21,
       "source": "top_wishlisted",
       "developers": [
         "Weappy Studio"
@@ -649,12 +619,12 @@
       "store_url": "https://store.steampowered.com/app/2254950/"
     },
     {
-      "steam_rank": 23,
+      "steam_rank": 22,
       "appid": 4348760,
       "name": "Totally Secure Airport",
       "release_date": "Coming soon",
       "review_summary": "",
-      "wishlist_rank": 23,
+      "wishlist_rank": 22,
       "source": "top_wishlisted",
       "developers": [
         "Longpines Games"
@@ -678,12 +648,12 @@
       "store_url": "https://store.steampowered.com/app/4348760/"
     },
     {
-      "steam_rank": 24,
+      "steam_rank": 23,
       "appid": 1728620,
       "name": "IKUMA - The Frozen Compass",
       "release_date": "2027",
       "review_summary": "",
-      "wishlist_rank": 24,
+      "wishlist_rank": 23,
       "source": "top_wishlisted",
       "developers": [
         "Mooneye Studios"
@@ -707,12 +677,12 @@
       "store_url": "https://store.steampowered.com/app/1728620/"
     },
     {
-      "steam_rank": 25,
+      "steam_rank": 24,
       "appid": 2595260,
       "name": "RECUR",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 25,
+      "wishlist_rank": 24,
       "source": "top_wishlisted",
       "developers": [
         "kaleidoscube"
@@ -735,12 +705,12 @@
       "store_url": "https://store.steampowered.com/app/2595260/"
     },
     {
-      "steam_rank": 26,
+      "steam_rank": 25,
       "appid": 5276140,
       "name": "Satisfactory - Core Values Expansion",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 26,
+      "wishlist_rank": 25,
       "source": "top_wishlisted",
       "developers": [
         "Coffee Stain Studios"
@@ -765,12 +735,12 @@
       "store_url": "https://store.steampowered.com/app/5276140/"
     },
     {
-      "steam_rank": 27,
+      "steam_rank": 26,
       "appid": 1977610,
       "name": "Long Gone",
       "release_date": "2027",
       "review_summary": "",
-      "wishlist_rank": 27,
+      "wishlist_rank": 26,
       "source": "top_wishlisted",
       "developers": [
         "Hillfort Games"
@@ -794,12 +764,12 @@
       "store_url": "https://store.steampowered.com/app/1977610/"
     },
     {
-      "steam_rank": 28,
+      "steam_rank": 27,
       "appid": 2017940,
       "name": "Pony Island 2: Panda Circus",
       "release_date": "27 Apr, 2027",
       "review_summary": "",
-      "wishlist_rank": 28,
+      "wishlist_rank": 27,
       "source": "top_wishlisted",
       "developers": [
         "Daniel Mullins Games"
@@ -822,12 +792,12 @@
       "store_url": "https://store.steampowered.com/app/2017940/"
     },
     {
-      "steam_rank": 29,
+      "steam_rank": 28,
       "appid": 4879420,
       "name": "BELTFED",
       "release_date": "2027",
       "review_summary": "",
-      "wishlist_rank": 29,
+      "wishlist_rank": 28,
       "source": "top_wishlisted",
       "developers": [
         "Hello World Studios"
@@ -850,12 +820,12 @@
       "store_url": "https://store.steampowered.com/app/4879420/"
     },
     {
-      "steam_rank": 30,
+      "steam_rank": 29,
       "appid": 3590650,
       "name": "OKU",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 30,
+      "wishlist_rank": 29,
       "source": "top_wishlisted",
       "developers": [
         "Irox Games"
@@ -879,482 +849,75 @@
       "store_url": "https://store.steampowered.com/app/3590650/"
     },
     {
+      "steam_rank": 30,
+      "appid": 2024600,
+      "name": "Into The Unwell",
+      "release_date": "2027",
+      "review_summary": "",
+      "wishlist_rank": 30,
+      "source": "top_wishlisted",
+      "metadataStatus": "complete",
+      "developers": [
+        "She Was Such A Good Horse"
+      ],
+      "publishers": [
+        "Coffee Stain Publishing"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Whack-and-slash your inner demons in this third-person roguelite, set in a rubber hose fuelled fever dream! Play 1-3 players as one of several flawed and heavily medicated misfits.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024600/d08b7b6166af9867fb65aae0b06794fc6e2e78b6/header.jpg?t=1791189403",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:05Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/2024600/"
+    },
+    {
       "steam_rank": 1,
-      "appid": 5307660,
-      "name": "FD's Industry Tycoon Demo",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Longplay Studios"
-      ],
-      "publishers": [
-        "Longplay Studios"
-      ],
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation",
-        "Strategy"
-      ],
-      "is_free": true,
-      "coming_soon": true,
-      "short_description": "Build a global industrial empire from a 1990s desktop. A retro business management sim, hand-drawn in pixel art. Alone or in MP: open factories worldwide, broker supply deals across continents, and ac",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307660/ea0ddd87ae996a000e655e71711b467422b74e3b/header.jpg?t=1791507946",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:11:49Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5307660/"
-    },
-    {
-      "steam_rank": 2,
-      "appid": 5598520,
-      "name": "The Garden of Forgotten Blooms",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "宵花工房 / Yoihana Studio"
-      ],
-      "publishers": [
-        "Vplus CO.,LTD"
-      ],
-      "genres": [
-        "Casual",
-        "Indie",
-        "RPG"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "A watercolor gothic idle RPG. Build a five-member party from 42 flower-named companions, enjoy automatic battles and offline rewards, and explore a 15-chapter story. Japanese and Chinese character voi",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598520/7aad4ee70807f88bded40f64ec6984f5bc3fcce5/header.jpg?t=1796601765",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:11:51Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5598520/"
-    },
-    {
-      "steam_rank": 3,
-      "appid": 4207890,
-      "name": "Giri-Jump Star Rush",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "884games"
-      ],
-      "publishers": [
-        "884games"
-      ],
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Experience the ultimate Giri-Jump! Looks impossible, but can you make the jump? Escape all kinds of close calls with a single jump! Master Giri-Jump in this extreme side-scrolling action game! Meticul",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207890/c86816acedfdc56fe54a0e115b64c752b6839f5f/header.jpg?t=1796529152",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:11:53Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4207890/"
-    },
-    {
-      "steam_rank": 4,
-      "appid": 5436190,
-      "name": "バックドロッパーいずな",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Solo Enterprise"
-      ],
-      "publishers": [
-        "Solo Enterprise"
-      ],
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "How strong can you get with nothing but suplexes? At first, you can only throw one enemy. Keep upgrading, and you'll be able to lift heavier foes and slam entire crowds at once. An incremental game wh",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436190/968f7d094d41437b30481cc244a36eedf246df6d/header.jpg?t=1796212638",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:11:55Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5436190/"
-    },
-    {
-      "steam_rank": 5,
-      "appid": 5323840,
-      "name": "Drift.Wav II - Supporter Pack",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Matthew Weston"
-      ],
-      "publishers": [],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual",
-        "Indie",
-        "Racing",
-        "Free To Play"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Support the game and it's development and get loads of customization, animated skins, exclusive rewards and more!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323840/dc3b0312cf1651ff472aa24343d6af7d689b1e15/header.jpg?t=1796491473",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:11:56Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5323840/"
-    },
-    {
-      "steam_rank": 6,
-      "appid": 5323860,
-      "name": "Drift.Wav II - Cop Chase",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Matthew Weston"
-      ],
-      "publishers": [],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual",
-        "Indie",
-        "Racing",
-        "Free To Play"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Fully unlock Cop Chase and get access to a whole bunch of customization options and special vehicles!!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323860/de40c71ec99c4e334711ea2b62defc3b21a3f81b/header.jpg?t=1796491505",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:11:58Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5323860/"
-    },
-    {
-      "steam_rank": 7,
-      "appid": 3753100,
-      "name": "Drift.Wav II",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Matthew Weston"
-      ],
-      "publishers": [
-        "ATR"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual",
-        "Indie",
-        "Racing",
-        "Free To Play"
-      ],
-      "is_free": true,
-      "coming_soon": true,
-      "short_description": "Drift.Wav II - a synth-wave inspired drifting game that does not attempt to emulate actual drifting mechanics. But more serve as a fun game to slide around in single-player or multiplayer with over 20",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753100/90b59c3b0c1434acb8e60302bf95cb2a977b32aa/header.jpg?t=1795214103",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:00Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/3753100/"
-    },
-    {
-      "steam_rank": 8,
-      "appid": 5323850,
-      "name": "Drift.Wav II - Flood Race",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Matthew Weston"
-      ],
-      "publishers": [],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual",
-        "Indie",
-        "Racing",
-        "Free To Play"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Fully unlock Flood Race and get access to a whole bunch of customization options and special vehicles!!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323850/56abc1e060f470c82228ca4e1358cbf09288fe46/header.jpg?t=1792687827",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:02Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5323850/"
-    },
-    {
-      "steam_rank": 9,
-      "appid": 5301730,
-      "name": "Gunfire Reborn - Lunar Melody",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Gunfire Reborn Studio"
-      ],
-      "publishers": [
-        "Duoyi Games"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "The Lunar Melody is arriving!Two new heroes [Lang Yao] and [Loong] are ready to join the adventure with you.Meanwhile, melody in the clouds and moonlight on the sea forge four new weapons: [Firefly], ",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301730/aaa54ca3dd8503a13618176b75c8d31fe265f4fc/header.jpg?t=1796634451",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:04Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5301730/"
-    },
-    {
-      "steam_rank": 10,
-      "appid": 5352940,
-      "name": "DUSKCRAWLER Minesweeper RPG",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "GarageNova"
-      ],
-      "publishers": [
-        "GarageNova"
-      ],
-      "genres": [
-        "Casual",
-        "Indie",
-        "RPG",
-        "Strategy"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Your character walks across the tiles you open, and the monsters move with you — the &quot;Minesweeper × Dungeon RPG&quot; that feels long overdue! No luck, pure logic. Gold, chests and items lie hidd",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352940/3d52d8b6a26bd6bf6b34d71fcf1b81730131c44c/header.jpg?t=1795493232",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:06Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5352940/"
-    },
-    {
-      "steam_rank": 11,
-      "appid": 5352950,
-      "name": "Scrap Slot Arena",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "GarageNova"
-      ],
-      "publishers": [
-        "GarageNova"
-      ],
-      "genres": [
-        "Casual",
-        "Indie",
-        "Strategy"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "An auto-battler where a slot machine builds your robot. Pull the lever, get five pieces of junk, and watch a 15-second physics brawl. Robots trip, misfire and throw each other out of the ring. You get",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352950/c8ad213c841b1560aeb61780c77014974c90d20c/header.jpg?t=1796202178",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:07Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5352950/"
-    },
-    {
-      "steam_rank": 12,
-      "appid": 5403760,
-      "name": "OnlyFarms: Tidy Up! ",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "LanNur"
-      ],
-      "publishers": [
-        "LanNur"
-      ],
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "A cozy first-person animal-sorting adventure where every little creature has a mind of its own! +3000 animals. One island. Total farm chaos! Herd stubborn animals, catch runaway chickens, train your l",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403760/252bf411e6e431aa2c70729f23491382e0f9b668/header.jpg?t=1796050275",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:09Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5403760/"
-    },
-    {
-      "steam_rank": 13,
-      "appid": 5777270,
-      "name": "SCP-294: The Coffee Machine Demo",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "BlindEyeGames"
-      ],
-      "publishers": [
-        "BlindEyeGames"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ],
-      "is_free": true,
-      "coming_soon": true,
-      "short_description": "",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777270/7663d8efd6c47973646c5350841782f86c28e046/header.jpg?t=1796034135",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:11Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5777270/"
-    },
-    {
-      "steam_rank": 14,
-      "appid": 5007660,
-      "name": "Froggous Grove",
-      "release_date": "7 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Bloom³Games"
-      ],
-      "publishers": [
-        "Bloom³Games"
-      ],
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation",
-        "Early Access"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Raise little cube-shaped animals in a voxel marsh you bring back to life. Collect fliescoin, hatch eggs to discover 9 species and them variantes, clear away the trash and redecorate every corner howev",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007660/0d20088f3ec9a8e92a24975cdc5b7ac72134b77c/header.jpg?t=1796657782",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:13Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5007660/"
-    },
-    {
-      "steam_rank": 15,
-      "appid": 4819010,
-      "name": "Ink & Lore",
+      "appid": 5190040,
+      "name": "Pachinko Mayhem",
       "release_date": "8 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
       "metadataStatus": "complete",
       "developers": [
-        "Shintaro Higashi"
+        "hf_game_studio"
       ],
       "publishers": [
-        "Shintaro Higashi"
+        "hf_game_studio"
       ],
       "genres": [
-        "Indie",
-        "RPG",
-        "Strategy"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "A 99-floor roguelike of cards that vanish the moment they're played. Lead two guardians of living stationery into a picture book someone stopped drawing. Your cards are finite: choosing when to spend ",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819010/e52cd69e53b2c0c9efe3232de2d084d735b149c8/header.jpg?t=1796512498",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:15Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4819010/"
-    },
-    {
-      "steam_rank": 16,
-      "appid": 4528660,
-      "name": "Dino Epoch: Fantasy Tale",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "XA Studio"
-      ],
-      "publishers": [
-        "XA Studio"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
         "Casual",
         "Indie",
-        "RPG",
         "Simulation",
         "Strategy",
         "Early Access"
       ],
       "is_free": false,
       "coming_soon": true,
-      "short_description": "《Dino Epoch Fantasy Tale》A boy who chases mythical beasts in ring-toss adventures explores a brand-new world of fantasy creatures, awakens dormant unknown powers, captures companions across the unchar",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528660/2bfb3d3dcb48f4c58d1ed4a41070fd80b0832253/header.jpg?t=1794365022",
+      "short_description": "Pachinko Mayhem brings arcade ball-drops and Japanese pachinko to your screen with wild roguelite builds: a serious machine full of chaotic balls. Early Access launches with 3 core machines, expanding",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190040/b3e7d521abfa97986245eb31db0cf4653f49f2c6/header.jpg?t=1796759218",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:17Z",
+      "metadataCheckedAt": "2026-12-09T00:03:07Z",
       "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4528660/"
+      "store_url": "https://store.steampowered.com/app/5190040/"
     },
     {
-      "steam_rank": 17,
-      "appid": 5191020,
-      "name": "Grass Cutting Game",
+      "steam_rank": 2,
+      "appid": 3840100,
+      "name": "Miraclawns",
       "release_date": "8 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
       "metadataStatus": "complete",
       "developers": [
-        "Whim Circuit"
+        "SE.EED CO.,LTD"
       ],
       "publishers": [
-        "Whim Circuit"
+        "SE.EED CO.,LTD"
       ],
       "genres": [
         "Casual",
@@ -1363,53 +926,419 @@
       ],
       "is_free": false,
       "coming_soon": true,
-      "short_description": "Grow a little patch of grass into a bustling garden in this cute incremental farming game. Harvest, recruit Softlings and draw their routes. Lay Fungal Mats, combine mushroom effects and spend your co",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191020/ab85ed22d76b0f71839e5f90537d794e6f1d86a9/header.jpg?t=1791810690",
+      "short_description": "A unique roguelite strategy where you strengthen slimes through gambling. As the Demon King, use fate-altering bets to boost your small slimes' stats and deploy them to the frontlines. Will your judgm",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840100/b4de8e066d2edacc6b88685a65a64a5cbaab2959/header.jpg?t=1796717687",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:19Z",
+      "metadataCheckedAt": "2026-12-09T00:03:08Z",
       "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5191020/"
+      "store_url": "https://store.steampowered.com/app/3840100/"
     },
     {
-      "steam_rank": 18,
-      "appid": 3123420,
-      "name": "领航员计划 Navigator Project",
+      "steam_rank": 3,
+      "appid": 3676680,
+      "name": "Temple of Glyphs",
       "release_date": "8 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
       "metadataStatus": "complete",
       "developers": [
-        "KATOR Game Studio"
+        " FancygodGame"
       ],
       "publishers": [
-        "KATOR Game Studio"
+        " FancygodGame"
       ],
       "genres": [
-        "Action",
+        "Casual",
         "Indie"
       ],
       "is_free": false,
       "coming_soon": true,
-      "short_description": "A twin-stick bullet hell roguelite with anime-style Navigators to meet and evolve. Dodge barrages, combine weapons and upgrades, chart branching routes, and take on massive bosses. Unlock new Navigato",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123420/f0677d3c8f3243a028235824165e6c7de57a4f9c/header.jpg?t=1796569624",
+      "short_description": "No text, no tutorials—only glyphs and puzzles. Deduce the underlying rules from the puzzles themselves, decipher the enigmatic symbols that express them, and connect tiles to reshape the ancient templ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3676680/061d1d64650244aac2354da9e08fb99203cea6df/header.jpg?t=1796735869",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:21Z",
+      "metadataCheckedAt": "2026-12-09T00:03:10Z",
       "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/3123420/"
+      "store_url": "https://store.steampowered.com/app/3676680/"
     },
     {
-      "steam_rank": 19,
-      "appid": 5127690,
-      "name": "Little Bettas",
+      "steam_rank": 4,
+      "appid": 5716530,
+      "name": "白濁治療",
       "release_date": "8 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
       "metadataStatus": "complete",
       "developers": [
-        "ElaraClub"
+        "おじクラ"
       ],
       "publishers": [
-        "ElaraClub"
+        "おじクラ"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Run a clinic alongside nurse Aoi in this adult simulation adventure. Earn funds and research points through seven examination minigames, develop vaccines, and discover conversations and individual eve",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716530/f7dd49b9f97bd99cc1e0f0a73da537e87d949cde/header.jpg?t=1796619296",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:12Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5716530/"
+    },
+    {
+      "steam_rank": 5,
+      "appid": 5605180,
+      "name": "Old School Golf",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "JBSIMWORKS"
+      ],
+      "publishers": [
+        "JBSIMWORKS"
+      ],
+      "genres": [
+        "Indie",
+        "Sports"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Master the swing, shape your shots, and sink the putt in a retro arcade golf game featuring 14 unique courses, dynamic weather, tournaments, and a full season career.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605180/7428555496fb62366c2536cd3557de46cff0a85f/header.jpg?t=1795749217",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:14Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5605180/"
+    },
+    {
+      "steam_rank": 6,
+      "appid": 5136370,
+      "name": "Femboy & Futa Maidmare",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Naughty Studio"
+      ],
+      "publishers": [
+        "Naughty Studio"
+      ],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "A psychological horror visual novel set in a neon-lit motel. Work the night shift, build relationships with the unusual staff, make choices, and investigate increasingly strange events as the line bet",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136370/11c432f035b55c0948a3fac0df9203eb9630fe5d/header.jpg?t=1796750320",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:16Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5136370/"
+    },
+    {
+      "steam_rank": 7,
+      "appid": 5367810,
+      "name": "Blacksmith of sword master ~ IDLE ~",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "MAF Studio"
+      ],
+      "publishers": [
+        "Naddic Games"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Free To Play",
+        "Early Access"
+      ],
+      "is_free": true,
+      "coming_soon": true,
+      "short_description": "■ Your Own Little Forge, Right on Your Desktop[BoS] Blacksmith of Sword Master ~IDLE~ is an idle RPG that runs in a small corner of your desktop.No matter what you're doing, the training never stops.S",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367810/2d60e93f3e70a3da47281b343cae1a743e1ed2b3/header.jpg?t=1794899119",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:18Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5367810/"
+    },
+    {
+      "steam_rank": 8,
+      "appid": 5432560,
+      "name": "Femboy & Futa Maidmare - After Hours",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Naughty Studio"
+      ],
+      "publishers": [
+        "Naughty Studio"
+      ],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Return to the world of Femboy &amp; Futa Maidmare with After Hours, an additional story chapter that expands the original game. Requires the base game.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432560/11c432f035b55c0948a3fac0df9203eb9630fe5d/header.jpg?t=1796717412",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:20Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5432560/"
+    },
+    {
+      "steam_rank": 9,
+      "appid": 5508960,
+      "name": "Achievement Clicker Pro",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "PotDev"
+      ],
+      "publishers": [
+        "PotDev"
+      ],
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Unlock 100 achievements as you smash targets, reduce their health, and upgrade your hammer! Keep clicking, get stronger, and collect them all in Achievement Clicker Pro!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508960/f26cdadb8f6ac965b571dc351df3d8379a5349e9/header.jpg?t=1796372686",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:22Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5508960/"
+    },
+    {
+      "steam_rank": 10,
+      "appid": 5472150,
+      "name": "Super Tank Rumble: Unlimited",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Lumidia Games"
+      ],
+      "publishers": [
+        "Lumidia Games"
+      ],
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "A 2D physics building game where you build your own tank from a single block and send it into battle. Put your design to the test in tons of missions and real-time 1v1 battles.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472150/704b4ad81f2712833e26d388f33daa37280297b3/header.jpg?t=1796305198",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:24Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5472150/"
+    },
+    {
+      "steam_rank": 11,
+      "appid": 5598400,
+      "name": "Redressement",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Zoarre"
+      ],
+      "publishers": [
+        "Zoarre"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Welcome to the Élysée Palace. You have five years to turn France around and avoid being ousted. In this turn-based political management game, saving the country means making some rather unusual decisi",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598400/a90a105203752e42222b4c7c9ce9232fc1fb49de/header.jpg?t=1796659592",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:25Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5598400/"
+    },
+    {
+      "steam_rank": 12,
+      "appid": 5191130,
+      "name": "Midnight Toybox",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Rabidbit Games"
+      ],
+      "publishers": [
+        "Rabidbit Games"
+      ],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Welcome to the kids' room, tonight's new arrival. At midnight the modified toys wake up, lock a custom-made head-popping collar around your neck, and drag you into a mad death game. Take their soldier",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191130/c9b296260440caa7ab91aded1f823c852e663b7e/header.jpg?t=1796405100",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:27Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5191130/"
+    },
+    {
+      "steam_rank": 13,
+      "appid": 4603100,
+      "name": "ASANA Visual Novel",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Testudo"
+      ],
+      "publishers": [
+        "Testudo"
+      ],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "You're the captain. The ship's cat disagrees. He's N.E.K.O., a godlike AI, and he won't launch a drone until you win the argument. You type it yourself. A sci-fi dark comedy visual novel. Planets keep",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4603100/78b4c36bd96ae1770154069af660992bf5670eff/header.jpg?t=1796618531",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:29Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/4603100/"
+    },
+    {
+      "steam_rank": 14,
+      "appid": 5456460,
+      "name": "GAEKGWI",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "MINTWRAITH STUDIO"
+      ],
+      "publishers": [
+        "MINTWRAITH STUDIO"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "A first-person horror game rooted in Korean folklore. Navigate a village whose paths change with each visit. Learn how its ghosts hunt, conserve your lantern oil, and use charms and ritual tools to es",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456460/af1767922a508ba56f12c57b8c03855c61cac46d/header.jpg?t=1795625078",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:31Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5456460/"
+    },
+    {
+      "steam_rank": 15,
+      "appid": 3306970,
+      "name": "Hina Cast ! : After Dark",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "TeamApplemango"
+      ],
+      "publishers": [
+        "TeamApplemango"
+      ],
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Become Hina, a low-ranked researcher whose theory was rejected by the Royal Academy of Magic. To prove it, she hunts dangerous creatures for samples, funding it all by streaming live on ManaVision. Pa",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306970/7f249a99950dbad698822f7af5f4295114eb1698/header.jpg?t=1796601463",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:33Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/3306970/"
+    },
+    {
+      "steam_rank": 16,
+      "appid": 5623810,
+      "name": "Carpet Forge",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Mizar"
+      ],
+      "publishers": [
+        "Mizar"
+      ],
+      "genres": [
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Bolt weapons and utility modules onto wooden toy vehicles to outsmart broken plastic nightmares. Draft new parts, build deadly card combos, customise your squad mid-battle and defend the playroom in t",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623810/ebc922bd18e47bbb95fd0e9122128aacce22e877/header.jpg?t=1796659442",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:35Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5623810/"
+    },
+    {
+      "steam_rank": 17,
+      "appid": 4868800,
+      "name": "Abyss Haul",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "ArtlogicGames"
+      ],
+      "publishers": [
+        "ArtlogicGames",
+        "Zero Stress"
       ],
       "genres": [
         "Casual",
@@ -1418,142 +1347,201 @@
       ],
       "is_free": false,
       "coming_soon": true,
-      "short_description": "Little Bettas is a cozy aquarium simulation and creature-collecting game where you breed, care for, decorate, and discover beautiful betta fish. Unlock unique colors, patterns, mutations, rare legenda",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127690/6abbc19137edd4de59fcb86aeb75f56c36826c77/header.jpg?t=1796215239",
+      "short_description": "A relaxing incremental fishing simulation, until you dive too deep. Catch fish, sell haul, and upgrade your gear as you descend through glowing waters. Track down legendary creatures, explore increasi",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868800/01bef5bf44016a842a6c7bba3e584a3c515a0fc5/header.jpg?t=1796750997",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:23Z",
+      "metadataCheckedAt": "2026-12-09T00:03:37Z",
       "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5127690/"
+      "store_url": "https://store.steampowered.com/app/4868800/"
     },
     {
-      "steam_rank": 20,
-      "appid": 4430580,
-      "name": "But in briefs",
-      "release_date": "8 Dec, 2026",
+      "steam_rank": 18,
+      "appid": 5603320,
+      "name": "The King is Watching: Crowns of Legends",
+      "release_date": "9 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
       "metadataStatus": "complete",
       "developers": [
-        "Quantized Bit",
-        "badd"
+        "Hypnohead"
+      ],
+      "publishers": [],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Play as Qin Shi Huang, the Dark Lord, and Mycelius the Mushroom King, three legendary rulers with radically different playstyles. Forge elite armies through alchemy, conquer through fear and corruptio",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603320/11e1495c6890c9805f083cbecc8cc3047a3becd3/header.jpg?t=1796209152",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:39Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5603320/"
+    },
+    {
+      "steam_rank": 19,
+      "appid": 5589710,
+      "name": "Hop & Push",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5589710/"
+    },
+    {
+      "steam_rank": 20,
+      "appid": 5167550,
+      "name": "MAR: Millions Are Rising",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5167550/"
+    },
+    {
+      "steam_rank": 21,
+      "appid": 5330960,
+      "name": "Party Rounds",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5330960/"
+    },
+    {
+      "steam_rank": 22,
+      "appid": 4021250,
+      "name": "Pages of Tomorrow",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/4021250/"
+    },
+    {
+      "steam_rank": 23,
+      "appid": 4462080,
+      "name": "Hidden Streets",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/4462080/"
+    },
+    {
+      "steam_rank": 24,
+      "appid": 3798350,
+      "name": "InOut",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/3798350/"
+    },
+    {
+      "steam_rank": 25,
+      "appid": 5024820,
+      "name": "Sneak Kicks: Underground Shop Simulator Demo",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5024820/"
+    },
+    {
+      "steam_rank": 26,
+      "appid": 5687210,
+      "name": "Wonderfall - Supporter Pack",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5687210/"
+    },
+    {
+      "steam_rank": 27,
+      "appid": 5367640,
+      "name": "Iwanu Ga Hana",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5367640/"
+    },
+    {
+      "steam_rank": 28,
+      "appid": 5459770,
+      "name": "Vestige Idle",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5459770/"
+    },
+    {
+      "steam_rank": 29,
+      "appid": 2481240,
+      "name": "HavenCraft",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/2481240/"
+    },
+    {
+      "steam_rank": 30,
+      "appid": 4963950,
+      "name": "Hollow Frames",
+      "release_date": "9 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "missing",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/4963950/"
+    },
+    {
+      "steam_rank": 1,
+      "appid": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "Overwhelmingly Positive",
+      "source": "recent_release",
+      "developers": [
+        "Alliance Arts",
+        "WHO YOU"
       ],
       "publishers": [
-        "badd"
+        " Alliance Arts"
       ],
       "genres": [
-        "Action",
+        "Adventure",
+        "Casual",
         "Indie"
       ],
       "is_free": false,
       "coming_soon": true,
-      "short_description": "Reach the exit… until it runs away, everything collapses, and your pants catch fire. Six zones of chaos in a minimalist platformer.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430580/1819bfe5ed8978fb6a9498b339a4470d1b22e6ad/header.jpg?t=1796675668",
+      "short_description": "Face off in a Russian roulette drinking survival with a demon who'd kill for you—or kill you—where it's puke or be puked on for your soul. The more you drink, the more the rules break down, until it a",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1795839072",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-08T00:12:24Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4430580/"
+      "metadataCheckedAt": "2026-12-07T00:07:03Z",
+      "metadataStatus": "cached",
+      "status": "released",
+      "store_url": "https://store.steampowered.com/app/4150720/"
     },
     {
-      "steam_rank": 21,
-      "appid": 5162770,
-      "name": "Summer for ANT",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5162770/"
-    },
-    {
-      "steam_rank": 22,
-      "appid": 5026980,
-      "name": "My Snake Likes Apples",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5026980/"
-    },
-    {
-      "steam_rank": 23,
-      "appid": 4574740,
-      "name": "The Last Grave Job",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4574740/"
-    },
-    {
-      "steam_rank": 24,
-      "appid": 5578430,
-      "name": "Seedborne Chronicle",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5578430/"
-    },
-    {
-      "steam_rank": 25,
-      "appid": 5731960,
-      "name": "Such a Mess! Demo",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5731960/"
-    },
-    {
-      "steam_rank": 26,
-      "appid": 3885850,
-      "name": "Tour - Chess Puzzles",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/3885850/"
-    },
-    {
-      "steam_rank": 27,
-      "appid": 5419870,
-      "name": "MogriChess",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5419870/"
-    },
-    {
-      "steam_rank": 28,
-      "appid": 5152430,
-      "name": "NEBULA BREAK",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5152430/"
-    },
-    {
-      "steam_rank": 30,
-      "appid": 4340180,
-      "name": "Ash of the Covenant",
-      "release_date": "8 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4340180/"
-    },
-    {
-      "steam_rank": 4,
+      "steam_rank": 9,
       "appid": 4459590,
       "name": "Slotbound",
       "release_date": "12 Nov, 2026",
@@ -1580,7 +1568,34 @@
       "store_url": "https://store.steampowered.com/app/4459590/"
     },
     {
-      "steam_rank": 19,
+      "steam_rank": 22,
+      "appid": 5614680,
+      "name": "Drunken Goddess Reflux - DIGITAL ARTWORKS",
+      "release_date": "8 Dec, 2026",
+      "review_summary": "Positive",
+      "source": "recent_release",
+      "metadataStatus": "complete",
+      "developers": [
+        "Alliance Arts",
+        "WHO YOU"
+      ],
+      "publishers": [],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": false,
+      "short_description": "The digital art book for Drunken Goddess Reflux. Includes a 66-page PDF, plus select illustrations and GIF animations.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614680/06e1392b14cdd5f954107431c81a93416592c0f3/header.jpg?t=1796730701",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-09T00:03:03Z",
+      "status": "released",
+      "store_url": "https://store.steampowered.com/app/5614680/"
+    },
+    {
+      "steam_rank": 26,
       "appid": 5472080,
       "name": "SHRED A BILLION",
       "release_date": "24 Nov, 2026",
@@ -1606,74 +1621,50 @@
       "metadataStatus": "cached",
       "status": "released",
       "store_url": "https://store.steampowered.com/app/5472080/"
-    },
-    {
-      "steam_rank": 25,
-      "appid": 5458210,
-      "name": "How They Built the Pyramids",
-      "release_date": "13 Nov, 2026",
-      "review_summary": "Overwhelmingly Positive",
-      "source": "recent_release",
-      "developers": [
-        "Pattez Games"
-      ],
-      "publishers": [
-        "Pattez Games"
-      ],
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "is_free": false,
-      "coming_soon": false,
-      "short_description": "A chaotic online co-op building game for 1–8 players. Make bricks, build a giant pyramid and turn a small operation into a massive automated production line. Work together, hire help and find increasi",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/e8525d1cf30149534fbc6b2ee780a2dddc2f328b/header.jpg?t=1794589252",
-      "recommendations": 673,
-      "metadataCheckedAt": "2026-11-24T00:03:45Z",
-      "metadataStatus": "cached",
-      "status": "released",
-      "store_url": "https://store.steampowered.com/app/5458210/"
     }
   ],
   "summary": {
-    "total": 62,
-    "free_games": 4,
-    "released": 3,
-    "upcoming": 59,
+    "total": 64,
+    "free_games": 2,
+    "released": 4,
+    "upcoming": 60,
     "wishlisted": 30,
     "genreCount": 11,
-    "metadataMissing": 9,
-    "metadataKnown": 53,
+    "metadataMissing": 12,
+    "metadataKnown": 52,
     "top_genres": [
       [
         "Indie",
-        50
+        48
       ],
       [
         "Adventure",
-        26
-      ],
-      [
-        "Action",
         25
       ],
       [
         "Casual",
-        22
+        18
       ],
       [
         "Simulation",
-        19
+        18
+      ],
+      [
+        "Action",
+        17
       ]
     ],
     "top_developers": [
       [
-        "Matthew Weston",
-        4
+        "Naughty Studio",
+        2
       ],
       [
-        "GarageNova",
+        "Alliance Arts",
+        2
+      ],
+      [
+        "WHO YOU",
         2
       ],
       [
@@ -1683,12 +1674,8 @@
       [
         "Hello Games",
         1
-      ],
-      [
-        "Drama Studios",
-        1
       ]
     ]
   },
-  "snapshotId": "dc51ac1af811e1875fab"
+  "snapshotId": "93171f2454ccaeff3f9b"
 }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:11:46Z",
-  "asOfDate": "2026-12-08",
-  "snapshotId": "1c6c124650aa50d01eb9",
+  "generatedAt": "2026-12-09T00:03:00Z",
+  "asOfDate": "2026-12-09",
+  "snapshotId": "be83e8cbef9d5dd472f7",
   "events": [
     {
       "id": "evt-000",
@@ -1696,7 +1696,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://gtmf.jp/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1862,9 +1862,9 @@
   ],
   "summary": {
     "totalEvents": 116,
-    "upcomingEvents": 13,
-    "pastEvents": 103,
-    "upcoming30Days": 11,
+    "upcomingEvents": 12,
+    "pastEvents": 104,
+    "upcoming30Days": 9,
     "byCountry": {
       "JP": 83,
       "KR": 19,
