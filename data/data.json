@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T00:02:35Z",
-  "asOfDate": "2026-12-10",
-  "snapshotId": "336d29ae40246b0282ab",
+  "generatedAt": "2026-12-11T00:03:59Z",
+  "asOfDate": "2026-12-11",
+  "snapshotId": "63093c092b61f4f78e23",
   "events": [
     {
       "id": "evt-000",
@@ -1680,7 +1680,7 @@
       "submissionPeriod": "마감 (서포터즈·평가단 ~11/15)",
       "submissionStatus": "closed",
       "url": "https://koreaindiegameshowcase.kr/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1862,8 +1862,8 @@
   ],
   "summary": {
     "totalEvents": 116,
-    "upcomingEvents": 12,
-    "pastEvents": 104,
+    "upcomingEvents": 11,
+    "pastEvents": 105,
     "upcoming30Days": 9,
     "byCountry": {
       "JP": 83,
