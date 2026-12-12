@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:03:59Z",
-  "kstDate": "2026-12-11",
+  "generatedAt": "2026-12-12T00:02:44Z",
+  "kstDate": "2026-12-12",
   "monthly": {
     "1월": {
       "total": 5,
@@ -936,5 +936,5 @@
     "totalChanges": 4,
     "note": ""
   },
-  "snapshotId": "63093c092b61f4f78e23"
+  "snapshotId": "00de8486dd490dcbde22"
 }
