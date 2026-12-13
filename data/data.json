@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T00:04:34Z",
+  "generatedAt": "2026-12-13T00:07:08Z",
   "asOfDate": "2026-12-13",
-  "snapshotId": "4145a554b3e67a2cf19b",
+  "snapshotId": "9a2a92c18cba24040921",
   "events": [
     {
       "id": "evt-000",
@@ -1706,12 +1706,12 @@
       "countryCode": "JP",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
-      "venue": "교토 나카교구",
+      "venue": "교토 나카교구 ゼスト御池 + QUESTION",
       "type": "festival",
       "typeLabel": "페스티벌",
-      "submissionPeriod": "",
-      "submissionStatus": "unknown",
-      "url": "https://note.com/ririka_y_/n/n00fe303bbe0c",
+      "submissionPeriod": "종료",
+      "submissionStatus": "closed",
+      "url": "https://kyotogameholiday.com/",
       "status": "past",
       "month": 12
     },

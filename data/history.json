@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-13T00:04:34Z",
+  "updatedAt": "2026-12-13T00:07:08Z",
   "events": [
+    {
+      "date": "2026-12-13",
+      "type": "confirmed",
+      "eventId": "evt-103",
+      "name": "京都ゲームホリデー",
+      "detail": "접수 기간 확정: 종료",
+      "country": "🇯🇵 일본"
+    },
     {
       "date": "2026-12-13",
       "type": "discovered",
@@ -1035,5 +1043,5 @@
     }
   ],
   "totalTracked": 117,
-  "snapshotId": "4145a554b3e67a2cf19b"
+  "snapshotId": "9a2a92c18cba24040921"
 }
