@@ -1,6 +1,307 @@
 {
-  "updatedAt": "2026-12-12T00:04:13Z",
+  "updatedAt": "2026-12-13T00:05:17Z",
   "changes": [
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 4969600,
+      "name": "Pine Creek: Prologue",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 4501960,
+      "name": "HAIGLA",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5633640,
+      "name": "Decision Maker",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5702090,
+      "name": "Morketid",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #21)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5401740,
+      "name": "Neatrow: Poker Together Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5108090,
+      "name": "GOSIWON: THE 3CM GAP",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5653040,
+      "name": "Sort Them Flags",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5642320,
+      "name": "Toy Tow",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 3888530,
+      "name": "Crystal Adventures: The Ascent",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5650640,
+      "name": "Two Billion Chimneys",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 5864090,
+      "name": "Craft'n'Slash Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "new_entry",
+      "appid": 3797790,
+      "name": "Abyssal Lapidary",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5516160,
+      "name": "Sweetheart, We're Infested",
+      "detail": "Top 63에서 이탈 (이전 랭크 #10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5458210,
+      "name": "How They Built the Pyramids",
+      "detail": "Top 63에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 4602760,
+      "name": "Anomaly Planet",
+      "detail": "Top 63에서 이탈 (이전 랭크 #8)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 4898730,
+      "name": "General Jeon",
+      "detail": "Top 63에서 이탈 (이전 랭크 #7)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5815790,
+      "name": "Neon Arcology Demo",
+      "detail": "Top 63에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5427600,
+      "name": "天平游戏2 Inner Scales 2",
+      "detail": "Top 63에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5467120,
+      "name": "GEARSMITH",
+      "detail": "Top 63에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5615890,
+      "name": "Pinsolvent",
+      "detail": "Top 63에서 이탈 (이전 랭크 #11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5543700,
+      "name": "THE DEAD FRONT Demo",
+      "detail": "Top 63에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5172630,
+      "name": "PROJECT SENA",
+      "detail": "Top 63에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5493110,
+      "name": "PewPew Live 2",
+      "detail": "Top 63에서 이탈 (이전 랭크 #9)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "dropped",
+      "appid": 5513880,
+      "name": "Hentai World Ninja",
+      "detail": "Top 63에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5143690,
+      "name": "Chemistry Lab",
+      "detail": "랭크 변동: #16 → #5 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5617040,
+      "name": "Wordhood Demo: Incremental City from a Word Search",
+      "detail": "랭크 변동: #17 → #6 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5770260,
+      "name": "Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights",
+      "detail": "랭크 변동: #15 → #4 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5849240,
+      "name": "Happy Dumplings Demo",
+      "detail": "랭크 변동: #21 → #10 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5617830,
+      "name": "你摆我猜",
+      "detail": "랭크 변동: #12 → #1 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5812660,
+      "name": "哥布林必须死 Demo",
+      "detail": "랭크 변동: #25 → #14 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 4969780,
+      "name": "Sort The Lot",
+      "detail": "랭크 변동: #26 → #15 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5620030,
+      "name": "Deskpocalypse: Idle ARPG",
+      "detail": "랭크 변동: #22 → #12 (↑10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 4992060,
+      "name": "Pickpocket",
+      "detail": "랭크 변동: #29 → #19 (↑10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5070400,
+      "name": "Yeet the Chest",
+      "detail": "랭크 변동: #28 → #18 (↑10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5650750,
+      "name": "Frontier Command",
+      "detail": "랭크 변동: #30 → #20 (↑10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 4907220,
+      "name": "Fall Off Reach",
+      "detail": "랭크 변동: #13 → #2 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5303380,
+      "name": "Fih🥀🥀",
+      "detail": "랭크 변동: #19 → #9 (↑10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 3633500,
+      "name": "Mystic Cleaver",
+      "detail": "랭크 변동: #20 → #8 (↑12)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5365220,
+      "name": "Grand Bonk: Co-op Horde Survival",
+      "detail": "랭크 변동: #14 → #3 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 4867690,
+      "name": "Bang! Bang! Loot!",
+      "detail": "랭크 변동: #23 → #11 (↑12)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5620460,
+      "name": "The Ludic Wound",
+      "detail": "랭크 변동: #24 → #13 (↑11)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5622900,
+      "name": "Protect Your Postcode \"Rockmen From Mars\"",
+      "detail": "랭크 변동: #27 → #17 (↑10)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "rank_change",
+      "appid": 5645950,
+      "name": "Slotline: Slot Car Incremental",
+      "detail": "랭크 변동: #18 → #7 (↑11)"
+    },
     {
       "date": "2026-12-12",
       "type": "new_entry",
@@ -17411,5 +17712,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "2103069a5e2214297a40"
+  "snapshotId": "7dec3935672f1008a946"
 }

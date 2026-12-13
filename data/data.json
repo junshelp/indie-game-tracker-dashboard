@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T00:02:44Z",
-  "asOfDate": "2026-12-12",
-  "snapshotId": "00de8486dd490dcbde22",
+  "generatedAt": "2026-12-13T00:04:34Z",
+  "asOfDate": "2026-12-13",
+  "snapshotId": "4145a554b3e67a2cf19b",
   "events": [
     {
       "id": "evt-000",
@@ -1712,6 +1712,22 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://note.com/ririka_y_/n/n00fe303bbe0c",
+      "status": "past",
+      "month": 12
+    },
+    {
+      "id": "evt-f5ab9857f091fd4cfabe",
+      "name": "ゲームレガシー in 東京 Vol.4",
+      "country": "🇯🇵 일본",
+      "countryCode": "JP",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "venue": "도쿄 치요다구 간다미사키초 야마토빌딩 3층",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "서클 모집 종료",
+      "submissionStatus": "closed",
+      "url": "https://www.gameimpact.info/1212-13gamelegacy/",
       "status": "upcoming",
       "month": 12
     },
@@ -1861,12 +1877,12 @@
     }
   ],
   "summary": {
-    "totalEvents": 116,
+    "totalEvents": 117,
     "upcomingEvents": 11,
-    "pastEvents": 105,
-    "upcoming30Days": 9,
+    "pastEvents": 106,
+    "upcoming30Days": 8,
     "byCountry": {
-      "JP": 83,
+      "JP": 84,
       "KR": 19,
       "ONLINE": 4,
       "CN": 7,
@@ -1880,7 +1896,7 @@
       "공모전": 2,
       "마켓": 4,
       "컨퍼런스": 7,
-      "기타": 28,
+      "기타": 29,
       "동인": 5,
       "게임잼": 1
     },
@@ -1896,7 +1912,7 @@
       "9": 11,
       "10": 17,
       "11": 18,
-      "12": 18
+      "12": 19
     },
     "byYearMonth": {
       "2026-01": 4,
@@ -1910,7 +1926,7 @@
       "2026-09": 11,
       "2026-10": 17,
       "2026-11": 18,
-      "2026-12": 18,
+      "2026-12": 19,
       "2027-01": 1
     },
     "submissionOpen": 0,

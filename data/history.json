@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-12T00:02:44Z",
+  "updatedAt": "2026-12-13T00:04:34Z",
   "events": [
+    {
+      "date": "2026-12-13",
+      "type": "discovered",
+      "eventId": "evt-f5ab9857f091fd4cfabe",
+      "name": "ゲームレガシー in 東京 Vol.4",
+      "detail": "신규 발견 (🇯🇵 일본)",
+      "country": "🇯🇵 일본"
+    },
     {
       "date": "2026-12-08",
       "type": "confirmed",
@@ -1026,6 +1034,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 116,
-  "snapshotId": "00de8486dd490dcbde22"
+  "totalTracked": 117,
+  "snapshotId": "4145a554b3e67a2cf19b"
 }
