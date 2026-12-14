@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T00:07:08Z",
-  "asOfDate": "2026-12-13",
-  "snapshotId": "9a2a92c18cba24040921",
+  "generatedAt": "2026-12-14T00:03:32Z",
+  "asOfDate": "2026-12-14",
+  "snapshotId": "a890d54783a5f3ecd0d1",
   "events": [
     {
       "id": "evt-000",
@@ -1728,7 +1728,7 @@
       "submissionPeriod": "서클 모집 종료",
       "submissionStatus": "closed",
       "url": "https://www.gameimpact.info/1212-13gamelegacy/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1744,7 +1744,7 @@
       "submissionPeriod": "마감",
       "submissionStatus": "closed",
       "url": "https://www.comitia.co.jp/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1760,7 +1760,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://note.com/ririka_y_/n/n00fe303bbe0c",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1878,9 +1878,9 @@
   ],
   "summary": {
     "totalEvents": 117,
-    "upcomingEvents": 11,
-    "pastEvents": 106,
-    "upcoming30Days": 8,
+    "upcomingEvents": 8,
+    "pastEvents": 109,
+    "upcoming30Days": 6,
     "byCountry": {
       "JP": 84,
       "KR": 19,
