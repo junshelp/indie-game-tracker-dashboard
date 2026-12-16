@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:04:44Z",
+  "generatedAt": "2026-12-16T00:11:23Z",
   "games": [
     {
       "steam_rank": 1,
@@ -287,10 +287,10 @@
       "is_free": false,
       "coming_soon": true,
       "short_description": "Ebbtide is a zombie survival strategy game. Lead the last carrier task force through a world overrun by the dead, starting in Los Angeles: direct your forces on a real-time operations map, then zoom s",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915700/b2005f59eb292ca2909fb1bab06976ee1f89c47e/header.jpg?t=1792676931",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915700/b2005f59eb292ca2909fb1bab06976ee1f89c47e/header.jpg?t=1797325277",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-07T00:07:12Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:16Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4915700/"
     },
@@ -378,8 +378,8 @@
       "short_description": "Explore the heart of Russia, Moscow, and beyond. Feel the spirit of Russian history driving through centuries-old cities. Get lost in the sea of trees and open plains.",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536500/header.jpg?t=1696679200",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-07T00:07:08Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:12Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/1536500/"
     },
@@ -408,10 +408,10 @@
       "is_free": true,
       "coming_soon": true,
       "short_description": "Drakantos is an MMORPG with a nostalgic pixel art style, combined with exciting action combat and more than 20 unique playable heroes.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454980/header.jpg?t=1796145454",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454980/header.jpg?t=1796670857",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-07T00:07:06Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:10Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2454980/"
     },
@@ -439,8 +439,8 @@
       "short_description": "Enjoy a farming life with mysterious creatures known as Pals! Team up with them to grow your farm at your own pace in this brand new creature-collecting farming sim, fully playable in multiplayer!",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4031890/92aca012dc905e2a27e47e5f2b669ec9a811ab03/header.jpg?t=1782286523",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-07T00:07:10Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:14Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4031890/"
     },
@@ -464,11 +464,11 @@
       ],
       "is_free": false,
       "coming_soon": true,
-      "short_description": "You and your friends are in trouble. Big trouble. You’ve accidentally killed someone, and now you have to get rid of the evidence. &quot;We Are So Cooked&quot; is a 1-4 player co-op physics-stealth ga",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258290/87d5a0927985c5163d4625e40137060b5de45c11/header.jpg?t=1792393986",
+      "short_description": "You and your friends are in big trouble. You accidentally killed someone, and now you have to get rid of the evidence. We Are So Cooked is a 1-4 player co-op stealth game built around physics. The goa",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258290/87d5a0927985c5163d4625e40137060b5de45c11/header.jpg?t=1797357821",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-13T00:07:20Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:21Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4258290/"
     },
@@ -497,8 +497,8 @@
       "short_description": "Cartel Pilots Wanted is a co-op pilot job sim set in a tropical archipelago controlled by the cartel. Fly smuggling missions with friends, deliver sketchy cargo, and upgrade your aircraft. Master acce",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614080/ee7c38ae6bb63b3e425548512b98e0dd34d83dba/header.jpg?t=1796928659",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-13T00:07:18Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:19Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4614080/"
     },
@@ -527,8 +527,8 @@
       "short_description": "You are a lone space customs officer. Every day, spaceships from different galaxies fly past your tiny asteroid. Tourists, truckers, travelers... Bad news: There are terrorists among them. If you miss",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293910/6ecfae1307f2a67637dff2be23cd69771a219efa/header.jpg?t=1790248952",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-13T00:07:22Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-16T00:11:23Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4293910/"
     },
@@ -856,7 +856,6 @@
       "review_summary": "",
       "wishlist_rank": 30,
       "source": "top_wishlisted",
-      "metadataStatus": "complete",
       "developers": [
         "She Was Such A Good Horse"
       ],
@@ -872,6 +871,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024600/d08b7b6166af9867fb65aae0b06794fc6e2e78b6/header.jpg?t=1791189403",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:11Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2024600/"
     },
@@ -882,7 +882,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Dr. Wang"
       ],
@@ -900,6 +899,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542290/10d7b8968ad93fa2cce124a63750125fa40dfa2d/header.jpg?t=1794971517",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:13Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5542290/"
     },
@@ -910,7 +910,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Chukai Games"
       ],
@@ -927,6 +926,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496770/5e85c3dd9d043192aa630b5fb8b8f4b5e074fb97/header.jpg?t=1797157116",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:14Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5496770/"
     },
@@ -937,7 +937,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "YANCHA GAMES"
       ],
@@ -955,6 +954,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4967630/771920c24d9df4b7e09ba607acfd415653309848/header.jpg?t=1797312378",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:16Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4967630/"
     },
@@ -965,7 +965,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Dr. Wang"
       ],
@@ -987,6 +986,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542380/6f6e08eecbd7d490d336750319b4fcc93e47b525/header.jpg?t=1794971472",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:18Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5542380/"
     },
@@ -997,7 +997,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Mystrigger"
       ],
@@ -1018,6 +1017,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567820/6cdbf4f55fd7b212358ae1084a2f11e26736d63c/header.jpg?t=1797260287",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:20Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5567820/"
     },
@@ -1028,7 +1028,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Pantsu Productions"
       ],
@@ -1046,6 +1045,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415440/c1f53fe3e1f1d1a6420bf45c392de827b4d205fd/header.jpg?t=1796840138",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:22Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5415440/"
     },
@@ -1056,7 +1056,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "LeZit Games"
       ],
@@ -1073,6 +1072,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201310/e1bfd7ccd11835f44326f5d89c8dab9a7cf09075/header.jpg?t=1797332805",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:24Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4201310/"
     },
@@ -1083,7 +1083,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "NORRIS-DESIGN Game Studio"
       ],
@@ -1102,6 +1101,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649750/f8d26cb030e422ec2261daecced3c41d0ebf5bd2/header.jpg?t=1796220357",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:26Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5649750/"
     },
@@ -1112,7 +1112,6 @@
       "release_date": "15 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Moveitbabe"
       ],
@@ -1126,6 +1125,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603590/de5990a1c112a7c099d6f6951a86af36f4f91bd2/header.jpg?t=1796037382",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:28Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5603590/"
     },
@@ -1136,7 +1136,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Daniel Jenikovský"
       ],
@@ -1154,6 +1153,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4237680/9af41f987a1caf4adbb16f30e54ebcf4fe1359cf/header.jpg?t=1795606380",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:29Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4237680/"
     },
@@ -1164,7 +1164,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "ヨミズレ"
       ],
@@ -1181,6 +1180,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650730/a9b468af3e1787573f3af14666ae3ded3c797107/header.jpg?t=1796130462",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:31Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5650730/"
     },
@@ -1191,7 +1191,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "S0k4r0"
       ],
@@ -1208,6 +1207,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400300/7443acc2ed8f5553aef4136514b5a5058b47f2a9/header.jpg?t=1797273663",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:33Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5400300/"
     },
@@ -1218,7 +1218,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "GameGyvers"
       ],
@@ -1235,6 +1234,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418500/3d739bb9f19cda255f0cc042930a7aeb70ca7a85/header.jpg?t=1796964260",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:35Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5418500/"
     },
@@ -1245,7 +1245,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Wet Gangrene Games"
       ],
@@ -1262,6 +1261,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789440/cf19e1b47704e1b08e86dbc0935945f5a709d3bc/header.jpg?t=1797182525",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:37Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5789440/"
     },
@@ -1272,7 +1272,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Living Matter "
       ],
@@ -1290,6 +1289,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753720/cad8474903e41f4e88f83492e22de3d50f095cc0/header.jpg?t=1796165716",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:39Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4753720/"
     },
@@ -1300,7 +1300,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "ikika Games"
       ],
@@ -1317,6 +1316,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387330/876e7b1c7839a48ebea53c7d7b4b01b9f576c9d2/header.jpg?t=1795909133",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:41Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5387330/"
     },
@@ -1327,7 +1327,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Period Games"
       ],
@@ -1346,6 +1345,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606850/61ec6c86350e66d481908f4c52bc46b88eb4f40e/header.jpg?t=1797147489",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:42Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5606850/"
     },
@@ -1356,7 +1356,6 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Snack Bandit"
       ],
@@ -1374,6 +1373,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5744560/5972b1909af00a6882e8a1a1d8483dc055c9b7f4/header.jpg?t=1797254789",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-16T00:04:44Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5744560/"
     },
@@ -1384,7 +1384,23 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Badim"
+      ],
+      "publishers": [
+        "Badim"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Build a thriving fantasy kingdom on one side of the screen and hold the gate on the other. Merge three units into one, send it across the bridge, and place it where your line needs it. Each night brin",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174820/a2cdcc5b111b9344f1ef2972224209b3798021c1/header.jpg?t=1792617366",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:48Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5174820/"
     },
@@ -1395,7 +1411,24 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "TD GAMES"
+      ],
+      "publishers": [
+        "Tycoon Managers"
+      ],
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Become the priest of a small village parish and turn it into a church famous across the region. Celebrate Mass, hear confessions, visit every home, expand the church and presbytery, furnish it pew by ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574720/e3243e9711633809d402fa55eee94a4f5966ea83/header.jpg?t=1797344610",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:50Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5574720/"
     },
@@ -1406,7 +1439,24 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Andreas Gehrmann"
+      ],
+      "publishers": [
+        "Code1"
+      ],
+      "genres": [
+        "Action",
+        "Indie",
+        "Free To Play"
+      ],
+      "is_free": true,
+      "coming_soon": true,
+      "short_description": "Take command of up to four snipers in an extensive campaign to dismantle a hostile drone network. Analyze enemy defenses, prioritize targets, and time your strikes — careful planning and quick reactio",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644150/da936caf088f5a06ed931fbe137fdea512fead23/header.jpg?t=1796309129",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:52Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5644150/"
     },
@@ -1417,7 +1467,27 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Centurion Developments"
+      ],
+      "publishers": [
+        "Centurion Developments"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Racing",
+        "Simulation"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Cozy Holiday 2 is a chaotic party game for up to 10 players in a snowy town. Race cars, plow snow, deliver food, and slow rivals down with snowballs, shovels, or your bumper. Earn cash first, buy the ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574450/cc5259e13ebc4612dbb5a69548c9ca9e96806491/header.jpg?t=1797343530",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:54Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5574450/"
     },
@@ -1428,31 +1498,83 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Burg Entertainment"
+      ],
+      "publishers": [
+        "Spaghetti Cat"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "The Princess has been kidnapped! Play as a knight hired to rescue Her Highness in this short fantasy incremental game. Craft unique equipment, experiment with deadly builds, and unlock dozens of power",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631260/e076fa761c3f3b4a828427f2f6f341ea7129d3b2/header.jpg?t=1794923827",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:55Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4631260/"
     },
     {
       "steam_rank": 24,
-      "appid": 4910350,
-      "name": "Antopolis: The Ant Colony Simulator",
-      "release_date": "16 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "missing",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/4910350/"
-    },
-    {
-      "steam_rank": 25,
       "appid": 5491580,
       "name": "Oink & Coin",
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "fourKland"
+      ],
+      "publishers": [
+        "PlayWay S.A."
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "A co-op incremental smasher: break a mountain of 1,000,000 piggy banks with up to 3 friends. Crack safes, haul loot, build a piggy factory and escape the island, or dig down a seven-floor pit packed w",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491580/7e5ae807b82d024eedf46fb8204a3938cd268a4d/header.jpg?t=1797378706",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:57Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5491580/"
+    },
+    {
+      "steam_rank": 25,
+      "appid": 4910350,
+      "name": "Antopolis: The Ant Colony Simulator",
+      "release_date": "16 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Emily Horton"
+      ],
+      "publishers": [
+        "Turtletop Software"
+      ],
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy",
+        "Early Access"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Found a colony, dig a nest, and raise an empire of ants in a giant's back garden. A top-down colony sim of pheromone trails, brood and castes, foraging, and three-way war. Survive a whole backyard foo",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910350/b3cc4a66416b3a4809b4f56e50d63fb8c116f005/header.jpg?t=1797218653",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:10:59Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/4910350/"
     },
     {
       "steam_rank": 26,
@@ -1461,7 +1583,24 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Ken Honda"
+      ],
+      "publishers": [
+        "Ken honda"
+      ],
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "*100% Pet Love* is an aquarium survival action game where you must live as a pet after being captured by a mysterious creature. Swim, eat, breathe, and defeat enemies while seeking affection. Master t",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512630/19617c8c41575faa21d1ab29de46bc84ac457c02/header.jpg?t=1797149753",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:11:01Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5512630/"
     },
@@ -1472,7 +1611,23 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Asto"
+      ],
+      "publishers": [
+        "Asto"
+      ],
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "is_free": true,
+      "coming_soon": true,
+      "short_description": "",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845790/f3379237c7bc5c54c65c8cfdd2e94758faa15335/header.jpg?t=1797052393",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:11:03Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5845790/"
     },
@@ -1483,7 +1638,24 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "bakyjelou"
+      ],
+      "publishers": [
+        "bakyjelou"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Grab a shovel and dig into real, deformable snow. Clear your yard scoop by scoop, sell every load to the Snow-O-Matic, upgrade your tools and uncover what winter has buried. A cozy, satisfying snow-cl",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455430/accc8dbf5d74d330cfac011d9d42962e0c631c38/header.jpg?t=1797101273",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:11:04Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5455430/"
     },
@@ -1494,7 +1666,25 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "DodoModo",
+        "BoppoLoppo"
+      ],
+      "publishers": [
+        "RealifyGames"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Early Access"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Build a bustling pixel-art casino in this idle management game. Hire monkeys to spin your slots, combine machines and chain reactions, shape your skill tree, and prestige for lasting progress. Collect",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4511810/11abb46a1f3b9ef9d669af4a32b07ce87f0f7163/header.jpg?t=1794790933",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:11:06Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4511810/"
     },
@@ -1505,7 +1695,24 @@
       "release_date": "16 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "missing",
+      "metadataStatus": "complete",
+      "developers": [
+        "Petrikor Studios"
+      ],
+      "publishers": [
+        "Petrikor Studios"
+      ],
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Tontics: Gallery Heist is an action-packed online party game for up to 8 players. Thieves hide among a hundred gallery visitors, paint forgeries by hand and swap them for the masterpieces. Security mu",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e24afdb84bb96632a43a8b1481c4070631459c30/header.jpg?t=1797004493",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-16T00:11:08Z",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5644030/"
     },
@@ -1559,10 +1766,10 @@
       "is_free": false,
       "coming_soon": false,
       "short_description": "A gothic management sim set in a Victorian-inspired underground metropolis. Appraise raw ores, cut exquisite gems, and craft unique jewellery for strange clients. Some stones are worth a fortune. Othe",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796899207",
-      "recommendations": 521,
-      "metadataCheckedAt": "2026-12-13T00:04:42Z",
-      "metadataStatus": "cached",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797241545",
+      "recommendations": 918,
+      "metadataCheckedAt": "2026-12-16T00:11:18Z",
+      "metadataStatus": "complete",
       "status": "released",
       "store_url": "https://store.steampowered.com/app/3797790/"
     },
@@ -1601,7 +1808,6 @@
       "release_date": "24 Nov, 2026",
       "review_summary": "Overwhelmingly Positive",
       "source": "recent_release",
-      "metadataStatus": "complete",
       "developers": [
         "ImSoTiredStudio"
       ],
@@ -1619,39 +1825,40 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796980446",
       "recommendations": 6351,
       "metadataCheckedAt": "2026-12-16T00:04:09Z",
+      "metadataStatus": "cached",
       "status": "released",
       "store_url": "https://store.steampowered.com/app/5472080/"
     }
   ],
   "summary": {
     "total": 64,
-    "free_games": 5,
+    "free_games": 7,
     "released": 4,
     "upcoming": 60,
     "wishlisted": 30,
     "genreCount": 12,
-    "metadataMissing": 12,
-    "metadataKnown": 52,
+    "metadataMissing": 0,
+    "metadataKnown": 64,
     "top_genres": [
       [
         "Indie",
-        48
+        60
       ],
       [
         "Action",
-        21
-      ],
-      [
-        "Adventure",
-        21
+        25
       ],
       [
         "Casual",
-        18
+        25
+      ],
+      [
+        "Adventure",
+        22
       ],
       [
         "Simulation",
-        16
+        21
       ]
     ],
     "top_developers": [
@@ -1677,5 +1884,5 @@
       ]
     ]
   },
-  "snapshotId": "d181a2e45ae08dd36e55"
+  "snapshotId": "4aab9e760993214608e9"
 }
