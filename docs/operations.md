@@ -3,13 +3,13 @@
 ## 발행 순서
 
 1. 출처 수집과 큐레이션을 마치고 전체 캘린더를 확정합니다.
-2. 최신 캘린더로 행사 JSON을 만듭니다. Drive 업로드 직후에는 같은 로컬 파일을 `--no-drive --calendar-file`로 전달해 읽기 지연을 피합니다.
+2. 최신 캘린더(`calendar.md`, 저장소 추적 파일)로 행사 JSON을 만듭니다. `--no-drive --calendar-file calendar.md`로 빌드합니다.
 3. Steam 데이터를 수집합니다.
 4. `validate_dashboard.py`로 날짜·상태·URL·집계·스냅샷을 검증합니다.
 5. `push_dashboard.py`의 격리 dry-run으로 diff를 확인하고 발행합니다.
 6. 원격 커밋과 Pages 배포 결과를 확인합니다.
 
-캘린더 편집·Drive 업로드·Slack 보고는 개인 Hermes 스킬에서 관리합니다. 스킬의 실행 스크립트는 이 저장소의 `scripts/`와 같은 버전으로 유지합니다.
+캘린더 편집·커밋·Slack 보고는 개인 Hermes 스킬에서 관리합니다. 스킬의 실행 스크립트는 이 저장소의 `scripts/`와 같은 버전으로 유지합니다.
 
 ## 상태와 실패
 
