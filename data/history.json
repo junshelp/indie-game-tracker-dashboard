@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T00:10:45Z",
+  "updatedAt": "2026-12-17T02:01:22Z",
   "events": [
+    {
+      "date": "2026-12-17",
+      "type": "discovered",
+      "eventId": "evt-2df4d89291e09a37472f",
+      "name": "GLGa2027 NORTH",
+      "detail": "신규 발견 (🇯🇵 일본)",
+      "country": "🇯🇵 일본"
+    },
     {
       "date": "2026-12-13",
       "type": "confirmed",
@@ -1042,6 +1050,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 117,
-  "snapshotId": "d903dbf876009cb18dfe"
+  "totalTracked": 118,
+  "snapshotId": "7c0146a624bdfeeee32c"
 }

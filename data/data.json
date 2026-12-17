@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T00:10:45Z",
-  "asOfDate": "2026-12-16",
-  "snapshotId": "d903dbf876009cb18dfe",
+  "generatedAt": "2026-12-17T02:01:22Z",
+  "asOfDate": "2026-12-17",
+  "snapshotId": "7c0146a624bdfeeee32c",
   "events": [
     {
       "id": "evt-000",
@@ -1874,15 +1874,31 @@
       "url": "https://gamepit.tokyo/",
       "status": "upcoming",
       "month": 1
+    },
+    {
+      "id": "evt-2df4d89291e09a37472f",
+      "name": "GLGa2027 NORTH",
+      "country": "🇯🇵 일본",
+      "countryCode": "JP",
+      "startDate": "2027-03-09",
+      "endDate": "2027-03-10",
+      "venue": "삿포로 그랜드메르큐르 삿포로 오도리공원",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "등록·티켓 판매 중",
+      "submissionStatus": "unknown",
+      "url": "https://events.nikkeibp.co.jp/glga/2027/jp/",
+      "status": "upcoming",
+      "month": 3
     }
   ],
   "summary": {
-    "totalEvents": 117,
-    "upcomingEvents": 8,
+    "totalEvents": 118,
+    "upcomingEvents": 9,
     "pastEvents": 109,
     "upcoming30Days": 6,
     "byCountry": {
-      "JP": 84,
+      "JP": 85,
       "KR": 19,
       "ONLINE": 4,
       "CN": 7,
@@ -1896,14 +1912,14 @@
       "공모전": 2,
       "마켓": 4,
       "컨퍼런스": 7,
-      "기타": 29,
+      "기타": 30,
       "동인": 5,
       "게임잼": 1
     },
     "byMonth": {
       "1": 5,
       "2": 5,
-      "3": 5,
+      "3": 6,
       "4": 2,
       "5": 5,
       "6": 8,
@@ -1927,12 +1943,13 @@
       "2026-10": 17,
       "2026-11": 18,
       "2026-12": 19,
-      "2027-01": 1
+      "2027-01": 1,
+      "2027-03": 1
     },
     "submissionOpen": 0,
     "dateRange": {
       "earliest": "2026-01-10",
-      "latest": "2027-01-23"
+      "latest": "2027-03-10"
     }
   }
 }

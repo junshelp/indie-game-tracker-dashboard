@@ -1,6 +1,454 @@
 {
-  "updatedAt": "2026-12-16T00:11:23Z",
+  "updatedAt": "2026-12-17T02:02:01Z",
   "changes": [
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 3230210,
+      "name": "Tasty Business",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5735060,
+      "name": "Auto Supply Simulator",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #4)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5614750,
+      "name": "Scary Trucker",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #9)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5558690,
+      "name": "ERLIK - Kam Bitig: Digital Lore Book",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #7)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5166370,
+      "name": "Islandry",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #11)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5190820,
+      "name": "Sticker Chaos",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #12)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5663270,
+      "name": "The Array",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #6)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5207980,
+      "name": "OUTLIER",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 4925870,
+      "name": "Ship Graveyard Simulator 2 - Carriers DLC",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5607860,
+      "name": "In Falsus - HARDCORE TANO*C Collaboration Song Pack",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #8)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5649460,
+      "name": "Voxel Zoo Tycoon",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5622200,
+      "name": "Sorting Waifu Figures!",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #18)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5642040,
+      "name": "BIDTOWN: The Tycoon Board Game",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #3)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 4655290,
+      "name": "School Owner Simulator",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #14)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5807930,
+      "name": "Taskbarmancer Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5044940,
+      "name": "Aqua Factory Simulator",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #10)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5590990,
+      "name": "Mutoid 2",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5577680,
+      "name": "Greed, the dice game",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5219410,
+      "name": "Ping & Prowl",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #19)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5293140,
+      "name": "Fuwa! Fuwa! Omurice Simulator Roguelite Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #15)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5262040,
+      "name": "Idler Coin Pusher - Third Feeder Pack",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #21)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5405790,
+      "name": "Charon's Corner",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #5)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5660770,
+      "name": "The Cloister of Illunes",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #13)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5262050,
+      "name": "Idler Coin Pusher - Slots Infinity",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #20)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5450980,
+      "name": "Sam Buku Per",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #2)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5037540,
+      "name": "OpenFront - Deluxe Edition",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 4948070,
+      "name": "さくらいろプリズム Beyond the Bloom",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5262060,
+      "name": "Idler Coin Pusher - Roulette Infinity",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5801330,
+      "name": "OCTOBLUFF Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #1)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5199350,
+      "name": "Little Hamster: Find and Organize",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "new_entry",
+      "appid": 5581820,
+      "name": "Couch Potato",
+      "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #17)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5789440,
+      "name": "Double R: Red Roulette Demo",
+      "detail": "Top 64에서 이탈 (이전 랭크 #14)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5418500,
+      "name": "Kingdom Cometh",
+      "detail": "Top 64에서 이탈 (이전 랭크 #13)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5603590,
+      "name": "Landlord Empire Demo",
+      "detail": "Top 64에서 이탈 (이전 랭크 #9)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4910350,
+      "name": "Antopolis: The Ant Colony Simulator",
+      "detail": "Top 64에서 이탈 (이전 랭크 #25)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5415440,
+      "name": "Goth Girl Aim Trainer",
+      "detail": "Top 64에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5542290,
+      "name": "Cinder Scav: 2381",
+      "detail": "Top 64에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5845790,
+      "name": "時を診る猫・前史 体験版",
+      "detail": "Top 64에서 이탈 (이전 랭크 #27)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5174820,
+      "name": "Royal Triple Defense",
+      "detail": "Top 64에서 이탈 (이전 랭크 #19)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5650730,
+      "name": "Mind My Mines",
+      "detail": "Top 64에서 이탈 (이전 랭크 #11)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5744560,
+      "name": "Blockstein Demo",
+      "detail": "Top 64에서 이탈 (이전 랭크 #18)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5574450,
+      "name": "Cozy Holiday 2",
+      "detail": "Top 64에서 이탈 (이전 랭크 #22)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5512630,
+      "name": "100 PET LOVE",
+      "detail": "Top 64에서 이탈 (이전 랭크 #26)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4753720,
+      "name": "Parallax Blue",
+      "detail": "Top 64에서 이탈 (이전 랭크 #15)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5574720,
+      "name": "Church Tycoon",
+      "detail": "Top 64에서 이탈 (이전 랭크 #20)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5496770,
+      "name": "Void Demolition Co.",
+      "detail": "Top 64에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5387330,
+      "name": "Smash & Stash",
+      "detail": "Top 64에서 이탈 (이전 랭크 #16)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5606850,
+      "name": "Decisive Waters",
+      "detail": "Top 64에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4511810,
+      "name": "Idle Slot Machine",
+      "detail": "Top 64에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5455430,
+      "name": "Let It Snow",
+      "detail": "Top 64에서 이탈 (이전 랭크 #28)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5567820,
+      "name": "Relic Guardian - Embers of Empyrean",
+      "detail": "Top 64에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4967630,
+      "name": "Starfall Samurai",
+      "detail": "Top 64에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5472080,
+      "name": "SHRED A BILLION",
+      "detail": "Top 64에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5649750,
+      "name": "Necropolis",
+      "detail": "Top 64에서 이탈 (이전 랭크 #8)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4631260,
+      "name": "Slay the GoblinZ",
+      "detail": "Top 64에서 이탈 (이전 랭크 #23)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4201310,
+      "name": "Rudravati: Curse of Bhankilla",
+      "detail": "Top 64에서 이탈 (이전 랭크 #7)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5542380,
+      "name": "This Game Is Not For You: It's For AI",
+      "detail": "Top 64에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5400300,
+      "name": "Swornhand",
+      "detail": "Top 64에서 이탈 (이전 랭크 #12)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 4237680,
+      "name": "Gulovacka",
+      "detail": "Top 64에서 이탈 (이전 랭크 #10)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5644150,
+      "name": "Silent Incursion",
+      "detail": "Top 64에서 이탈 (이전 랭크 #21)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5491580,
+      "name": "Oink & Coin",
+      "detail": "Top 64에서 이탈 (이전 랭크 #24)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "dropped",
+      "appid": 5644030,
+      "name": "Tontics: Gallery Heist",
+      "detail": "Top 64에서 이탈 (이전 랭크 #30)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "rank_change",
+      "appid": 3797790,
+      "name": "Abyssal Lapidary",
+      "detail": "랭크 변동: #18 → #11 (↑7)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "rank_change",
+      "appid": 5427110,
+      "name": "Lost Bitcoin",
+      "detail": "랭크 변동: #22 → #29 (↓7)"
+    },
     {
       "date": "2026-12-16",
       "type": "new_entry",
@@ -18874,5 +19322,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "4aab9e760993214608e9"
+  "snapshotId": "84f4b2d3ceeb33b4240d"
 }
