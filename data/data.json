@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T02:01:22Z",
-  "asOfDate": "2026-12-17",
-  "snapshotId": "7c0146a624bdfeeee32c",
+  "generatedAt": "2026-12-18T00:03:32Z",
+  "asOfDate": "2026-12-18",
+  "snapshotId": "62487092b5e7bf57e500",
   "events": [
     {
       "id": "evt-000",
@@ -1860,6 +1860,22 @@
       "month": 12
     },
     {
+      "id": "evt-cb90cc0bc52abe8e1b47",
+      "name": "InfiniteFest游戏展 (IF Game Expo)",
+      "country": "🇨🇳 중국",
+      "countryCode": "CN",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "venue": "청두 톈푸5가 中国—欧洲中心 云端剧场",
+      "type": "expo",
+      "typeLabel": "전시회",
+      "submissionPeriod": "얼리버드 판매 시작 (12/4)",
+      "submissionStatus": "unknown",
+      "url": "https://youxichaguan.com/en/archives/223989",
+      "status": "upcoming",
+      "month": 1
+    },
+    {
       "id": "evt-905d7d826b7e9df60a32",
       "name": "GAME PIT TOKYO 2027",
       "country": "🇯🇵 일본",
@@ -1893,21 +1909,21 @@
     }
   ],
   "summary": {
-    "totalEvents": 118,
-    "upcomingEvents": 9,
+    "totalEvents": 119,
+    "upcomingEvents": 10,
     "pastEvents": 109,
-    "upcoming30Days": 6,
+    "upcoming30Days": 7,
     "byCountry": {
       "JP": 85,
       "KR": 19,
       "ONLINE": 4,
-      "CN": 7,
+      "CN": 8,
       "TH": 1,
       "TW": 1,
       "OTHER": 1
     },
     "byType": {
-      "전시회": 36,
+      "전시회": 37,
       "페스티벌": 33,
       "공모전": 2,
       "마켓": 4,
@@ -1917,7 +1933,7 @@
       "게임잼": 1
     },
     "byMonth": {
-      "1": 5,
+      "1": 6,
       "2": 5,
       "3": 6,
       "4": 2,
@@ -1943,7 +1959,7 @@
       "2026-10": 17,
       "2026-11": 18,
       "2026-12": 19,
-      "2027-01": 1,
+      "2027-01": 2,
       "2027-03": 1
     },
     "submissionOpen": 0,

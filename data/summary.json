@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-17T02:01:22Z",
-  "kstDate": "2026-12-17",
+  "generatedAt": "2026-12-18T00:03:32Z",
+  "kstDate": "2026-12-18",
   "monthly": {
     "1월": {
-      "total": 5,
+      "total": 6,
       "byCountry": {
-        "JP": 5
+        "JP": 5,
+        "CN": 1
       },
       "events": [
         {
@@ -35,6 +36,13 @@
           "endDate": "2026-01-24",
           "type": "전시회",
           "country": "JP"
+        },
+        {
+          "name": "InfiniteFest游戏展 (IF Game Expo)",
+          "startDate": "2027-01-02",
+          "endDate": "2027-01-02",
+          "type": "전시회",
+          "country": "CN"
         },
         {
           "name": "GAME PIT TOKYO 2027",
@@ -944,11 +952,11 @@
     }
   },
   "weekly": {
-    "newDiscoveries": 2,
+    "newDiscoveries": 3,
     "dateChanges": 0,
     "submissionUpdates": 1,
-    "totalChanges": 3,
+    "totalChanges": 4,
     "note": ""
   },
-  "snapshotId": "7c0146a624bdfeeee32c"
+  "snapshotId": "62487092b5e7bf57e500"
 }

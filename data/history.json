@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T02:01:22Z",
+  "updatedAt": "2026-12-18T00:03:32Z",
   "events": [
+    {
+      "date": "2026-12-18",
+      "type": "discovered",
+      "eventId": "evt-cb90cc0bc52abe8e1b47",
+      "name": "InfiniteFest游戏展 (IF Game Expo)",
+      "detail": "신규 발견 (🇨🇳 중국)",
+      "country": "🇨🇳 중국"
+    },
     {
       "date": "2026-12-17",
       "type": "discovered",
@@ -1050,6 +1058,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 118,
-  "snapshotId": "7c0146a624bdfeeee32c"
+  "totalTracked": 119,
+  "snapshotId": "62487092b5e7bf57e500"
 }
