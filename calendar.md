@@ -1,7 +1,7 @@
 # 🎮 인디·서브컬처 게임 행사 캘린더 2026
 ## Korea · Japan · China (+ Regional)
 
-> **마지막 업데이트:** 2026-12-17 (크론 자동 업데이트)
+> **마지막 업데이트:** 2026-12-18 (크론 자동 업데이트)
 > **담당:** GooseBot 🦢
 > **범위:** 인디게임 · 서브컬처 · 동인 · 카드컬처 관련 전시회, 컨퍼런스, 페스티벌, 마켓
 
@@ -128,6 +128,7 @@
 | 12월 | ✅ 12/29-31 (화-목) | **Comiket C109 (Winter)** | 🇯🇵 일본 | 도쿄 빅사이트 | 동인·서브컬처 즉매회 — 도쿄ビッグサイト 3일간 개최 확정; 일반 입장·탈의실 우선입장 추첨 접수 11/30 종료, 결과 12/4 발표; 입장 손목밴드·전자 티켓 12/5 판매 개시 (comiket.co.jp 2026-12-11 확인) | 마감 | [comiket.co.jp](https://www.comiket.co.jp/) |
 | 12월 | 12/13 (토) | **インディーゲームフェスティバル @大阪梅田 (12월)** | 🇯🇵 일본 | 오사카 우메다 | 인디게임 페스티벌 | 미확인 | [note.com/ririka_y_](https://note.com/ririka_y_/n/n00fe303bbe0c) |
 | 12월 | 12/21 (일) | **GameJam EXPO (12월)** | 🇯🇵 일본 | 도쿄 | 게임잼·전시회 | 미확인 | [note.com/ririka_y_](https://note.com/ririka_y_/n/n00fe303bbe0c) |
+| 2027년 1월 | 2027-01-02 | **InfiniteFest游戏展 (IF Game Expo)** | 🇨🇳 중국 | 청두 톈푸5가 中国—欧洲中心 云端剧场 | 인디게임 전시·시연회 — 游戏茶馆 주최, Uneoon 협력; 약 2,000㎡, 미출시작 시연·개발자 교류 (주최자 자료 확인 2026-12-18) | 얼리버드 판매 시작 (12/4) | [Game Teahouse 공식 안내](https://youxichaguan.com/en/archives/223989) |
 | 2027년 1월 | 2027-01-23 | **GAME PIT TOKYO 2027** | 🇯🇵 일본 | 도쿄 신주쿠 宝塚大学 東京新宿キャンパス | 학생 인디게임 전시회 — 12:00~17:00 | 참가 모집 종료 | [공식 사이트](https://gamepit.tokyo/) |
 | 2027년 3월 | 2027-03-09~2027-03-10 | **GLGa2027 NORTH** | 🇯🇵 일본 | 삿포로 그랜드메르큐르 삿포로 오도리공원 | 게임 비즈니스 행사 — 인디게임 전시 프로그램 GLGa Indie Stars 20개작 선정, Indie Pitch Stage 5개작 (공식 발표 2026-12-15) | 등록·티켓 판매 중 | [공식 사이트](https://events.nikkeibp.co.jp/glga/2027/jp/) |
 ---
@@ -184,7 +185,9 @@
 
 ---
 
-**2027 확정 일정 추가:** GAME PIT TOKYO 2027 (1/23, 도쿄 신주쿠 宝塚大学; 공식 사이트에서 일정·모집 종료 확인 12/8) | GLGa2027 NORTH (3/9-10, 삿포로; 20개 인디게임 선정 및 피치 프로그램 발표, 티켓 판매 중 12/17 확인) | TIGS2027 (3/27 비즈니스데이·3/28 일반공개, 도쿄 IMAGINUS; 크리에이터 출전 접수 9/15~11/15 종료) | G-STAR 2027 (11/18-21, 부산; 전시부스 현장 접수 2026/11/20-21, 접수 기간 경과)
+**2027 확정 일정 추가:** GAME PIT TOKYO 2027 (1/23, 도쿄 신주쿠 宝塚大学; 공식 사이트에서 일정·모집 종료 확인 12/8) | InfiniteFest游戏展 (1/2, 중국 청두 中国—欧洲中心 云端剧场; 게임茶馆 주최 안내에서 개최일·장소 확인 12/18) | GLGa2027 NORTH (3/9-10, 삿포로; 20개 인디게임 선정 및 피치 프로그램 발표, 티켓 판매 중 12/17 확인) | TIGS2027 (3/27 비즈니스데이·3/28 일반공개, 도쿄 IMAGINUS; 크리에이터 출전 접수 9/15~11/15 종료) | G-STAR 2027 (11/18-21, 부산; 전시부스 현장 접수 2026/11/20-21, 접수 기간 경과)
+
+> **2026-12-18 갱신:** 게임茶馆 주최자 안내에서 InfiniteFest游戏展(2027.1.2, 중국 청두 中国—欧洲中心 云端剧场; 인디게임 시연·개발자 교류)을 확인해 확정 일정·유형 분류에 추가. 중국 확정 7→8, 전체 확정 119→120 및 합계 139→140 반영; 추정 20건은 변동 없음. [주최자 안내](https://youxichaguan.com/en/archives/223989)
 
 > **2026-12-17 갱신:** Nikkei BP 공식 안내에서 GLGa2027 NORTH(2027.3.9~10, 그랜드메르큐르 삿포로 오도리공원)와 인디 프로그램 GLGa Indie Stars 20개작 및 Indie Pitch Stage 5개작을 확인해 확정 일정·유형 분류에 추가. GLGa는 게임 비즈니스 행사이며 업계·인디 개발자 대상이지만 20세 이상 참가 조건이 있다. 일본 확정 84→85, 전체 확정 118→119 및 합계 138→139 반영; 추정 20건은 변동 없음. [공식 행사 안내](https://events.nikkeibp.co.jp/glga/2027/jp/) · [선정작 발표](https://prtimes.jp/main/html/rd/p/000000390.000041279.html)
 
@@ -211,12 +214,12 @@
 |------|------|------|------|
 | 🇯🇵 일본 | 85 | 10 | 95 |
 | 🇰🇷 한국 | 20 | 6 | 26 |
-| 🇨🇳 중국 | 7 | 2 | 9 |
+| 🇨🇳 중국 | 8 | 2 | 10 |
 | 🇹🇼 대만 | 1 | 1 | 2 |
 | 🇹🇭 태국 | 1 | 0 | 1 |
 | 🇲🇾 말레이시아 | 1 | 0 | 1 |
 | 🌏 온라인 | 4 | 1 | 5 |
-| **합계** | **119** | **20** | **139** |
+| **합계** | **120** | **20** | **140** |
 
 > **2026-12-01 갱신:** Comiket 공식 홈페이지에서 C109 일반 입장·탈의실 우선입장 추첨 접수가 11/30 종료되고 결과가 12/4 발표됨을 확인. 개최일·통계 변동 없음.
 > **2026-11-29 갱신:** 공식 TIGS2027 사이트에서 2027.3.27 비즈니스데이·3.28 일반공개, 도쿄 스기나미 IMAGINUS 및 크리에이터 출전 접수(9/15~11/15 종료)를 확인해 2027 일정에 추가. 2026 일정 통계는 변동 없음.
@@ -227,7 +230,7 @@
 ## 🔎 행사 유형별 분류
 
 ### 🎯 순수 인디게임 행사
-GAME PIT TOKYO 2027 · GodotCon Tokyo 2026 · INDIE Live Expo · BitSummit · 도쿄 게임던전 · 오사카 게임던전 · BIC · Beaver Rocks · indiePlay · PlayX4 · IndieCraft · SIGF · GIGDC · CiGA Game Jam · Digital Games Expo · SOWN · OPEN GAME FEST · 게임파빌리온jp · TIGS2026 · TIGS2027 · CEDEC2026 · 큐슈학생게임대제 · Indie Developers Conference · 神戸게임라비린스2026 · デジゲー博2026 · EAIGC 2026 · DREAMSCAPE5 · SANUKI X GAME · HORROR GALLERY · ALT+G · 東京게임던전11 · 東京게임던전12 · SAPPORO GAME ODYSSEY · GEIDAI GAMES 07 · ぶらり川越 GAME DIGG2 · 京都ゲームホリデー · 돗칸나고야2026 · LudoNarraCon · THE TENTH MOSAIC · 日本デジタルゲーム学会 2026年夏季研究発表大会 · カリヤインディーゲーム2026 · SHIBUYA GAME CROSS3 · ゲームレガシー in 東京
+InfiniteFest · GAME PIT TOKYO 2027 · GodotCon Tokyo 2026 · INDIE Live Expo · BitSummit · 도쿄 게임던전 · 오사카 게임던전 · BIC · Beaver Rocks · indiePlay · PlayX4 · IndieCraft · SIGF · GIGDC · CiGA Game Jam · Digital Games Expo · SOWN · OPEN GAME FEST · 게임파빌리온jp · TIGS2026 · TIGS2027 · CEDEC2026 · 큐슈학생게임대제 · Indie Developers Conference · 神戸게임라비린스2026 · デジゲー博2026 · EAIGC 2026 · DREAMSCAPE5 · SANUKI X GAME · HORROR GALLERY · ALT+G · 東京게임던전11 · 東京게임던전12 · SAPPORO GAME ODYSSEY · GEIDAI GAMES 07 · ぶらり川越 GAME DIGG2 · 京都ゲームホリデー · 돗칸나고야2026 · LudoNarraCon · THE TENTH MOSAIC · 日本デジタルゲーム学会 2026年夏季研究発表大会 · カリヤインディーゲーム2026 · SHIBUYA GAME CROSS3 · ゲームレガシー in 東京
 
 ### 🏢 메이저 게임쇼 (인디존 보유)
 TGS Selected Indie 80 · ChinaJoy · G-STAR · gamescom asia · Taipei Game Show · WePlay Expo · WePlay Expo JAPAN 2027 · 新物集BGM游戏展 · 大月게임사밋 · Unreal Fest Tokyo 2026 · アミューズメントエキスポ 2026 · Unite Tokyo 2026 · XR Kaigi 2026 · G-EIGHT 2026 · GLGa2027 NORTH
