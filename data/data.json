@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T00:03:32Z",
-  "asOfDate": "2026-12-18",
-  "snapshotId": "62487092b5e7bf57e500",
+  "generatedAt": "2026-12-19T00:03:16Z",
+  "asOfDate": "2026-12-19",
+  "snapshotId": "bebe84aef876ad878fd6",
   "events": [
     {
       "id": "evt-000",
@@ -1912,7 +1912,7 @@
     "totalEvents": 119,
     "upcomingEvents": 10,
     "pastEvents": 109,
-    "upcoming30Days": 7,
+    "upcoming30Days": 6,
     "byCountry": {
       "JP": 85,
       "KR": 19,
