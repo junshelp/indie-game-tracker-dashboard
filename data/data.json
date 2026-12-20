@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T00:03:16Z",
-  "asOfDate": "2026-12-19",
-  "snapshotId": "bebe84aef876ad878fd6",
+  "generatedAt": "2026-12-20T00:02:59Z",
+  "asOfDate": "2026-12-20",
+  "snapshotId": "6625286a97801f67abd6",
   "events": [
     {
       "id": "evt-000",
@@ -1906,15 +1906,31 @@
       "url": "https://events.nikkeibp.co.jp/glga/2027/jp/",
       "status": "upcoming",
       "month": 3
+    },
+    {
+      "id": "evt-4207c353a30b3f89d1b6",
+      "name": "インディゲームマーケット7",
+      "country": "🇯🇵 일본",
+      "countryCode": "JP",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "venue": "센다이시 중소기업활성화센터 세미나룸2 (AER 6층)",
+      "type": "market",
+      "typeLabel": "마켓",
+      "submissionPeriod": "출전 모집 중",
+      "submissionStatus": "unknown",
+      "url": "https://igm.pixel-co.com/index_igm5.html",
+      "status": "upcoming",
+      "month": 3
     }
   ],
   "summary": {
-    "totalEvents": 119,
-    "upcomingEvents": 10,
+    "totalEvents": 120,
+    "upcomingEvents": 11,
     "pastEvents": 109,
-    "upcoming30Days": 6,
+    "upcoming30Days": 5,
     "byCountry": {
-      "JP": 85,
+      "JP": 86,
       "KR": 19,
       "ONLINE": 4,
       "CN": 8,
@@ -1926,7 +1942,7 @@
       "전시회": 37,
       "페스티벌": 33,
       "공모전": 2,
-      "마켓": 4,
+      "마켓": 5,
       "컨퍼런스": 7,
       "기타": 30,
       "동인": 5,
@@ -1935,7 +1951,7 @@
     "byMonth": {
       "1": 6,
       "2": 5,
-      "3": 6,
+      "3": 7,
       "4": 2,
       "5": 5,
       "6": 8,
@@ -1960,12 +1976,12 @@
       "2026-11": 18,
       "2026-12": 19,
       "2027-01": 2,
-      "2027-03": 1
+      "2027-03": 2
     },
     "submissionOpen": 0,
     "dateRange": {
       "earliest": "2026-01-10",
-      "latest": "2027-03-10"
+      "latest": "2027-03-27"
     }
   }
 }

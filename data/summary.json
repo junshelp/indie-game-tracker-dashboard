@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:03:16Z",
-  "kstDate": "2026-12-19",
+  "generatedAt": "2026-12-20T00:02:59Z",
+  "kstDate": "2026-12-20",
   "monthly": {
     "1월": {
       "total": 6,
@@ -98,9 +98,9 @@
       ]
     },
     "3월": {
-      "total": 6,
+      "total": 7,
       "byCountry": {
-        "JP": 6
+        "JP": 7
       },
       "events": [
         {
@@ -143,6 +143,13 @@
           "startDate": "2027-03-09",
           "endDate": "2027-03-10",
           "type": "기타",
+          "country": "JP"
+        },
+        {
+          "name": "インディゲームマーケット7",
+          "startDate": "2027-03-27",
+          "endDate": "2027-03-27",
+          "type": "마켓",
           "country": "JP"
         }
       ]
@@ -954,9 +961,9 @@
   "weekly": {
     "newDiscoveries": 3,
     "dateChanges": 0,
-    "submissionUpdates": 1,
-    "totalChanges": 4,
+    "submissionUpdates": 0,
+    "totalChanges": 3,
     "note": ""
   },
-  "snapshotId": "bebe84aef876ad878fd6"
+  "snapshotId": "6625286a97801f67abd6"
 }

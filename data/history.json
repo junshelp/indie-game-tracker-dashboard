@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-19T00:03:16Z",
+  "updatedAt": "2026-12-20T00:02:59Z",
   "events": [
+    {
+      "date": "2026-12-20",
+      "type": "discovered",
+      "eventId": "evt-4207c353a30b3f89d1b6",
+      "name": "インディゲームマーケット7",
+      "detail": "신규 발견 (🇯🇵 일본)",
+      "country": "🇯🇵 일본"
+    },
     {
       "date": "2026-12-18",
       "type": "discovered",
@@ -1058,6 +1066,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 119,
-  "snapshotId": "bebe84aef876ad878fd6"
+  "totalTracked": 120,
+  "snapshotId": "6625286a97801f67abd6"
 }

@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-19T00:03:54Z",
+  "updatedAt": "2026-12-20T00:03:38Z",
   "changes": [
+    {
+      "date": "2026-12-20",
+      "type": "new_entry",
+      "appid": 5768290,
+      "name": "Sawedoffmysteries for Kids: The Little Book Bus",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "new_entry",
+      "appid": 5099980,
+      "name": "Library Of Lyria Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #10)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "new_entry",
+      "appid": 3648820,
+      "name": "Directive: Intercept",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "new_entry",
+      "appid": 2024600,
+      "name": "Into The Unwell",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "new_entry",
+      "appid": 5768250,
+      "name": "Sawedoffmysteries for Kids: The Picture Party",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "dropped",
+      "appid": 2498240,
+      "name": "Boosteroids",
+      "detail": "Top 62에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "dropped",
+      "appid": 4503460,
+      "name": "No Face, No Case",
+      "detail": "Top 62에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "dropped",
+      "appid": 5607410,
+      "name": "CRACK TOSS!™",
+      "detail": "Top 62에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "dropped",
+      "appid": 5349490,
+      "name": "Project Bad Apple's AP400: Testing Survey",
+      "detail": "Top 62에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "dropped",
+      "appid": 3590650,
+      "name": "OKU",
+      "detail": "Top 62에서 이탈 (이전 랭크 #30)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "rank_change",
+      "appid": 5494590,
+      "name": "Anef Liffa : Tree of Hope",
+      "detail": "랭크 변동: #18 → #12 (↑6)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "rank_change",
+      "appid": 3651540,
+      "name": "Peeping Office Worker",
+      "detail": "랭크 변동: #20 → #14 (↑6)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "rank_change",
+      "appid": 5612130,
+      "name": "Modan's Book of Myths: The Nameless Knight Demo",
+      "detail": "랭크 변동: #16 → #11 (↑5)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "rank_change",
+      "appid": 5572590,
+      "name": "Hearth Rail",
+      "detail": "랭크 변동: #12 → #7 (↑5)"
+    },
     {
       "date": "2026-12-19",
       "type": "new_entry",
@@ -20211,5 +20309,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "ad1c4e1927412cb36d8c"
+  "snapshotId": "d9428dcab4b26d1cee4c"
 }
