@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T00:02:59Z",
+  "updatedAt": "2026-12-21T00:02:17Z",
   "events": [
+    {
+      "date": "2026-12-21",
+      "type": "discovered",
+      "eventId": "evt-a32da25593a3f4254bc2",
+      "name": "東京eスポーツフェスタ2027",
+      "detail": "신규 발견 (🇯🇵 일본)",
+      "country": "🇯🇵 일본"
+    },
     {
       "date": "2026-12-20",
       "type": "discovered",
@@ -1066,6 +1074,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 120,
-  "snapshotId": "6625286a97801f67abd6"
+  "totalTracked": 121,
+  "snapshotId": "7c35eaaf2fc2eb83f223"
 }

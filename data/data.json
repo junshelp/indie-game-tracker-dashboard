@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T00:02:59Z",
-  "asOfDate": "2026-12-20",
-  "snapshotId": "6625286a97801f67abd6",
+  "generatedAt": "2026-12-21T00:02:17Z",
+  "asOfDate": "2026-12-21",
+  "snapshotId": "7c35eaaf2fc2eb83f223",
   "events": [
     {
       "id": "evt-000",
@@ -1664,7 +1664,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://vket.com/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1776,7 +1776,7 @@
       "submissionPeriod": "마감",
       "submissionStatus": "closed",
       "url": "https://beaverrocks.com/creator",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1792,7 +1792,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://www.instagram.com/p/DYoetTAGtT9/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1876,6 +1876,22 @@
       "month": 1
     },
     {
+      "id": "evt-a32da25593a3f4254bc2",
+      "name": "東京eスポーツフェスタ2027",
+      "country": "🇯🇵 일본",
+      "countryCode": "JP",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "venue": "도쿄 국제포럼 홀 E·B7",
+      "type": "festival",
+      "typeLabel": "페스티벌",
+      "submissionPeriod": "출전 모집 종료",
+      "submissionStatus": "closed",
+      "url": "https://tokyoesportsfesta.jp/",
+      "status": "upcoming",
+      "month": 1
+    },
+    {
       "id": "evt-905d7d826b7e9df60a32",
       "name": "GAME PIT TOKYO 2027",
       "country": "🇯🇵 일본",
@@ -1925,12 +1941,12 @@
     }
   ],
   "summary": {
-    "totalEvents": 120,
-    "upcomingEvents": 11,
-    "pastEvents": 109,
+    "totalEvents": 121,
+    "upcomingEvents": 9,
+    "pastEvents": 112,
     "upcoming30Days": 5,
     "byCountry": {
-      "JP": 86,
+      "JP": 87,
       "KR": 19,
       "ONLINE": 4,
       "CN": 8,
@@ -1940,7 +1956,7 @@
     },
     "byType": {
       "전시회": 37,
-      "페스티벌": 33,
+      "페스티벌": 34,
       "공모전": 2,
       "마켓": 5,
       "컨퍼런스": 7,
@@ -1949,7 +1965,7 @@
       "게임잼": 1
     },
     "byMonth": {
-      "1": 6,
+      "1": 7,
       "2": 5,
       "3": 7,
       "4": 2,
@@ -1975,7 +1991,7 @@
       "2026-10": 17,
       "2026-11": 18,
       "2026-12": 19,
-      "2027-01": 2,
+      "2027-01": 3,
       "2027-03": 2
     },
     "submissionOpen": 0,

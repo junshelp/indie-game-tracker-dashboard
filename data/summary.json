@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T00:02:59Z",
-  "kstDate": "2026-12-20",
+  "generatedAt": "2026-12-21T00:02:17Z",
+  "kstDate": "2026-12-21",
   "monthly": {
     "1월": {
-      "total": 6,
+      "total": 7,
       "byCountry": {
-        "JP": 5,
+        "JP": 6,
         "CN": 1
       },
       "events": [
@@ -43,6 +43,13 @@
           "endDate": "2027-01-02",
           "type": "전시회",
           "country": "CN"
+        },
+        {
+          "name": "東京eスポーツフェスタ2027",
+          "startDate": "2027-01-22",
+          "endDate": "2027-01-24",
+          "type": "페스티벌",
+          "country": "JP"
         },
         {
           "name": "GAME PIT TOKYO 2027",
@@ -959,11 +966,11 @@
     }
   },
   "weekly": {
-    "newDiscoveries": 3,
+    "newDiscoveries": 4,
     "dateChanges": 0,
     "submissionUpdates": 0,
-    "totalChanges": 3,
+    "totalChanges": 4,
     "note": ""
   },
-  "snapshotId": "6625286a97801f67abd6"
+  "snapshotId": "7c35eaaf2fc2eb83f223"
 }

@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-20T00:03:38Z",
+  "updatedAt": "2026-12-21T00:02:55Z",
   "changes": [
+    {
+      "date": "2026-12-21",
+      "type": "new_entry",
+      "appid": 4496570,
+      "name": "augmenTD",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "new_entry",
+      "appid": 5179020,
+      "name": "YBR-You Break Rocks",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #6)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "new_entry",
+      "appid": 3991760,
+      "name": "Night Portable",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "new_entry",
+      "appid": 5795030,
+      "name": "Arcane Commander: Overdrive Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "new_entry",
+      "appid": 4864730,
+      "name": "OVERLOADED: Tower Delivery",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #5)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "dropped",
+      "appid": 3934500,
+      "name": "Spheromania",
+      "detail": "Top 62에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "dropped",
+      "appid": 5384040,
+      "name": "Clayboo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #16)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "dropped",
+      "appid": 5638320,
+      "name": "ぬいぐるみスラッシュ",
+      "detail": "Top 62에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "dropped",
+      "appid": 5663290,
+      "name": "GymVally",
+      "detail": "Top 62에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "dropped",
+      "appid": 4148090,
+      "name": "SpaceRabbit",
+      "detail": "Top 62에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "rank_change",
+      "appid": 5804180,
+      "name": "Blowout Sale Demo",
+      "detail": "랭크 변동: #14 → #9 (↑5)"
+    },
     {
       "date": "2026-12-20",
       "type": "new_entry",
@@ -20309,5 +20386,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "d9428dcab4b26d1cee4c"
+  "snapshotId": "f1a535081998b29d8a5d"
 }
