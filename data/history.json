@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T00:02:17Z",
+  "updatedAt": "2026-12-22T00:02:26Z",
   "events": [
+    {
+      "date": "2026-12-22",
+      "type": "discovered",
+      "eventId": "evt-6b50c9b23bb6c7f92e1c",
+      "name": "BIG EXPO 2.0 (BIG游戏展)",
+      "detail": "신규 발견 (🇨🇳 중국)",
+      "country": "🇨🇳 중국"
+    },
     {
       "date": "2026-12-21",
       "type": "discovered",
@@ -1074,6 +1082,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 121,
-  "snapshotId": "7c35eaaf2fc2eb83f223"
+  "totalTracked": 122,
+  "snapshotId": "f15fbdb4b9b5739ab4b3"
 }

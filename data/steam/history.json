@@ -1,6 +1,426 @@
 {
-  "updatedAt": "2026-12-21T00:02:55Z",
+  "updatedAt": "2026-12-22T00:03:04Z",
   "changes": [
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5687430,
+      "name": "Under The Cap",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #10)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5922440,
+      "name": "Gem Collector Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #6)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5551370,
+      "name": "Sacred Details",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5131800,
+      "name": "Hero of the Kingdom: Echoes",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #15)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5645850,
+      "name": "Zodiaks",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 4799260,
+      "name": "BOSSLEFT",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5183520,
+      "name": "Wish Impossible",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #14)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 4960680,
+      "name": "Morpheus",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 3044780,
+      "name": "Code: Stella",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #5)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5675640,
+      "name": "TRACK RECORD: Music Career Tycoon - SUPPORTER PACK",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #21)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 3662260,
+      "name": "High Tide",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #3)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5577780,
+      "name": "LOOT MULE",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #12)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5676340,
+      "name": "Doodle Chimera",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #17)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5657400,
+      "name": "TRACK RECORD: Music Career Tycoon",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #20)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5405880,
+      "name": "Hit Snooze Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #11)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5552700,
+      "name": "Heaven's Wrath Chess Sage",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #1)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5609790,
+      "name": "PAW PARADISE Strip Memory",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #4)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5588290,
+      "name": "JUST CLIMB, AI!",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #9)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5312980,
+      "name": "My Child New Beginnings - Seasons of Caring Decoration Pack",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5555420,
+      "name": "Sled Rush",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #18)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5631580,
+      "name": "Deskdom Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5300190,
+      "name": "Kick4Two",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5173990,
+      "name": "NÖBET",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #19)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5623930,
+      "name": "POTUS Election Sim - The Margin",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5659500,
+      "name": "Cinder Vigil",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #8)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 3880050,
+      "name": "Amanita",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #7)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 4604660,
+      "name": "Honel's Identification",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #13)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5059190,
+      "name": "Dungeon Town Life",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 5640440,
+      "name": "Demon Purge",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "new_entry",
+      "appid": 4244730,
+      "name": "SliceShot Padel",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #2)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5427970,
+      "name": "Pack Fever",
+      "detail": "Top 62에서 이탈 (이전 랭크 #18)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5633030,
+      "name": "Card Werewolf: Buzzrow Academy",
+      "detail": "Top 62에서 이탈 (이전 랭크 #16)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5179020,
+      "name": "YBR-You Break Rocks",
+      "detail": "Top 62에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5529230,
+      "name": "Hell In Heaven Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5804180,
+      "name": "Blowout Sale Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #9)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768340,
+      "name": "Sawedoffmysteries for Kids: The Kite Parade",
+      "detail": "Top 62에서 이탈 (이전 랭크 #20)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 4304280,
+      "name": "Necromancer’s Domain",
+      "detail": "Top 62에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 4733080,
+      "name": "Simulacre",
+      "detail": "Top 62에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5628190,
+      "name": "Hanger University: School of Explosive Arts",
+      "detail": "Top 62에서 이탈 (이전 랭크 #15)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5794720,
+      "name": "Peel These Walls",
+      "detail": "Top 62에서 이탈 (이전 랭크 #12)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768230,
+      "name": "Sawedoffmysteries for Kids: The Picnic Wagon",
+      "detail": "Top 62에서 이탈 (이전 랭크 #23)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768240,
+      "name": "Sawedoffmysteries for Kids: Paws in the Snow",
+      "detail": "Top 62에서 이탈 (이전 랭크 #22)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 3648820,
+      "name": "Directive: Intercept",
+      "detail": "Top 62에서 이탈 (이전 랭크 #27)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768250,
+      "name": "Sawedoffmysteries for Kids: The Picture Party",
+      "detail": "Top 62에서 이탈 (이전 랭크 #26)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 4496570,
+      "name": "augmenTD",
+      "detail": "Top 62에서 이탈 (이전 랭크 #30)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5381690,
+      "name": "Engria, The Twisted Carnival",
+      "detail": "Top 62에서 이탈 (이전 랭크 #13)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5494590,
+      "name": "Anef Liffa : Tree of Hope",
+      "detail": "Top 62에서 이탈 (이전 랭크 #8)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768260,
+      "name": "Sawedoffmysteries for Kids: The Lost Letter",
+      "detail": "Top 62에서 이탈 (이전 랭크 #24)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5099980,
+      "name": "Library Of Lyria Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #10)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768270,
+      "name": "Sawedoffmysteries for Kids: The Garden Gate",
+      "detail": "Top 62에서 이탈 (이전 랭크 #19)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 3991760,
+      "name": "Night Portable",
+      "detail": "Top 62에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5795030,
+      "name": "Arcane Commander: Overdrive Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #28)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 4864730,
+      "name": "OVERLOADED: Tower Delivery",
+      "detail": "Top 62에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5652830,
+      "name": "Sex Story - Cheating Hotwife",
+      "detail": "Top 62에서 이탈 (이전 랭크 #14)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5612130,
+      "name": "Modan's Book of Myths: The Nameless Knight Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #11)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5768290,
+      "name": "Sawedoffmysteries for Kids: The Little Book Bus",
+      "detail": "Top 62에서 이탈 (이전 랭크 #25)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 3742700,
+      "name": "TheDowsing / ダウジング",
+      "detail": "Top 62에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5572590,
+      "name": "Hearth Rail",
+      "detail": "Top 62에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5767920,
+      "name": "Sawedoffmysteries for Kids: Beach Day",
+      "detail": "Top 62에서 이탈 (이전 랭크 #21)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "dropped",
+      "appid": 5894520,
+      "name": "Goblins Gotta Go Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #7)"
+    },
     {
       "date": "2026-12-21",
       "type": "new_entry",
@@ -20386,5 +20806,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "f1a535081998b29d8a5d"
+  "snapshotId": "c1e1a4e53a31b5d6a16c"
 }

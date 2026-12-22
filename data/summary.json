@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T00:02:17Z",
-  "kstDate": "2026-12-21",
+  "generatedAt": "2026-12-22T00:02:26Z",
+  "kstDate": "2026-12-22",
   "monthly": {
     "1월": {
-      "total": 7,
+      "total": 8,
       "byCountry": {
         "JP": 6,
-        "CN": 1
+        "CN": 2
       },
       "events": [
         {
@@ -41,6 +41,13 @@
           "name": "InfiniteFest游戏展 (IF Game Expo)",
           "startDate": "2027-01-02",
           "endDate": "2027-01-02",
+          "type": "전시회",
+          "country": "CN"
+        },
+        {
+          "name": "BIG EXPO 2.0 (BIG游戏展)",
+          "startDate": "2027-01-09",
+          "endDate": "2027-01-10",
           "type": "전시회",
           "country": "CN"
         },
@@ -966,11 +973,11 @@
     }
   },
   "weekly": {
-    "newDiscoveries": 4,
+    "newDiscoveries": 5,
     "dateChanges": 0,
     "submissionUpdates": 0,
-    "totalChanges": 4,
+    "totalChanges": 5,
     "note": ""
   },
-  "snapshotId": "7c35eaaf2fc2eb83f223"
+  "snapshotId": "f15fbdb4b9b5739ab4b3"
 }

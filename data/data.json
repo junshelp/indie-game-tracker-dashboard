@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:02:17Z",
-  "asOfDate": "2026-12-21",
-  "snapshotId": "7c35eaaf2fc2eb83f223",
+  "generatedAt": "2026-12-22T00:02:26Z",
+  "asOfDate": "2026-12-22",
+  "snapshotId": "f15fbdb4b9b5739ab4b3",
   "events": [
     {
       "id": "evt-000",
@@ -1808,7 +1808,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": "https://note.com/ririka_y_/n/n00fe303bbe0c",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1872,6 +1872,22 @@
       "submissionPeriod": "얼리버드 판매 시작 (12/4)",
       "submissionStatus": "unknown",
       "url": "https://youxichaguan.com/en/archives/223989",
+      "status": "upcoming",
+      "month": 1
+    },
+    {
+      "id": "evt-6b50c9b23bb6c7f92e1c",
+      "name": "BIG EXPO 2.0 (BIG游戏展)",
+      "country": "🇨🇳 중국",
+      "countryCode": "CN",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "venue": "선전 난산구 Nanshan Cultural & Sports Center",
+      "type": "expo",
+      "typeLabel": "전시회",
+      "submissionPeriod": "출전 모집 중",
+      "submissionStatus": "unknown",
+      "url": "https://big-expo.com/",
       "status": "upcoming",
       "month": 1
     },
@@ -1941,21 +1957,21 @@
     }
   ],
   "summary": {
-    "totalEvents": 121,
+    "totalEvents": 122,
     "upcomingEvents": 9,
-    "pastEvents": 112,
+    "pastEvents": 113,
     "upcoming30Days": 5,
     "byCountry": {
       "JP": 87,
       "KR": 19,
       "ONLINE": 4,
-      "CN": 8,
+      "CN": 9,
       "TH": 1,
       "TW": 1,
       "OTHER": 1
     },
     "byType": {
-      "전시회": 37,
+      "전시회": 38,
       "페스티벌": 34,
       "공모전": 2,
       "마켓": 5,
@@ -1965,7 +1981,7 @@
       "게임잼": 1
     },
     "byMonth": {
-      "1": 7,
+      "1": 8,
       "2": 5,
       "3": 7,
       "4": 2,
@@ -1991,7 +2007,7 @@
       "2026-10": 17,
       "2026-11": 18,
       "2026-12": 19,
-      "2027-01": 3,
+      "2027-01": 4,
       "2027-03": 2
     },
     "submissionOpen": 0,
