@@ -1,6 +1,111 @@
 {
-  "updatedAt": "2026-12-26T00:03:07Z",
+  "updatedAt": "2026-12-27T00:03:30Z",
   "changes": [
+    {
+      "date": "2026-12-27",
+      "type": "new_entry",
+      "appid": 5787260,
+      "name": "Do the Dishes - Tidy Up the Restaurant",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "new_entry",
+      "appid": 5798150,
+      "name": "Cash on the Loose",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "new_entry",
+      "appid": 5679530,
+      "name": "Sporefall",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "new_entry",
+      "appid": 5837260,
+      "name": "RETROPULSE Lunar",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "new_entry",
+      "appid": 3669200,
+      "name": "Guildrun",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "new_entry",
+      "appid": 4956700,
+      "name": "My Daughter Remilia",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "dropped",
+      "appid": 4074240,
+      "name": "Combo Smith",
+      "detail": "Top 63에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "dropped",
+      "appid": 5781860,
+      "name": "Shhh! Babanne's Junkyard",
+      "detail": "Top 63에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "dropped",
+      "appid": 5066730,
+      "name": "Look Again",
+      "detail": "Top 63에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "dropped",
+      "appid": 2024600,
+      "name": "Into The Unwell",
+      "detail": "Top 63에서 이탈 (이전 랭크 #30)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "dropped",
+      "appid": 5589210,
+      "name": "Nonogram Kingdom",
+      "detail": "Top 63에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "dropped",
+      "appid": 5789790,
+      "name": "The Rite of Quellath",
+      "detail": "Top 63에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "rank_change",
+      "appid": 5659030,
+      "name": "Pay in Kind",
+      "detail": "랭크 변동: #26 → #21 (↑5)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "rank_change",
+      "appid": 5843550,
+      "name": "Frostline: Rescue Train",
+      "detail": "랭크 변동: #30 → #25 (↑5)"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "rank_change",
+      "appid": 5698280,
+      "name": "Frontier Carnage",
+      "detail": "랭크 변동: #19 → #14 (↑5)"
+    },
     {
       "date": "2026-12-26",
       "type": "new_entry",
@@ -22493,5 +22598,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "ba29c5a1d0c45ffd62d3"
+  "snapshotId": "ba7bb3c6d319cef456a4"
 }

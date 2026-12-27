@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T00:02:29Z",
-  "asOfDate": "2026-12-26",
-  "snapshotId": "4f2f477cde2b9e3e1d7f",
+  "generatedAt": "2026-12-27T00:02:52Z",
+  "asOfDate": "2026-12-27",
+  "snapshotId": "365c0dc8f3076a03d0f5",
   "events": [
     {
       "id": "evt-000",
@@ -1840,7 +1840,7 @@
       "submissionPeriod": "마감",
       "submissionStatus": "closed",
       "url": "https://tokyogamedungeon.com/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1958,9 +1958,9 @@
   ],
   "summary": {
     "totalEvents": 122,
-    "upcomingEvents": 9,
-    "pastEvents": 113,
-    "upcoming30Days": 6,
+    "upcomingEvents": 8,
+    "pastEvents": 114,
+    "upcoming30Days": 5,
     "byCountry": {
       "JP": 87,
       "KR": 19,
