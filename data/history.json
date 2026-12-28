@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-27T00:02:52Z",
+  "updatedAt": "2026-12-28T00:02:25Z",
   "events": [
+    {
+      "date": "2026-12-28",
+      "type": "confirmed",
+      "eventId": "evt-6b50c9b23bb6c7f92e1c",
+      "name": "BIG EXPO 2.0 (BIG游戏展)",
+      "detail": "접수 기간 확정: 티켓 판매 중",
+      "country": "🇨🇳 중국"
+    },
     {
       "date": "2026-12-22",
       "type": "discovered",
@@ -1083,5 +1091,5 @@
     }
   ],
   "totalTracked": 122,
-  "snapshotId": "365c0dc8f3076a03d0f5"
+  "snapshotId": "72b1c2370a4cb04c6bbf"
 }

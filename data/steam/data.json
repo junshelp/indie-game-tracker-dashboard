@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:03:30Z",
+  "generatedAt": "2026-12-28T00:03:04Z",
   "games": [
     {
       "steam_rank": 1,
@@ -53,8 +53,8 @@
       "short_description": "A game about adventure, building, survival and exploration together. Set on a fantasy planet the size of Earth.",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719590/header.jpg?t=1761303632",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-21T00:02:39Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:03:04Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2719590/"
     },
@@ -231,8 +231,8 @@
       "short_description": "Ebbtide is a zombie survival strategy game. Lead the last carrier task force through a world overrun by the dead, starting in Los Angeles: direct your forces on a real-time operations map, then zoom s",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915700/b2005f59eb292ca2909fb1bab06976ee1f89c47e/header.jpg?t=1797325277",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-16T00:11:16Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:35Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4915700/"
     },
@@ -320,7 +320,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1228610/header.jpg?t=1649362618",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:23Z",
-      "metadataStatus": "complete",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/1228610/"
     },
@@ -351,7 +351,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/header.jpg?t=1797287864",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:27Z",
-      "metadataStatus": "complete",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/1586260/"
     },
@@ -379,7 +379,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536500/header.jpg?t=1696679200",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:30Z",
-      "metadataStatus": "complete",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/1536500/"
     },
@@ -410,7 +410,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454980/header.jpg?t=1797532888",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:28Z",
-      "metadataStatus": "complete",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2454980/"
     },
@@ -438,8 +438,8 @@
       "short_description": "Enjoy a farming life with mysterious creatures known as Pals! Team up with them to grow your farm at your own pace in this brand new creature-collecting farming sim, fully playable in multiplayer!",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4031890/92aca012dc905e2a27e47e5f2b669ec9a811ab03/header.jpg?t=1782286523",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-16T00:11:14Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:33Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4031890/"
     },
@@ -451,7 +451,6 @@
       "review_summary": "",
       "wishlist_rank": 16,
       "source": "top_wishlisted",
-      "metadataStatus": "complete",
       "developers": [
         "Leyline"
       ],
@@ -469,6 +468,7 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669200/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1798116915",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:02:55Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/3669200/"
     },
@@ -493,10 +493,10 @@
       "is_free": false,
       "coming_soon": true,
       "short_description": "You and your friends are in big trouble. You accidentally killed someone, and now you have to get rid of the evidence. We Are So Cooked is a 1-4 player co-op stealth game built around physics. The goa",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258290/87d5a0927985c5163d4625e40137060b5de45c11/header.jpg?t=1797357821",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258290/858bcb5aee0d88834c67604990705fe12aa5981d/header.jpg?t=1798014838",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-16T00:11:21Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:39Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4258290/"
     },
@@ -525,8 +525,8 @@
       "short_description": "Cartel Pilots Wanted is a co-op pilot job sim set in a tropical archipelago controlled by the cartel. Fly smuggling missions with friends, deliver sketchy cargo, and upgrade your aircraft. Master acce",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614080/ee7c38ae6bb63b3e425548512b98e0dd34d83dba/header.jpg?t=1796928659",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-16T00:11:19Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:37Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4614080/"
     },
@@ -553,10 +553,10 @@
       "is_free": false,
       "coming_soon": true,
       "short_description": "You are a lone space customs officer. Every day, spaceships from different galaxies fly past your tiny asteroid. Tourists, truckers, travelers... Bad news: There are terrorists among them. If you miss",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293910/6ecfae1307f2a67637dff2be23cd69771a219efa/header.jpg?t=1790248952",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293910/6ecfae1307f2a67637dff2be23cd69771a219efa/header.jpg?t=1797504413",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-16T00:11:23Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:41Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4293910/"
     },
@@ -584,8 +584,8 @@
       "short_description": "In this breathtaking platformer adventure, explore a vast hand-drawn Archipelago, inspired by ancient fables and depicted in classic frame-by-frame animation, and defeat a mysterious Deity.",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254950/50ada08a863528ad28dd29a92568dbdaccd84e83/header.jpg?t=1786130745",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-20T00:03:36Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:50Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2254950/"
     },
@@ -613,8 +613,8 @@
       "short_description": "Mariachi Legends is a brutal, pixel art, combat-oriented Metroidvania set in the heart of Mexico.You play as Pablo Cruz, a detective who has agreed to a deal with Death herself. She has given Pablo th",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376260/07112e2fd4a5272bb6baa895ca302b1bd1caf387/header.jpg?t=1793897666",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-20T00:03:34Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:49Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2376260/"
     },
@@ -641,8 +641,8 @@
       "short_description": "“I Have No Change” is a first-person narrative game that immerses players in the atmosphere of a night kiosk filled with stories, melancholia, and the reflections of residents from Russia’s regions.",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/90b4672ab1da936ba6c39d21b54e40fd68fb7513/header.jpg?t=1796649775",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-20T00:03:32Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:47Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/3426150/"
     },
@@ -670,8 +670,8 @@
       "short_description": "Totally Secure Airport is a chaotic co-op sim where you play as an airport security guard. Search through weird luggage and decide who flies and who cries. Documents? Check. Suitcases? Shuffle. Find t",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348760/927c8308024d2461a680ad687efba5d500cc00cc/header.jpg?t=1794293495",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-20T00:03:38Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:52Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4348760/"
     },
@@ -699,8 +699,8 @@
       "short_description": "Embark on a haunting journey into the cold in this narrative adventure - either alone or with a friend. IKUMA tells the story of Sam, a teenage boy who finds himself stranded in the Arctic with his do",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1728620/header.jpg?t=1794902903",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-21T00:02:30Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:54Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/1728620/"
     },
@@ -729,8 +729,8 @@
       "short_description": "Taking the Satisfactory gameplay to new depths. Core Values is the first paid DLC for Satisfactory and a major expansion.",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276140/01aa6350e6b07a3accde6f8978b3fa0cf541e668/header.jpg?t=1790706616",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-21T00:02:33Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:58Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5276140/"
     },
@@ -757,47 +757,18 @@
       "short_description": "A time-bending journey to the end of the world and back. Run, jump, and manipulate time to solve puzzles as the apocalypse unfolds. Can you stop the clock on disaster?",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595260/header.jpg?t=1791245740",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-21T00:02:31Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:56Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2595260/"
     },
     {
       "steam_rank": 27,
-      "appid": 1977610,
-      "name": "Long Gone",
-      "release_date": "2027",
-      "review_summary": "",
-      "wishlist_rank": 27,
-      "source": "top_wishlisted",
-      "developers": [
-        "Hillfort Games"
-      ],
-      "publishers": [
-        "Hillfort Games",
-        "Outersloth"
-      ],
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Explore an abandoned suburban neighborhood decades after the outbreak. Solve environmental puzzles with your cat companion and uncover the secret lives of the people long gone through the belongings t",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977610/b831c7e4fac95445cfc898c0ef00be1ea5800d8d/header.jpg?t=1776651851",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-21T00:02:37Z",
-      "metadataStatus": "cached",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/1977610/"
-    },
-    {
-      "steam_rank": 28,
       "appid": 3352490,
       "name": "Besiege Together",
       "release_date": "To be announced",
       "review_summary": "",
-      "wishlist_rank": 28,
+      "wishlist_rank": 27,
       "source": "top_wishlisted",
       "developers": [
         "Spiderling Studios"
@@ -815,10 +786,39 @@
       "short_description": "Besiege Together is a co-op castle-sieging game where you build imaginative war machines, then scramble to operate them without dying. Embark on an endless crusade of physics destruction, unlocking an",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-19T00:03:18Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:02:45Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/3352490/"
+    },
+    {
+      "steam_rank": 28,
+      "appid": 1977610,
+      "name": "Long Gone",
+      "release_date": "2027",
+      "review_summary": "",
+      "wishlist_rank": 28,
+      "source": "top_wishlisted",
+      "developers": [
+        "Hillfort Games"
+      ],
+      "publishers": [
+        "Hillfort Games",
+        "Outersloth"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Explore an abandoned suburban neighborhood decades after the outbreak. Solve environmental puzzles with your cat companion and uncover the secret lives of the people long gone through the belongings t",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977610/b831c7e4fac95445cfc898c0ef00be1ea5800d8d/header.jpg?t=1798127903",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-28T00:03:02Z",
+      "metadataStatus": "complete",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/1977610/"
     },
     {
       "steam_rank": 29,
@@ -843,8 +843,8 @@
       "short_description": "Pony Island 2: Panda Circus is a phantasmagorical voyage through time, myth, divinity, and video games. Escape the lordly deities of the underworld with your soul, and your sanity, intact. This is not",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2017940/header.jpg?t=1792018624",
       "recommendations": 0,
-      "metadataCheckedAt": "2026-12-21T00:02:35Z",
-      "metadataStatus": "cached",
+      "metadataCheckedAt": "2026-12-28T00:03:00Z",
+      "metadataStatus": "complete",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/2017940/"
     },
@@ -878,60 +878,6 @@
     },
     {
       "steam_rank": 1,
-      "appid": 5899660,
-      "name": "小夜怪奇物语追加肉鸽模式：百夜异闻",
-      "release_date": "27 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "developers": [
-        "漠然旅者"
-      ],
-      "publishers": [],
-      "genres": [
-        "Adventure",
-        "Indie",
-        "RPG"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "此DLC将为您解锁肉鸽模式：百夜异闻。 在这个模式中，您可以自由选择十几种出身来探索日本东京的怪谈世界。每一种出身都具有众多流派路线。本模式还具有多周目、每日种子挑战等要素，让您每开一局都是新的体验。",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5899660/41e957797f4fb005f11d350c2557aab93be622d3/header.jpg?t=1797906811",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-26T00:02:37Z",
-      "metadataStatus": "cached",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5899660/"
-    },
-    {
-      "steam_rank": 2,
-      "appid": 5795550,
-      "name": "Room 『   』",
-      "release_date": "27 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "developers": [
-        "99Rabbitgames"
-      ],
-      "publishers": [
-        "99Rabbitgames"
-      ],
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Room 『 』 is a 2D point-and-click escape room game. To fulfill the conditions for escaping the room, you'll need to combine the items and furniture you find inside, using yourself as part of those comb",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795550/350db0d368d616e6ec77b063a5384acd77962751/header.jpg?t=1797298507",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-26T00:02:41Z",
-      "metadataStatus": "cached",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5795550/"
-    },
-    {
-      "steam_rank": 3,
       "appid": 5674030,
       "name": "Elsher",
       "release_date": "27 Dec, 2026",
@@ -960,7 +906,7 @@
       "store_url": "https://store.steampowered.com/app/5674030/"
     },
     {
-      "steam_rank": 4,
+      "steam_rank": 2,
       "appid": 5800290,
       "name": "Astra Tactics",
       "release_date": "27 Dec, 2026",
@@ -988,7 +934,7 @@
       "store_url": "https://store.steampowered.com/app/5800290/"
     },
     {
-      "steam_rank": 5,
+      "steam_rank": 3,
       "appid": 5954130,
       "name": "Scrap to Rocket Demo",
       "release_date": "27 Dec, 2026",
@@ -1016,7 +962,7 @@
       "store_url": "https://store.steampowered.com/app/5954130/"
     },
     {
-      "steam_rank": 6,
+      "steam_rank": 4,
       "appid": 3954480,
       "name": "Refund Simulator",
       "release_date": "27 Dec, 2026",
@@ -1044,7 +990,7 @@
       "store_url": "https://store.steampowered.com/app/3954480/"
     },
     {
-      "steam_rank": 7,
+      "steam_rank": 5,
       "appid": 5794200,
       "name": "Horde Rider",
       "release_date": "27 Dec, 2026",
@@ -1072,7 +1018,7 @@
       "store_url": "https://store.steampowered.com/app/5794200/"
     },
     {
-      "steam_rank": 8,
+      "steam_rank": 6,
       "appid": 5793540,
       "name": "LiangYu",
       "release_date": "27 Dec, 2026",
@@ -1099,34 +1045,7 @@
       "store_url": "https://store.steampowered.com/app/5793540/"
     },
     {
-      "steam_rank": 9,
-      "appid": 5767060,
-      "name": "Moon & Blade",
-      "release_date": "27 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "developers": [
-        "Kongy Labs"
-      ],
-      "publishers": [
-        "Kongy Labs"
-      ],
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "The night the moon turned red, the sakura began to bleed. Ten ninja take up their blades in a pixel-art platform fighter: Versus for up to four, online 1v1 with rollback netcode, and the Curse Run, a ",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767060/bb444ff53a60c9419f2f4dcfba648243e13d3e6e/header.jpg?t=1797953687",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-26T00:02:54Z",
-      "metadataStatus": "cached",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5767060/"
-    },
-    {
-      "steam_rank": 10,
+      "steam_rank": 7,
       "appid": 3661680,
       "name": "Brink of Broken",
       "release_date": "27 Dec, 2026",
@@ -1153,7 +1072,34 @@
       "store_url": "https://store.steampowered.com/app/3661680/"
     },
     {
-      "steam_rank": 11,
+      "steam_rank": 8,
+      "appid": 5767060,
+      "name": "Moon & Blade",
+      "release_date": "27 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "developers": [
+        "Kongy Labs"
+      ],
+      "publishers": [
+        "Kongy Labs"
+      ],
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "The night the moon turned red, the sakura began to bleed. Ten ninja take up their blades in a pixel-art platform fighter: Versus for up to four, online 1v1 with rollback netcode, and the Curse Run, a ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767060/bb444ff53a60c9419f2f4dcfba648243e13d3e6e/header.jpg?t=1797953687",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-26T00:02:54Z",
+      "metadataStatus": "cached",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5767060/"
+    },
+    {
+      "steam_rank": 9,
       "appid": 4982050,
       "name": "CURSECADE: Pachinko Roguelite",
       "release_date": "27 Dec, 2026",
@@ -1181,7 +1127,7 @@
       "store_url": "https://store.steampowered.com/app/4982050/"
     },
     {
-      "steam_rank": 12,
+      "steam_rank": 10,
       "appid": 5521920,
       "name": "Sift Happens: Idle Beach Treasure",
       "release_date": "27 Dec, 2026",
@@ -1208,7 +1154,7 @@
       "store_url": "https://store.steampowered.com/app/5521920/"
     },
     {
-      "steam_rank": 13,
+      "steam_rank": 11,
       "appid": 4154290,
       "name": "REC in Peace",
       "release_date": "27 Dec, 2026",
@@ -1237,7 +1183,35 @@
       "store_url": "https://store.steampowered.com/app/4154290/"
     },
     {
-      "steam_rank": 14,
+      "steam_rank": 12,
+      "appid": 5770110,
+      "name": "GameClip Lab: Video Tagging Software",
+      "release_date": "28 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "developers": [
+        "GameClip Softworks"
+      ],
+      "publishers": [
+        "GameClip Softworks"
+      ],
+      "genres": [
+        "Indie",
+        "Utilities",
+        "Video Production"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "GameClip Lab is video tagging software for game clips. Create custom tags for funny moments and highlights, then search by tag to find any clip instantly. Trim, split, and merge clips with the built-i",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770110/1b9e031bf590795a027f6066db8bec0000cf2361/header.jpg?t=1797889016",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-26T00:03:03Z",
+      "metadataStatus": "cached",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5770110/"
+    },
+    {
+      "steam_rank": 13,
       "appid": 5698280,
       "name": "Frontier Carnage",
       "release_date": "28 Dec, 2026",
@@ -1265,35 +1239,7 @@
       "store_url": "https://store.steampowered.com/app/5698280/"
     },
     {
-      "steam_rank": 15,
-      "appid": 5770110,
-      "name": "GameClip Lab",
-      "release_date": "28 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "developers": [
-        "GameClip Softworks"
-      ],
-      "publishers": [
-        "GameClip Softworks"
-      ],
-      "genres": [
-        "Indie",
-        "Utilities",
-        "Video Production"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "GameClip Lab is video tagging software for game clips. Create custom tags for funny moments and highlights, then search by tag to find any clip instantly. Trim, split, and merge clips with the built-i",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770110/1b9e031bf590795a027f6066db8bec0000cf2361/header.jpg?t=1797889016",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-26T00:03:03Z",
-      "metadataStatus": "cached",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5770110/"
-    },
-    {
-      "steam_rank": 16,
+      "steam_rank": 14,
       "appid": 5791240,
       "name": "La Jolla",
       "release_date": "28 Dec, 2026",
@@ -1320,40 +1266,12 @@
       "store_url": "https://store.steampowered.com/app/5791240/"
     },
     {
-      "steam_rank": 17,
-      "appid": 5795260,
-      "name": "Unknit This Island!",
-      "release_date": "28 Dec, 2026",
-      "review_summary": "",
-      "source": "coming_soon",
-      "metadataStatus": "complete",
-      "developers": [
-        "Taiga"
-      ],
-      "publishers": [
-        "Taiga"
-      ],
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "is_free": false,
-      "coming_soon": true,
-      "short_description": "Everything on this island is knitted. Pull one loose red thread from a sock, and it unravels row by row. Unknit more than 800 things, cross a little bridge to Tea Cosy Isle, rescue 13 kittens who help",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795260/7cb98f9b6ee619c9247977bd6333ac0833229ae7/header.jpg?t=1797550751",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-27T00:02:56Z",
-      "status": "upcoming",
-      "store_url": "https://store.steampowered.com/app/5795260/"
-    },
-    {
-      "steam_rank": 18,
+      "steam_rank": 15,
       "appid": 5471130,
       "name": "Sewer Rat",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Rattus Interactive"
       ],
@@ -1372,17 +1290,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471130/4f41f8b56f93e9d135f7f5884412d576c131e611/header.jpg?t=1797383068",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:02:58Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5471130/"
     },
     {
-      "steam_rank": 19,
+      "steam_rank": 16,
       "appid": 5813910,
       "name": "FOLDEAD Demo",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "White Shark Games"
       ],
@@ -1400,17 +1318,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813910/fd3f55dc53982eb5fe0f312eb91116e593b1f1e3/header.jpg?t=1797547881",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:00Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5813910/"
     },
     {
-      "steam_rank": 20,
+      "steam_rank": 17,
       "appid": 5783710,
       "name": "Borrowed Glow",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Fluvilume"
       ],
@@ -1427,17 +1345,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783710/81e86d68ee86181a96828cf8a8ebdff9f2e5d3cd/header.jpg?t=1798254395",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:02Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5783710/"
     },
     {
-      "steam_rank": 21,
+      "steam_rank": 18,
       "appid": 5659030,
       "name": "Pay in Kind",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "neineimeow"
       ],
@@ -1455,17 +1373,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659030/24810ffa2f801b36ab51e036e831fc40b467191e/header.jpg?t=1797303473",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:04Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5659030/"
     },
     {
-      "steam_rank": 22,
+      "steam_rank": 19,
       "appid": 5659320,
       "name": "Mental Breakdown Simulator",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "anoqq1997"
       ],
@@ -1483,17 +1401,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659320/caa7f62f7a4ca6c5cc01877889f401942975c8ae/header.jpg?t=1798020572",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:06Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5659320/"
     },
     {
-      "steam_rank": 23,
+      "steam_rank": 20,
       "appid": 5128970,
       "name": "PineCut",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "KimPineapple"
       ],
@@ -1511,17 +1429,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128970/fef6cc979926cd077f4828ccb5a0290cc55ae1ad/header.jpg?t=1797857701",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:08Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5128970/"
     },
     {
-      "steam_rank": 24,
+      "steam_rank": 21,
       "appid": 5842800,
       "name": "MasonsHaven Demo",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "해길46"
       ],
@@ -1539,17 +1457,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5842800/47c966f5a99254ab847efda57dbece4a03d74dfc/header.jpg?t=1797997240",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:10Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5842800/"
     },
     {
-      "steam_rank": 25,
+      "steam_rank": 22,
       "appid": 5843550,
       "name": "Frostline: Rescue Train",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Devdepot"
       ],
@@ -1567,17 +1485,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843550/b8f7e9d961e81f43c5e491c955746878371a6c68/header.jpg?t=1797956625",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:11Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5843550/"
     },
     {
-      "steam_rank": 26,
+      "steam_rank": 23,
       "appid": 5679530,
       "name": "Sporefall",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Niron"
       ],
@@ -1594,17 +1512,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679530/23eaf2ae45730faa8ed189e5c4ca53a535ecff91/header.jpg?t=1798059886",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:13Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5679530/"
     },
     {
-      "steam_rank": 27,
+      "steam_rank": 24,
       "appid": 5837260,
       "name": "RETROPULSE Lunar",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Cute Hannah's Games"
       ],
@@ -1621,17 +1539,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/ce3d779c9236bc40ed93c1a99a20fc39cf8db302/header.jpg?t=1797628991",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:15Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5837260/"
     },
     {
-      "steam_rank": 28,
+      "steam_rank": 25,
       "appid": 4956700,
       "name": "My Daughter Remilia",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Vararaup"
       ],
@@ -1648,17 +1566,17 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956700/44bbd5a58ecb33af245c3ce0e5771753e238317d/header.jpg?t=1798273652",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:17Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/4956700/"
     },
     {
-      "steam_rank": 29,
+      "steam_rank": 26,
       "appid": 5798150,
       "name": "Cash on the Loose",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "CrazzyMad Studio"
       ],
@@ -1675,17 +1593,48 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798150/5c52bd41ba3d61233e199fe8411c7c1e154c56d3/header.jpg?t=1797858977",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:19Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5798150/"
     },
     {
-      "steam_rank": 30,
+      "steam_rank": 27,
+      "appid": 2506200,
+      "name": "Kane TV: The Game",
+      "release_date": "28 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "Matheus Ibrahim",
+        "Matth33w",
+        "Matt Nocturne"
+      ],
+      "publishers": [
+        "Canary Game Labs"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Free To Play"
+      ],
+      "is_free": true,
+      "coming_soon": true,
+      "short_description": "&quot;Kane TV: The Game&quot; is a tribute game based around the characters of the Kane TV channel! Join Kane in his adventure through out many virtual worlds which resembles classic games from the 80",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506200/8343b785f510ebc09d1d48acd04f2de6d7e0fcb0/header.jpg?t=1798349906",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-28T00:02:28Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/2506200/"
+    },
+    {
+      "steam_rank": 28,
       "appid": 5787260,
       "name": "Do the Dishes - Tidy Up the Restaurant",
       "release_date": "28 Dec, 2026",
       "review_summary": "",
       "source": "coming_soon",
-      "metadataStatus": "complete",
       "developers": [
         "Mobmonks"
       ],
@@ -1704,8 +1653,62 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787260/8411beba10213498ac823bdc66af28c1f493887f/header.jpg?t=1797759481",
       "recommendations": 0,
       "metadataCheckedAt": "2026-12-27T00:03:21Z",
+      "metadataStatus": "cached",
       "status": "upcoming",
       "store_url": "https://store.steampowered.com/app/5787260/"
+    },
+    {
+      "steam_rank": 29,
+      "appid": 5715880,
+      "name": "Loot Eater",
+      "release_date": "28 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "bis"
+      ],
+      "publishers": [
+        "bis"
+      ],
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Feed loot to your weapon and build the strongest one you can. The more it eats, the higher its level. Find weapons in dungeons, teach yours all kinds of techniques, and wipe out the hordes of monsters",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715880/d34d19b8760ea7fb33fdde0621263bf6546e443d/header.jpg?t=1798174077",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-28T00:02:29Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5715880/"
+    },
+    {
+      "steam_rank": 30,
+      "appid": 5572880,
+      "name": "Feed All to a Black Hole",
+      "release_date": "28 Dec, 2026",
+      "review_summary": "",
+      "source": "coming_soon",
+      "metadataStatus": "complete",
+      "developers": [
+        "One More Game"
+      ],
+      "publishers": [
+        "One More Game"
+      ],
+      "genres": [
+        "Casual"
+      ],
+      "is_free": false,
+      "coming_soon": true,
+      "short_description": "Break asteroids and feed a black hole before time runs out. Build an orbital colony to mine for you, then evacuate before the hole collapses. Pick your next stop on a branching star map in this increm",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572880/46dc436120a604d5a0e14dbd860c0c3d937765b1/header.jpg?t=1798224740",
+      "recommendations": 0,
+      "metadataCheckedAt": "2026-12-28T00:02:32Z",
+      "status": "upcoming",
+      "store_url": "https://store.steampowered.com/app/5572880/"
     },
     {
       "steam_rank": 1,
@@ -1732,12 +1735,12 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
       "recommendations": 58577,
       "metadataCheckedAt": "2026-12-27T00:03:25Z",
-      "metadataStatus": "complete",
+      "metadataStatus": "cached",
       "status": "released",
       "store_url": "https://store.steampowered.com/app/4150720/"
     },
     {
-      "steam_rank": 11,
+      "steam_rank": 13,
       "appid": 5246700,
       "name": "Defilade",
       "release_date": "15 Dec, 2026",
@@ -1764,7 +1767,7 @@
       "store_url": "https://store.steampowered.com/app/5246700/"
     },
     {
-      "steam_rank": 23,
+      "steam_rank": 19,
       "appid": 3651540,
       "name": "Peeping Office Worker",
       "release_date": "17 Dec, 2026",
@@ -1781,19 +1784,19 @@
         "Simulation"
       ],
       "is_free": false,
-      "coming_soon": true,
+      "coming_soon": false,
       "short_description": "Step into the secretive Omnituens Corp. Find keywords in conversations to unravel mysteries, get promoted, and leverage your power to forge intimate bonds with the captivating women of the office.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/3d870c3398898a066893f64dd20ad2420a2300ff/header.jpg?t=1797505957",
-      "recommendations": 0,
-      "metadataCheckedAt": "2026-12-18T00:03:44Z",
-      "metadataStatus": "cached",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/3d870c3398898a066893f64dd20ad2420a2300ff/header.jpg?t=1797569852",
+      "recommendations": 886,
+      "metadataCheckedAt": "2026-12-28T00:02:43Z",
+      "metadataStatus": "complete",
       "status": "released",
       "store_url": "https://store.steampowered.com/app/3651540/"
     }
   ],
   "summary": {
     "total": 63,
-    "free_games": 5,
+    "free_games": 6,
     "released": 3,
     "upcoming": 60,
     "wishlisted": 30,
@@ -1803,15 +1806,15 @@
     "top_genres": [
       [
         "Indie",
-        57
+        56
       ],
       [
         "Adventure",
-        25
+        24
       ],
       [
         "Action",
-        21
+        22
       ],
       [
         "Simulation",
@@ -1845,5 +1848,5 @@
       ]
     ]
   },
-  "snapshotId": "ba7bb3c6d319cef456a4"
+  "snapshotId": "a70b845edb27dd326368"
 }

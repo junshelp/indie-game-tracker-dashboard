@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-27T00:03:30Z",
+  "updatedAt": "2026-12-28T00:03:04Z",
   "changes": [
+    {
+      "date": "2026-12-28",
+      "type": "new_entry",
+      "appid": 5572880,
+      "name": "Feed All to a Black Hole",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "new_entry",
+      "appid": 5715880,
+      "name": "Loot Eater",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "new_entry",
+      "appid": 2506200,
+      "name": "Kane TV: The Game",
+      "detail": "Steam 인디 다가오는 게임 Top 63 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "dropped",
+      "appid": 5795260,
+      "name": "Unknit This Island!",
+      "detail": "Top 63에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "dropped",
+      "appid": 5899660,
+      "name": "小夜怪奇物语追加肉鸽模式：百夜异闻",
+      "detail": "Top 63에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "dropped",
+      "appid": 5795550,
+      "name": "Room 『   』",
+      "detail": "Top 63에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "released",
+      "appid": 3651540,
+      "name": "Peeping Office Worker",
+      "detail": "출시 완료! (17 Dec, 2026)"
+    },
     {
       "date": "2026-12-27",
       "type": "new_entry",
@@ -22598,5 +22647,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "ba7bb3c6d319cef456a4"
+  "snapshotId": "a70b845edb27dd326368"
 }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T00:02:52Z",
-  "asOfDate": "2026-12-27",
-  "snapshotId": "365c0dc8f3076a03d0f5",
+  "generatedAt": "2026-12-28T00:02:25Z",
+  "asOfDate": "2026-12-28",
+  "snapshotId": "72b1c2370a4cb04c6bbf",
   "events": [
     {
       "id": "evt-000",
@@ -1882,10 +1882,10 @@
       "countryCode": "CN",
       "startDate": "2027-01-09",
       "endDate": "2027-01-10",
-      "venue": "선전 난산구 Nanshan Cultural & Sports Center",
+      "venue": "선전시 난산구 문체센터 체육관 (深圳市南山区文体中心体育馆)",
       "type": "expo",
       "typeLabel": "전시회",
-      "submissionPeriod": "출전 모집 중",
+      "submissionPeriod": "티켓 판매 중",
       "submissionStatus": "unknown",
       "url": "https://big-expo.com/",
       "status": "upcoming",
