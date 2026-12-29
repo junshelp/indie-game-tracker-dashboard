@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T00:02:25Z",
-  "asOfDate": "2026-12-28",
-  "snapshotId": "72b1c2370a4cb04c6bbf",
+  "generatedAt": "2026-12-29T00:02:44Z",
+  "asOfDate": "2026-12-29",
+  "snapshotId": "982129821dbb353a391e",
   "events": [
     {
       "id": "evt-000",
@@ -1824,7 +1824,7 @@
       "submissionPeriod": "",
       "submissionStatus": "unknown",
       "url": null,
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -1924,6 +1924,22 @@
       "month": 1
     },
     {
+      "id": "evt-64a6921a1a3f7c18a530",
+      "name": "GGJ27 HACK:ON Online (Global Game Jam 2027)",
+      "country": "🇰🇷 한국",
+      "countryCode": "KR",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-31",
+      "venue": "온라인 (한국 표준시 대상)",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "참가 등록 중",
+      "submissionStatus": "unknown",
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj27-hackon-online",
+      "status": "upcoming",
+      "month": 1
+    },
+    {
       "id": "evt-2df4d89291e09a37472f",
       "name": "GLGa2027 NORTH",
       "country": "🇯🇵 일본",
@@ -1957,13 +1973,13 @@
     }
   ],
   "summary": {
-    "totalEvents": 122,
+    "totalEvents": 123,
     "upcomingEvents": 8,
-    "pastEvents": 114,
+    "pastEvents": 115,
     "upcoming30Days": 5,
     "byCountry": {
       "JP": 87,
-      "KR": 19,
+      "KR": 20,
       "ONLINE": 4,
       "CN": 9,
       "TH": 1,
@@ -1976,12 +1992,12 @@
       "공모전": 2,
       "마켓": 5,
       "컨퍼런스": 7,
-      "기타": 30,
+      "기타": 31,
       "동인": 5,
       "게임잼": 1
     },
     "byMonth": {
-      "1": 8,
+      "1": 9,
       "2": 5,
       "3": 7,
       "4": 2,
@@ -2007,7 +2023,7 @@
       "2026-10": 17,
       "2026-11": 18,
       "2026-12": 19,
-      "2027-01": 4,
+      "2027-01": 5,
       "2027-03": 2
     },
     "submissionOpen": 0,

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T00:02:25Z",
+  "updatedAt": "2026-12-29T00:02:44Z",
   "events": [
+    {
+      "date": "2026-12-29",
+      "type": "discovered",
+      "eventId": "evt-64a6921a1a3f7c18a530",
+      "name": "GGJ27 HACK:ON Online (Global Game Jam 2027)",
+      "detail": "신규 발견 (🇰🇷 한국)",
+      "country": "🇰🇷 한국"
+    },
     {
       "date": "2026-12-28",
       "type": "confirmed",
@@ -1090,6 +1098,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 122,
-  "snapshotId": "72b1c2370a4cb04c6bbf"
+  "totalTracked": 123,
+  "snapshotId": "982129821dbb353a391e"
 }

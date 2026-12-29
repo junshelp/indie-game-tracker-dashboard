@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-28T00:02:25Z",
-  "kstDate": "2026-12-28",
+  "generatedAt": "2026-12-29T00:02:44Z",
+  "kstDate": "2026-12-29",
   "monthly": {
     "1월": {
-      "total": 8,
+      "total": 9,
       "byCountry": {
         "JP": 6,
-        "CN": 2
+        "CN": 2,
+        "KR": 1
       },
       "events": [
         {
@@ -64,6 +65,13 @@
           "endDate": "2027-01-23",
           "type": "전시회",
           "country": "JP"
+        },
+        {
+          "name": "GGJ27 HACK:ON Online (Global Game Jam 2027)",
+          "startDate": "2027-01-29",
+          "endDate": "2027-01-31",
+          "type": "기타",
+          "country": "KR"
         }
       ]
     },
@@ -979,5 +987,5 @@
     "totalChanges": 2,
     "note": ""
   },
-  "snapshotId": "72b1c2370a4cb04c6bbf"
+  "snapshotId": "982129821dbb353a391e"
 }
