@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T00:02:44Z",
-  "kstDate": "2026-12-29",
+  "generatedAt": "2026-12-30T00:03:11Z",
+  "kstDate": "2026-12-30",
   "monthly": {
     "1월": {
-      "total": 9,
+      "total": 11,
       "byCountry": {
         "JP": 6,
-        "CN": 2,
+        "CN": 4,
         "KR": 1
       },
       "events": [
@@ -39,6 +39,13 @@
           "country": "JP"
         },
         {
+          "name": "广州萤火虫动漫游戏嘉年华 40th (元旦广州萤火虫)",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-03",
+          "type": "기타",
+          "country": "CN"
+        },
+        {
           "name": "InfiniteFest游戏展 (IF Game Expo)",
           "startDate": "2027-01-02",
           "endDate": "2027-01-02",
@@ -50,6 +57,13 @@
           "startDate": "2027-01-09",
           "endDate": "2027-01-10",
           "type": "전시회",
+          "country": "CN"
+        },
+        {
+          "name": "GGJ27 China Jinan (Global Game Jam 2027)",
+          "startDate": "2027-01-22",
+          "endDate": "2027-01-24",
+          "type": "기타",
           "country": "CN"
         },
         {
@@ -981,11 +995,11 @@
     }
   },
   "weekly": {
-    "newDiscoveries": 1,
+    "newDiscoveries": 3,
     "dateChanges": 0,
     "submissionUpdates": 1,
-    "totalChanges": 2,
+    "totalChanges": 4,
     "note": ""
   },
-  "snapshotId": "982129821dbb353a391e"
+  "snapshotId": "f2efbd2b3e62b0314463"
 }

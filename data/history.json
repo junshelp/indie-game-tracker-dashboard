@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T00:02:44Z",
+  "updatedAt": "2026-12-30T00:03:11Z",
   "events": [
+    {
+      "date": "2026-12-30",
+      "type": "discovered",
+      "eventId": "evt-f5dae2ce88171ffe003d",
+      "name": "广州萤火虫动漫游戏嘉年华 40th (元旦广州萤火虫)",
+      "detail": "신규 발견 (🇨🇳 중국)",
+      "country": "🇨🇳 중국"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "discovered",
+      "eventId": "evt-6f673facb36d573e5ff4",
+      "name": "GGJ27 China Jinan (Global Game Jam 2027)",
+      "detail": "신규 발견 (🇨🇳 중국)",
+      "country": "🇨🇳 중국"
+    },
     {
       "date": "2026-12-29",
       "type": "discovered",
@@ -1098,6 +1114,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 123,
-  "snapshotId": "982129821dbb353a391e"
+  "totalTracked": 125,
+  "snapshotId": "f2efbd2b3e62b0314463"
 }

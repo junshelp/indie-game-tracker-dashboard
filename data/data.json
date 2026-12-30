@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:02:44Z",
-  "asOfDate": "2026-12-29",
-  "snapshotId": "982129821dbb353a391e",
+  "generatedAt": "2026-12-30T00:03:11Z",
+  "asOfDate": "2026-12-30",
+  "snapshotId": "f2efbd2b3e62b0314463",
   "events": [
     {
       "id": "evt-000",
@@ -1860,6 +1860,22 @@
       "month": 12
     },
     {
+      "id": "evt-f5dae2ce88171ffe003d",
+      "name": "广州萤火虫动漫游戏嘉年华 40th (元旦广州萤火虫)",
+      "country": "🇨🇳 중국",
+      "countryCode": "CN",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "venue": "광저우 파저우 保利世贸博览馆 1–6호관",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "인디 구역 모집 2026-12-04 마감",
+      "submissionStatus": "closed",
+      "url": "https://sina.cn/news/detail/5354692800675891.html",
+      "status": "upcoming",
+      "month": 1
+    },
+    {
       "id": "evt-cb90cc0bc52abe8e1b47",
       "name": "InfiniteFest游戏展 (IF Game Expo)",
       "country": "🇨🇳 중국",
@@ -1888,6 +1904,22 @@
       "submissionPeriod": "티켓 판매 중",
       "submissionStatus": "unknown",
       "url": "https://big-expo.com/",
+      "status": "upcoming",
+      "month": 1
+    },
+    {
+      "id": "evt-6f673facb36d573e5ff4",
+      "name": "GGJ27 China Jinan (Global Game Jam 2027)",
+      "country": "🇨🇳 중국",
+      "countryCode": "CN",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "venue": "산둥예술대 창의산교융합기지 A동 405호, 지난",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "참가 등록 안내 중",
+      "submissionStatus": "unknown",
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj27-china-jinan",
       "status": "upcoming",
       "month": 1
     },
@@ -1973,15 +2005,15 @@
     }
   ],
   "summary": {
-    "totalEvents": 123,
-    "upcomingEvents": 8,
+    "totalEvents": 125,
+    "upcomingEvents": 10,
     "pastEvents": 115,
-    "upcoming30Days": 5,
+    "upcoming30Days": 7,
     "byCountry": {
       "JP": 87,
       "KR": 20,
       "ONLINE": 4,
-      "CN": 9,
+      "CN": 11,
       "TH": 1,
       "TW": 1,
       "OTHER": 1
@@ -1992,12 +2024,12 @@
       "공모전": 2,
       "마켓": 5,
       "컨퍼런스": 7,
-      "기타": 31,
+      "기타": 33,
       "동인": 5,
       "게임잼": 1
     },
     "byMonth": {
-      "1": 9,
+      "1": 11,
       "2": 5,
       "3": 7,
       "4": 2,
@@ -2023,7 +2055,7 @@
       "2026-10": 17,
       "2026-11": 18,
       "2026-12": 19,
-      "2027-01": 5,
+      "2027-01": 7,
       "2027-03": 2
     },
     "submissionOpen": 0,
