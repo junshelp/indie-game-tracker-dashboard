@@ -1,7 +1,7 @@
 # 🎮 인디·서브컬처 게임 행사 캘린더 2026
 ## Korea · Japan · China (+ Regional)
 
-> **마지막 업데이트:** 2026-12-29 (크론 자동 업데이트)
+> **마지막 업데이트:** 2026-12-30 (크론 자동 업데이트)
 > **담당:** GooseBot 🦢
 > **범위:** 인디게임 · 서브컬처 · 동인 · 카드컬처 관련 전시회, 컨퍼런스, 페스티벌, 마켓
 
@@ -128,8 +128,10 @@
 | 12월 | ✅ 12/29-31 (화-목) | **Comiket C109 (Winter)** | 🇯🇵 일본 | 도쿄 빅사이트 | 동인·서브컬처 즉매회 — 도쿄ビッグサイト 3일간 개최 확정; 일반 입장·탈의실 우선입장 추첨 접수 11/30 종료, 결과 12/4 발표; 입장 손목밴드·전자 티켓 12/5 판매 개시; 주최위가 12/23 경비 강화(수하물 확인 협조) 공지, 12/26 갱신 (comiket.co.jp) | 마감 | [comiket.co.jp](https://www.comiket.co.jp/) |
 | 12월 | 12/13 (토) | **インディーゲームフェスティバル @大阪梅田 (12월)** | 🇯🇵 일본 | 오사카 우메다 | 인디게임 페스티벌 | 미확인 | [note.com/ririka_y_](https://note.com/ririka_y_/n/n00fe303bbe0c) |
 | 12월 | 12/21 (일) | **GameJam EXPO (12월)** | 🇯🇵 일본 | 도쿄 | 게임잼·전시회 | 미확인 | [note.com/ririka_y_](https://note.com/ririka_y_/n/n00fe303bbe0c) |
+| 2027년 1월 | 2027-01-01~2027-01-03 | **广州萤火虫动漫游戏嘉年华 40th (元旦广州萤火虫)** | 🇨🇳 중국 | 광저우 파저우 保利世贸博览馆 1–6호관 | 서브컬처·게임 페스티벌 — UPW 독립게임 구역 운영; 공식 계정 모집 공지 확인 | 인디 구역 모집 2026-12-04 마감 | [萤火虫官方账号 공지](https://sina.cn/news/detail/5354692800675891.html) |
 | 2027년 1월 | 2027-01-02 | **InfiniteFest游戏展 (IF Game Expo)** | 🇨🇳 중국 | 청두 톈푸5가 中国—欧洲中心 云端剧场 | 인디게임 전시·시연회 — 游戏茶馆 주최, Uneoon 협력; 약 2,000㎡, 미출시작 시연·개발자 교류 (주최자 자료 확인 2026-12-18) | 얼리버드 판매 시작 (12/4) | [Game Teahouse 공식 안내](https://youxichaguan.com/en/archives/223989) |
 | 2027년 1월 | 2027-01-09~2027-01-10 | **BIG EXPO 2.0 (BIG游戏展)** | 🇨🇳 중국 | 선전시 난산구 문체센터 체육관 (深圳市南山区文体中心体育馆) | 인디게임 전시·시연회 — 120개 이상 부스, 3,000명 이상 관람 목표; 얼리버드·일반·VIP 티켓 판매 중 (공식 사이트 2026-12-28 확인) | 티켓 판매 중 | [공식 사이트](https://big-expo.com/) |
+| 2027년 1월 | 2027-01-22~2027-01-24 | **GGJ27 China Jinan (Global Game Jam 2027)** | 🇨🇳 중국 | 산둥예술대 창의산교융합기지 A동 405호, 지난 | 글로벌 게임잼 — 1/22 16:00~1/24 14:00, 현장 48시간 제작·시연; 18세 이상 | 참가 등록 안내 중 | [Global Game Jam 공식 사이트](https://globalgamejam.org/jam-sites/2027/ggj27-china-jinan) |
 | 2027년 1월 | 2027-01-23 | **GAME PIT TOKYO 2027** | 🇯🇵 일본 | 도쿄 신주쿠 宝塚大学 東京新宿キャンパス | 학생 인디게임 전시회 — 12:00~17:00 | 참가 모집 종료 | [공식 사이트](https://gamepit.tokyo/) |
 | 2027년 1월 | 2027-01-22~2027-01-24 | **東京eスポーツフェスタ2027** | 🇯🇵 일본 | 도쿄 국제포럼 홀 E·B7 | e스포츠 경기·관련산업 전시·게임개발 콘테스트 — 1/22 비즈니스데이, 1/23-24 일반 공개; 게임개발 콘테스트 작품 전시 포함 (공식 사이트 확인 2026-12-21) | 출전 모집 종료 | [공식 사이트](https://tokyoesportsfesta.jp/) |
 | 2027년 1월 | 2027-01-29~2027-01-31 | **GGJ27 HACK:ON Online (Global Game Jam 2027)** | 🇰🇷 한국 | 온라인 (한국 표준시 대상) | 글로벌 게임잼 — 1/29 19:00~1/31 17:00, 무료, 정원 50명; 한국 참가자 대상 온라인 진행 (Global Game Jam 공식 사이트 확인 2026-12-29) | 참가 등록 중 | [공식 사이트](https://globalgamejam.org/jam-sites/2027/ggj27-hackon-online) |
@@ -164,7 +166,7 @@
 | 2028년 2월 추정 | **東京ゲームダンジョン19** | 🇯🇵 일본 | 도쿄 하마마츠초 | 인디게임 전시회 — 2028.2.12(토) tokyogamedungeon.com 홈페이지 타임라인 위젯 확인 (2026-11-17) | [tokyogamedungeon.com](https://tokyogamedungeon.com/) |
 | 2027년 11월 | **G-STAR 2027** | 🇰🇷 한국 | 부산 (부스 현장 접수처: BEXCO 제2전시장 2층 VIP룸) | 게임쇼 — 공식 일정 2027.11.18-21; 전시부스 현장 접수 2026.11.20-21 (이메일 병행, 접수 기간 경과) | [공식 공지](https://www.gstar.or.kr/board/board_user_view.do?bmt_idx=1&bd_idx=1192) |
 | 2027년 3월 | **COMITIA 159** | 🇯🇵 일본 | 도쿄 빅사이트 서1·2·3·4홀 | 창작 동인지 즉매회 (게임·음악 출품 가능) — 2027.3.14; 서클 참가 접수 종료(공식 페이지 표시, 안내된 접수기간은 2026.11.12~12.18) | [comitia.co.jp](https://www.comitia.co.jp/html/entry159.html) |
-| 2027년 4월 | **WePlay Expo JAPAN 2027** | 🇯🇵 일본 | 치바 마쿠하리 멧세 홀 5·6 | 게임·게임컬처 엑스포 (인디게임 포함) — 2027.4.2 비즈니스데이, 4.3-4 일반공개; INDIE Live Expo 연동 발표, 1차 출전 모집 2026.12.25 17:00 마감 (연말연시 일시 중단 후 재개) | [weplayexpo.jp](https://weplayexpo.jp/) |
+| 2027년 4월 | **WePlay Expo JAPAN 2027** | 🇯🇵 일본 | 치바 마쿠하리 멧세 홀 5·6 | 게임·게임컬처 엑스포 (인디게임 포함) — 2027.4.2 비즈니스데이, 4.3-4 일반공개; INDIE Live Expo 연동 발표, 인디 부스 모집 2027.1.17 23:59 JST 마감; INDIE Live Expo 온라인 특집 신청 1.31 마감 (공식 페이지 12/30 확인) | [weplayexpo.jp](https://weplayexpo.jp/) |
 | 2027년 5월 | **Game Market 2027春** | 🇯🇵 일본 | 치바 마쿠하리 멧세 3·5·6·7·8홀 | 아날로그·인디게임 마켓 — 2027.5.29-30; 출展 모집 2026.11.27 개시, 1차만 모집, 2027.1.14 12:00 마감 | [공식 모집 공지](https://gamemarket.jp/information/177489) |
 | 2027년 1월 추정 | **Taipei Game Show 2027** | 🇹🇼 대만 | 타이페이 난강 전람관 1관 | 게임쇼 (인디존) — 2027.1.21-24; B2B 부스·스폰서 신청 2026.11.27 마감, 플레이어존 후보 접수 중; 2026.12.14 얼리버드 티켓 판매 개시(공식 공지) | [tgs.tca.org.tw](https://tgs.tca.org.tw/index_e.php) |
 
@@ -189,7 +191,7 @@
 
 ---
 
-**2027 확정 일정 추가:** GGJ27 HACK:ON Online (1/29-31, 한국 대상 무료 온라인 글로벌 게임잼; 공식 사이트 등록 중, 정원 50명 확인 12/29) | BIG EXPO 2.0 (1/9-10, 중국 선전 난산구; 인디게임 120개 이상 부스, 얼리버드·일반·VIP 티켓 판매 중, 공식 사이트 12/28 확인) | 東京eスポーツフェスタ2027 (1/22-24, 도쿄 국제포럼; 게임개발 콘테스트·관련산업 전시 포함, 공식 사이트 확인 12/21) | インディゲームマーケット7 (3/27, 센다이; 공식 일정·장소·출전 모집 시작 확인 12/20) | GAME PIT TOKYO 2027 (1/23, 도쿄 신주쿠 宝塚大学; 공식 사이트에서 일정·모집 종료 확인 12/8) | InfiniteFest游戏展 (1/2, 중국 청두 中国—欧洲中心 云端剧场; 게임茶馆 주최 안내에서 개최일·장소 확인 12/18) | GLGa2027 NORTH (3/9-10, 삿포로; 20개 인디게임 선정 및 피치 프로그램 발표, 티켓 판매 중 12/17 확인) | TIGS2027 (3/27 비즈니스데이·3/28 일반공개, 도쿄 IMAGINUS; 크리에이터 출전 접수 9/15~11/15 종료) | G-STAR 2027 (11/18-21, 부산; 전시부스 현장 접수 2026/11/20-21, 접수 기간 경과)
+**2027 확정 일정 추가:** 广州萤火虫40th (1/1-3, 광저우; UPW 인디게임 구역, 공식 계정 공지 확인 12/30) | InfiniteFest游戏展 (1/2, 청두) | BIG EXPO 2.0 (1/9-10, 중국 선전 난산구; 인디게임 120개 이상 부스, 얼리버드·일반·VIP 티켓 판매 중, 공식 사이트 12/28 확인) | 東京eスポーツフェスタ2027 (1/22-24, 도쿄 국제포럼; 게임개발 콘테스트·관련산업 전시 포함, 공식 사이트 확인 12/21) | インディゲームマーケット7 (3/27, 센다이; 공식 일정·장소·출전 모집 시작 확인 12/20) | GAME PIT TOKYO 2027 (1/23, 도쿄 신주쿠 宝塚大学; 공식 사이트에서 일정·모집 종료 확인 12/8) | GGJ27 China Jinan (1/22-24, 산둥예술대; Global Game Jam 공식 사이트 확인 12/30) | GLGa2027 NORTH (3/9-10, 삿포로; 20개 인디게임 선정 및 피치 프로그램 발표, 티켓 판매 중 12/17 확인) | TIGS2027 (3/27 비즈니스데이·3/28 일반공개, 도쿄 IMAGINUS; 크리에이터 출전 접수 9/15~11/15 종료) | G-STAR 2027 (11/18-21, 부산; 전시부스 현장 접수 2026/11/20-21, 접수 기간 경과)
 
 > **2026-12-29 갱신:** Global Game Jam 공식 잼 사이트에서 한국 대상 GGJ27 HACK:ON Online(2027.1.29 19:00~1.31 17:00 KST, 무료, 정원 50명)을 확인해 확정 일정과 유형 분류에 추가. 한국 확정 20→21, 전체 확정 123→124 및 합계 143→144 반영. [공식 사이트](https://globalgamejam.org/jam-sites/2027/ggj27-hackon-online)
 > **2026-12-18 갱신:** 게임茶馆 주최자 안내에서 InfiniteFest游戏展(2027.1.2, 중국 청두 中国—欧洲中心 云端剧场; 인디게임 시연·개발자 교류)을 확인해 확정 일정·유형 분류에 추가. 중국 확정 7→8, 전체 확정 119→120 및 합계 139→140 반영; 추정 20건은 변동 없음. [주최자 안내](https://youxichaguan.com/en/archives/223989)
@@ -215,6 +217,8 @@
 
 > **2026-12-16 갱신:** COMITIA 159 공식 참가 안내에서 온라인·우편 신청 기간(11/12~12/18)과 함께 “서클 참가 신청은 종료” 표기를 확인. 종료 시점은 안내된 마감일보다 이르거나 페이지 상태와 마감표기가 불일치하므로, 해당 차이를 접수 상태에 남김. 개최일·통계 변동 없음. [공식 안내](https://www.comitia.co.jp/html/entry159.html)
 
+> **2026-12-30 갱신:** Global Game Jam 공식 사이트에서 GGJ27 China Jinan(2027.1.22~24, 산둥예술대, 현장 48시간 jam)과 萤火虫官方账号 공지에서 광저우 萤火虫 40th(1/1~3, UPW 독립게임 구역)를 확인해 확정 일정·유형 분류에 추가. WePlay Expo JAPAN 인디 부스 신청 마감은 공식 페이지 기준 2027.1.17 23:59 JST이며 INDIE Live Expo 특집 신청은 1.31 마감으로 갱신. 중국 확정 9→11, 전체 확정 124→126 및 합계 144→146; 추정 20건 변동 없음. [GGJ27 China Jinan](https://globalgamejam.org/jam-sites/2027/ggj27-china-jinan) · [广州萤火虫 공식 계정 공지](https://sina.cn/news/detail/5354692800675891.html) · [WePlay JAPAN 공식](https://weplayexpo.jp/en/)
+
 ## 📊 통계
 
 > **2026-12-11 갱신:** Comiket C109 공식 티켓 안내(영문판, 11/22 갱신)와 변경 감지 스냅샷을 대조해 입장 손목밴드·전자 티켓 판매가 12/5 시작된 것을 확인하고 확정 일정 행과 12월 타임라인 설명에 반영. 개최일·확정/추정 수는 변동 없음. [Comiket C109 티켓 안내](https://www.comiket.co.jp/info-a/TAFO/C109TAFO/ticket.html)
@@ -230,12 +234,12 @@
 |------|------|------|------|
 | 🇯🇵 일본 | 87 | 10 | 97 |
 | 🇰🇷 한국 | 21 | 6 | 27 |
-| 🇨🇳 중국 | 9 | 2 | 11 |
+| 🇨🇳 중국 | 11 | 2 | 13 |
 | 🇹🇼 대만 | 1 | 1 | 2 |
 | 🇹🇭 태국 | 1 | 0 | 1 |
 | 🇲🇾 말레이시아 | 1 | 0 | 1 |
 | 🌏 온라인 | 4 | 1 | 5 |
-| **합계** | **124** | **20** | **144** |
+| **합계** | **126** | **20** | **146** |
 
 > **2026-12-01 갱신:** Comiket 공식 홈페이지에서 C109 일반 입장·탈의실 우선입장 추첨 접수가 11/30 종료되고 결과가 12/4 발표됨을 확인. 개최일·통계 변동 없음.
 > **2026-11-29 갱신:** 공식 TIGS2027 사이트에서 2027.3.27 비즈니스데이·3.28 일반공개, 도쿄 스기나미 IMAGINUS 및 크리에이터 출전 접수(9/15~11/15 종료)를 확인해 2027 일정에 추가. 2026 일정 통계는 변동 없음.
@@ -246,13 +250,13 @@
 ## 🔎 행사 유형별 분류
 
 ### 🎯 순수 인디게임 행사
-GGJ27 HACK:ON Online · BIG EXPO 2.0 · InfiniteFest · インディゲームマーケット7 · GAME PIT TOKYO 2027 · GodotCon Tokyo 2026 · INDIE Live Expo · BitSummit · 도쿄 게임던전 · 오사카 게임던전 · BIC · Beaver Rocks · indiePlay · PlayX4 · IndieCraft · SIGF · GIGDC · CiGA Game Jam · Digital Games Expo · SOWN · OPEN GAME FEST · 게임파빌리온jp · TIGS2026 · TIGS2027 · CEDEC2026 · 큐슈학생게임대제 · Indie Developers Conference · 神戸게임라비린스2026 · デジゲー博2026 · EAIGC 2026 · DREAMSCAPE5 · SANUKI X GAME · HORROR GALLERY · ALT+G · 東京게임던전11 · 東京게임던전12 · SAPPORO GAME ODYSSEY · GEIDAI GAMES 07 · ぶらり川越 GAME DIGG2 · 京都ゲームホリデー · 돗칸나고야2026 · LudoNarraCon · THE TENTH MOSAIC · 日本デジタルゲーム学会 2026年夏季研究発表大会 · カリヤインディーゲーム2026 · SHIBUYA GAME CROSS3 · ゲームレガシー in 東京
+GGJ27 HACK:ON Online · GGJ27 China Jinan · BIG EXPO 2.0 · InfiniteFest · インディゲームマーケット7 · GAME PIT TOKYO 2027 · GodotCon Tokyo 2026 · INDIE Live Expo · BitSummit · 도쿄 게임던전 · 오사카 게임던전 · BIC · Beaver Rocks · indiePlay · PlayX4 · IndieCraft · SIGF · GIGDC · CiGA Game Jam · Digital Games Expo · SOWN · OPEN GAME FEST · 게임파빌리온jp · TIGS2026 · TIGS2027 · CEDEC2026 · 큐슈학생게임대제 · Indie Developers Conference · 神戸게임라비린스2026 · デジゲー博2026 · EAIGC 2026 · DREAMSCAPE5 · SANUKI X GAME · HORROR GALLERY · ALT+G · 東京게임던전11 · 東京게임던전12 · SAPPORO GAME ODYSSEY · GEIDAI GAMES 07 · ぶらり川越 GAME DIGG2 · 京都ゲームホリデー · 돗칸나고야2026 · LudoNarraCon · THE TENTH MOSAIC · 日本デジタルゲーム学会 2026年夏季研究発表大会 · カリヤインディーゲーム2026 · SHIBUYA GAME CROSS3 · ゲームレガシー in 東京
 
 ### 🏢 메이저 게임쇼 (인디존 보유)
 東京eスポーツフェスタ2027 · TGS Selected Indie 80 · ChinaJoy · G-STAR · gamescom asia · Taipei Game Show · WePlay Expo · WePlay Expo JAPAN 2027 · 新物集BGM游戏展 · 大月게임사밋 · Unreal Fest Tokyo 2026 · アミューズメントエキスポ 2026 · Unite Tokyo 2026 · XR Kaigi 2026 · G-EIGHT 2026 · GLGa2027 NORTH
 
 ### 🎨 서브컬처 / 동인 행사
-Comiket · COMITIA · COMITIA 159 · Game Market · Game Market 2027春 · 新物集BGM游戏展 · KCCF · Bilibili World · Wonder Festival · Design Festa · OTAFEST · CCG EXPO · ILLUSTAR FES · ILLUSTAR FES 10 · Seoul POPCON · AGF · Comic Fiesta · Kita-Con · 대전콘텐츠페어 · 즈쿠즈쿠2026 · AKIBA서브컬처서밋 · 全国엔터메마츠리 · 京都国際マンガ・アニメフェア2026 · クリエイターズ文化祭2026 · 게이밍바자2026秋 · 博麗電脳試遊会2026 · サブカル魂2026 · 인디보드게임마켓2026
+广州萤火虫动漫游戏嘉年华 40th · Comiket · COMITIA · COMITIA 159 · Game Market · Game Market 2027春 · 新物集BGM游戏展 · KCCF · Bilibili World · Wonder Festival · Design Festa · OTAFEST · CCG EXPO · ILLUSTAR FES · ILLUSTAR FES 10 · Seoul POPCON · AGF · Comic Fiesta · Kita-Con · 대전콘텐츠페어 · 즈쿠즈쿠2026 · AKIBA서브컬처서밋 · 全国엔터메마츠리 · 京都国際マンガ・アニメフェア2026 · クリエイターズ文化祭2026 · 게이밍바자2026秋 · 博麗電脳試遊会2026 · サブカル魂2026 · 인디보드게임마켓2026
 
 ---
 
