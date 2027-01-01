@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:03:32Z",
+  "generatedAt": "2027-01-01T00:07:39Z",
   "kstDate": "2027-01-01",
   "monthly": {
     "1월": {
@@ -134,9 +134,10 @@
       ]
     },
     "3월": {
-      "total": 7,
+      "total": 8,
       "byCountry": {
-        "JP": 7
+        "JP": 7,
+        "KR": 1
       },
       "events": [
         {
@@ -187,6 +188,13 @@
           "endDate": "2027-03-27",
           "type": "마켓",
           "country": "JP"
+        },
+        {
+          "name": "제3회 서울게임타운",
+          "startDate": "2027-03-27",
+          "endDate": "2027-03-28",
+          "type": "기타",
+          "country": "KR"
         }
       ]
     },
@@ -995,11 +1003,11 @@
     }
   },
   "weekly": {
-    "newDiscoveries": 3,
+    "newDiscoveries": 4,
     "dateChanges": 0,
     "submissionUpdates": 1,
-    "totalChanges": 4,
+    "totalChanges": 5,
     "note": ""
   },
-  "snapshotId": "cbdb53b85fa89d61a7e6"
+  "snapshotId": "93b8b2c40ed3843b7cc6"
 }

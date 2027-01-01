@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T00:03:32Z",
+  "generatedAt": "2027-01-01T00:07:39Z",
   "asOfDate": "2027-01-01",
-  "snapshotId": "cbdb53b85fa89d61a7e6",
+  "snapshotId": "93b8b2c40ed3843b7cc6",
   "events": [
     {
       "id": "evt-000",
@@ -2002,16 +2002,32 @@
       "url": "https://igm.pixel-co.com/index_igm5.html",
       "status": "upcoming",
       "month": 3
+    },
+    {
+      "id": "evt-ec52b9096d50f4747f41",
+      "name": "제3회 서울게임타운",
+      "country": "🇰🇷 한국",
+      "countryCode": "KR",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "venue": "서울 DDP 디자인랩 디자인홀",
+      "type": "other",
+      "typeLabel": "기타",
+      "submissionPeriod": "출품 알림 신청 중",
+      "submissionStatus": "unknown",
+      "url": "https://seoulgametown.com/",
+      "status": "upcoming",
+      "month": 3
     }
   ],
   "summary": {
-    "totalEvents": 125,
-    "upcomingEvents": 9,
+    "totalEvents": 126,
+    "upcomingEvents": 10,
     "pastEvents": 116,
     "upcoming30Days": 7,
     "byCountry": {
       "JP": 87,
-      "KR": 20,
+      "KR": 21,
       "ONLINE": 4,
       "CN": 11,
       "TH": 1,
@@ -2024,14 +2040,14 @@
       "공모전": 2,
       "마켓": 5,
       "컨퍼런스": 7,
-      "기타": 33,
+      "기타": 34,
       "동인": 5,
       "게임잼": 1
     },
     "byMonth": {
       "1": 11,
       "2": 5,
-      "3": 7,
+      "3": 8,
       "4": 2,
       "5": 5,
       "6": 8,
@@ -2056,12 +2072,12 @@
       "2026-11": 18,
       "2026-12": 19,
       "2027-01": 7,
-      "2027-03": 2
+      "2027-03": 3
     },
     "submissionOpen": 0,
     "dateRange": {
       "earliest": "2026-01-10",
-      "latest": "2027-03-27"
+      "latest": "2027-03-28"
     }
   }
 }

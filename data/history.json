@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T00:03:32Z",
+  "updatedAt": "2027-01-01T00:07:39Z",
   "events": [
+    {
+      "date": "2027-01-01",
+      "type": "discovered",
+      "eventId": "evt-ec52b9096d50f4747f41",
+      "name": "제3회 서울게임타운",
+      "detail": "신규 발견 (🇰🇷 한국)",
+      "country": "🇰🇷 한국"
+    },
     {
       "date": "2026-12-30",
       "type": "discovered",
@@ -1114,6 +1122,6 @@
       "country": "🇯🇵 일본"
     }
   ],
-  "totalTracked": 125,
-  "snapshotId": "cbdb53b85fa89d61a7e6"
+  "totalTracked": 126,
+  "snapshotId": "93b8b2c40ed3843b7cc6"
 }
