@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T00:03:59Z",
-  "asOfDate": "2026-12-31",
-  "snapshotId": "fa0af57979ed8c9dda4f",
+  "generatedAt": "2027-01-01T00:03:32Z",
+  "asOfDate": "2027-01-01",
+  "snapshotId": "cbdb53b85fa89d61a7e6",
   "events": [
     {
       "id": "evt-000",
@@ -1856,7 +1856,7 @@
       "submissionPeriod": "마감",
       "submissionStatus": "closed",
       "url": "https://www.comiket.co.jp/",
-      "status": "upcoming",
+      "status": "past",
       "month": 12
     },
     {
@@ -2006,8 +2006,8 @@
   ],
   "summary": {
     "totalEvents": 125,
-    "upcomingEvents": 10,
-    "pastEvents": 115,
+    "upcomingEvents": 9,
+    "pastEvents": 116,
     "upcoming30Days": 7,
     "byCountry": {
       "JP": 87,
