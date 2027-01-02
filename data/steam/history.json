@@ -1,6 +1,440 @@
 {
-  "updatedAt": "2027-01-01T00:08:18Z",
+  "updatedAt": "2027-01-02T00:03:11Z",
   "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5784710,
+      "name": "Chess Factory",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #15)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5780230,
+      "name": "Police Doctrine",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #13)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5858700,
+      "name": "Every Sheep Counts Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #25)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5632150,
+      "name": "Drive Beyond Horizons City AK47",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #5)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5629590,
+      "name": "Show Me The Card",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #27)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5694360,
+      "name": "Battle to Go Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #22)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5820320,
+      "name": "Popaholic Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #3)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5632160,
+      "name": "Drive Beyond Horizons City M4",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #6)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5632170,
+      "name": "Drive Beyond Horizons City Scar",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #7)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5829680,
+      "name": "The Last Ledger",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #29)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 4099250,
+      "name": "薪上人 Salaryman",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #11)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5632180,
+      "name": "Drive Beyond Horizons City Shotgun",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #8)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5607350,
+      "name": "Drilling Down Under Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #24)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5589820,
+      "name": "Spearhead",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #17)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5488700,
+      "name": "SketchBrawl Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #2)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5779390,
+      "name": "Riftsmith: Idle ARPG Demo",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #16)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5588670,
+      "name": "Devour All: From Grub to Sky Dragon",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #21)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5798210,
+      "name": "Brickflation",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #1)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5820100,
+      "name": "Immortal Sect Story",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #26)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5814470,
+      "name": "Cloudline",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #18)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5632200,
+      "name": "Drive Beyond Horizons City SCAR20",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #9)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5867720,
+      "name": "Memory Leak",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #10)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5084490,
+      "name": "K-God Robot Hunters",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #19)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5584340,
+      "name": "Drive Beyond Horizons City",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #4)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5594620,
+      "name": "Band of Heroes: Dungeons",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #12)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5091680,
+      "name": "Marbled Memories",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #30)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5764580,
+      "name": "TD Survivors: Donut Defense",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #14)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5877610,
+      "name": "Crush 'Em All",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #20)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5820280,
+      "name": "Drawn from History",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #23)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_entry",
+      "appid": 5629180,
+      "name": "Open Start Opener",
+      "detail": "Steam 인디 다가오는 게임 Top 62 신규 진입 (랭크 #28)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 4572930,
+      "name": "Just More Doors : REFRAMED & REDACTED",
+      "detail": "Top 62에서 이탈 (이전 랭크 #27)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5212930,
+      "name": "Task Bar Farm",
+      "detail": "Top 62에서 이탈 (이전 랭크 #6)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5851650,
+      "name": "Freehand Golf",
+      "detail": "Top 62에서 이탈 (이전 랭크 #26)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5603720,
+      "name": "Task Bar Farm: Character Pack",
+      "detail": "Top 62에서 이탈 (이전 랭크 #3)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5939080,
+      "name": "Fishing in the Dark: Lake of Monsters Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #7)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5603730,
+      "name": "Task Bar Farm: Pet Pack",
+      "detail": "Top 62에서 이탈 (이전 랭크 #1)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 4794900,
+      "name": "Chromatic Boom",
+      "detail": "Top 62에서 이탈 (이전 랭크 #25)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5589780,
+      "name": "Dream Military Builder",
+      "detail": "Top 62에서 이탈 (이전 랭크 #28)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 2754460,
+      "name": "Sgt. Smiles",
+      "detail": "Top 62에서 이탈 (이전 랭크 #13)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5818780,
+      "name": "Card Okey",
+      "detail": "Top 62에서 이탈 (이전 랭크 #20)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5603740,
+      "name": "Task Bar Farm: Costume Pack",
+      "detail": "Top 62에서 이탈 (이전 랭크 #4)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5268510,
+      "name": "Eureka's Puff Kitty",
+      "detail": "Top 62에서 이탈 (이전 랭크 #24)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5444640,
+      "name": "Ajnabee 2 Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #11)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5603750,
+      "name": "Task Bar Farm: Inventory Pack",
+      "detail": "Top 62에서 이탈 (이전 랭크 #2)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 6041640,
+      "name": "Crane's Dream Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #23)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5402540,
+      "name": "UNFIT",
+      "detail": "Top 62에서 이탈 (이전 랭크 #9)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5800620,
+      "name": "Pastime: Ultimate Baseball Simulator Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #30)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5696060,
+      "name": "EVERYONE CHEATS",
+      "detail": "Top 62에서 이탈 (이전 랭크 #8)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 4862910,
+      "name": "O.M.E.N. | Synthetic Genesis",
+      "detail": "Top 62에서 이탈 (이전 랭크 #12)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5869630,
+      "name": "High Ground",
+      "detail": "Top 62에서 이탈 (이전 랭크 #17)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5788230,
+      "name": "FableMolt",
+      "detail": "Top 62에서 이탈 (이전 랭크 #29)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5432010,
+      "name": "The Psyki Files Demo",
+      "detail": "Top 62에서 이탈 (이전 랭크 #10)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5488210,
+      "name": "Hentai Tales: Neko Addiction - Please Adopt Me Too Senpai",
+      "detail": "Top 62에서 이탈 (이전 랭크 #14)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 3651540,
+      "name": "Peeping Office Worker",
+      "detail": "Top 62에서 이탈 (이전 랭크 #22)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5625430,
+      "name": "Paddle Me This",
+      "detail": "Top 62에서 이탈 (이전 랭크 #15)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5865320,
+      "name": "LUCKLESS",
+      "detail": "Top 62에서 이탈 (이전 랭크 #18)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5863400,
+      "name": "Sorry, Boki!",
+      "detail": "Top 62에서 이탈 (이전 랭크 #21)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5840880,
+      "name": "Derby Day",
+      "detail": "Top 62에서 이탈 (이전 랭크 #16)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5654130,
+      "name": "Crunchy Squishy Factory",
+      "detail": "Top 62에서 이탈 (이전 랭크 #22)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5848060,
+      "name": "200 Cats in a Pile: A Cluster Puzzle",
+      "detail": "Top 62에서 이탈 (이전 랭크 #5)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "dropped",
+      "appid": 5877630,
+      "name": "Sunwash",
+      "detail": "Top 62에서 이탈 (이전 랭크 #19)"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "rank_change",
+      "appid": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "detail": "랭크 변동: #3 → #9 (↓6)"
+    },
     {
       "date": "2027-01-01",
       "type": "new_entry",
@@ -23914,5 +24348,5 @@
       "detail": "Steam 인디 다가오는 게임 Top 64 신규 진입 (랭크 #27)"
     }
   ],
-  "snapshotId": "bd291d1b3c0c86686ea9"
+  "snapshotId": "756d4dc1e1358f5cb7bb"
 }
